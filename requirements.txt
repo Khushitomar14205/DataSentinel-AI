@@ -1,0 +1,14 @@
+# DataSentinel AI — Phase 1 dependencies
+# Deliberately lightweight: drift statistics (KS / PSI / Jensen-Shannon) and
+# anomaly explanations are implemented directly with SciPy / scikit-learn,
+# so Evidently, SHAP and XGBoost are not required.
+streamlit>=1.37
+pandas>=2.2
+numpy>=1.26
+scipy>=1.13
+scikit-learn>=1.5
+plotly>=5.22
+openpyxl>=3.1
+pyarrow>=16.0
+reportlab>=4.2
+pytest>=8.2

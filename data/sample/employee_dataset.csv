@@ -1,0 +1,816 @@
+employee_id,employee_name,department,salary,experience_years,performance_rating,joining_date,email
+EMP-0197,Employee 197,Operations,558426.0,7,4.5,2019-08-12,employee197@company.com
+EMP-0300,Employee 300,HR,997322.0,21,2.9,2020-06-16,employee300@company.com
+EMP-0389,Employee 389,Sales,1177943.0,3,3.7,2021-03-10,employee389@company.com
+EMP-0228,Employee 228,ENG,926875.0,20,2.9,2019-11-13,employee228@company.com
+EMP-0665,Employee 665,engineering,677243.0,3,3.1,2023-06-16,employee665@company.com
+EMP-0002,Employee 2,Engineering,,24,5.0,2018-01-04,employee2@company.com
+EMP-0200,Employee 200,engineering,1088097.0,3,2.9,2019-08-21,employee200@company.com
+EMP-0337,Employee 337, Human Resources,808792.0,12,4.2,2020-10-05,employee337@company.com
+EMP-0339,Employee 339, Human Resources,538915.0,10,4.3,2020-10-11,employee339@company.com
+EMP-0529,Employee 529,Operations,1017365.0,1,3.0,2022-05-04,employee529@company.com
+EMP-0067,Employee 67,Operations,711299.0,14,4.0,2018-07-18,employee67@company.com
+EMP-0734,Employee 734,ENG,664190.0,23,2.9,2024-01-09,employee734@company.com
+EMP-0406,Employee 406,Sales,979783.0,12,2.6,2021-04-30,employee406@company.com
+EMP-0012,Employee 12,ENG,959781.0,24,4.1,2018-02-03,employee12@company.com
+EMP-0261,Employee 261,Engineering,706213.0,2,3.4,2020-02-20,employee261@company.com
+EMP-0429,Employee 429,HR,573144.0,3,3.0,2021-07-08,employee429@company.com
+EMP-0317,Employee 317,Operations,850782.0,1,4.8,2020-08-06,employee317@company.com
+EMP-0110,Employee 110,Finance,784802.0,7,2.9,2018-11-24,employee110@company.com
+EMP-0486,Employee 486,HR,624180.0,7,3.2,2021-12-26,employee486@company.com
+EMP-0534,Employee 534,engineering,683898.0,6,4.0,2022-05-19,employee534@company.com
+EMP-0140,Employee 140,Operations,946363.0,21,4.4,2019-02-22,employee140@company.com
+EMP-0068,Employee 68,Finance,910038.0,12,4.7,2018-07-21,employee68@company.com
+EMP-0240,Employee 240,Operations,960056.0,3,3.9,2019-12-19,employee240@company.com
+EMP-0771,Employee 771, Human Resources,687673.0,10,4.3,2024-04-29,employee771@company.com
+EMP-0040,Employee 40,Sales,899932.0,24,2.9,2018-04-28,employee40@company.com
+EMP-0031,Employee 31,Finance,806978.0,7,4.1,2018-04-01,employee31@company.com
+EMP-0421,Employee 421,Operations,1562183.0,14,4.8,2021-06-14,employee421@company.com
+EMP-0210,Employee 210,Sales,707830.0,19,4.4,2019-09-20,employee210@company.com
+EMP-0211,Employee 211,engineering,1457220.0,24,4.5,2019-09-23,employee211@company.com
+EMP-0079,Employee 79,Operations,324361.0,6,3.8,2018-08-23,employee79@company.com
+EMP-0347,Employee 347,HR,539270.0,22,4.5,2020-11-04,employee347@company.com
+EMP-0232,Employee 232,Operations,1013742.0,7,4.0,2019-11-25,employee232@company.com
+EMP-0636,Employee 636,engineering,1450442.0,5,3.1,2023-03-21,employee636@company.com
+EMP-0405,Employee 405,HR,458477.0,11,4.7,2021-04-27,employee405@company.com
+EMP-0708,Employee 708, Human Resources,821930.0,20,5.0,2023-10-23,employee708@company.com
+EMP-0024,Employee 24,Finance,1032273.0,17,3.1,2018-03-11,employee24@company.com
+EMP-0205,Employee 205,Sales,989899.0,23,4.5,2019-09-05,employee205@company.com
+EMP-0399,Employee 399, Human Resources,,11,4.1,2021-04-09,employee399@company.com
+EMP-0064,Employee 64,Sales,705505.0,3,3.2,2018-07-09,employee64@company.com
+EMP-0315,Employee 315,Engineering,,21,2.8,2020-07-31,employee315@company.com
+EMP-0066,Employee 66,ENG,761973.0,3,4.1,2018-07-15,employee66@company.com
+EMP-0517,Employee 517, Human Resources,503806.0,20,2.5,2022-03-29,employee517@company.com
+EMP-0707,Employee 707,engineering,582538.0,4,4.1,2023-10-20,employee707@company.com
+EMP-0138,Employee 138,Finance,520111.0,2,0.0,2019-02-16,employee138@company.com
+EMP-0236,Employee 236,ENG,696424.0,1,3.7,2019-12-07,employee236@company.com
+EMP-0213,Employee 213,Finance,350884.0,4,4.8,2019-09-29,employee213@company.com
+EMP-0533,Employee 533,ENG,920364.0,4,3.9,2022-05-16,employee533@company.com
+EMP-0276,Employee 276,engineering,1405920.0,8,4.9,2020-04-05,missing-at-sign.com
+EMP-0445,Employee 445,Sales,1065095.0,18,3.7,2021-08-25,employee445@company.com
+EMP-0573,Employee 573,engineering,764614.0,7,2.9,2022-09-13,employee573@company.com
+EMP-0711,Employee 711,HR,631749.0,17,4.1,2023-11-01,employee711@company.com
+EMP-0413,Employee 413,Operations,1315790.0,22,4.5,2021-05-21,employee413@company.com
+EMP-0735,Employee 735, Human Resources,439052.0,21,4.0,2024-01-12,employee735@company.com
+EMP-0677,Employee 677, Human Resources,709946.0,23,4.6,2023-07-22,employee677@company.com
+EMP-0425,Employee 425,engineering,99999999.0,23,3.4,2021-06-26,employee425@company.com
+EMP-0329,Employee 329,Engineering,927296.0,5,4.8,2020-09-11,employee329@company.com
+EMP-0535,Employee 535,Finance,318721.0,6,3.5,2022-05-22,employee535@company.com
+EMP-0087,Employee 87,Engineering,808113.0,15,3.6,2018-09-16,employee87@company.com
+EMP-0334,Employee 334,Engineering,1029048.0,6,4.5,2020-09-26,employee334@company.com
+EMP-0553,Employee 553,HR,990071.0,11,4.6,2022-07-15,employee553@company.com
+EMP-0603,Employee 603,Operations,1049466.0,3,3.2,2022-12-12,employee603@company.com
+EMP-0609,Employee 609,Sales,1422337.0,24,3.6,2022-12-30,employee609@company.com
+EMP-0121,Employee 121,Sales,369554.0,22,3.2,2018-12-27,employee121@company.com
+EMP-0463,Employee 463,Finance,1052906.0,0,2.7,2021-10-18,employee463@company.com
+EMP-0209,Employee 209,engineering,250000.0,20,3.9,2019-09-17,employee209@company.com
+EMP-0169,Employee 169,Sales,912324.0,12,4.7,2019-05-20,employee169@company.com
+EMP-0530,Employee 530,HR,944862.0,17,3.1,2022-05-07,employee530@company.com
+EMP-0050,Employee 50,Sales,615018.0,1,4.0,2018-05-28,employee50@company.com
+EMP-0001,Employee 97,Finance,1164848.0,24,3.2,2018-10-16,employee97@company.com
+EMP-0156,Employee 156,ENG,881906.0,9,3.6,2019-04-11,employee156@company.com
+EMP-0310,Employee 310,Finance,400477.0,19,3.1,2020-07-16,employee310@company.com
+EMP-0543,Employee 543,HR,1064822.0,18,4.5,2022-06-15,employee543@company.com
+EMP-0199,Employee 199,Engineering,,21,2.6,2019-08-18,employee199@company.com
+EMP-0011,Employee 11, Human Resources,810333.0,15,3.8,2018-01-31,employee11@company.com
+EMP-0034,Employee 34,ENG,857976.0,20,4.7,2018-04-10,employee34@company.com
+EMP-0032,Employee 32,Engineering,1029240.0,15,2.8,2018-04-04,employee32@company.com
+EMP-0602,Employee 602,HR,966340.0,18,3.8,2022-12-09,missing-at-sign.com
+EMP-0297,Employee 297,HR,470270.0,22,2.6,2020-06-07,employee297@company.com
+EMP-0332,Employee 332,ENG,1283553.0,12,2.9,2020-09-20,employee332@company.com
+EMP-0384,Employee 384,Sales,940062.0,0,3.6,2021-02-23,employee384@company.com
+EMP-0212,Employee 212,engineering,467440.0,5,4.9,2019-09-26,employee212@company.com
+EMP-0435,Employee 435,Operations,1215885.0,11,4.7,2021-07-26,employee435@company.com
+EMP-0468,Employee 468,HR,616673.0,9,3.3,2021-11-02,employee468@company.com
+EMP-0073,Employee 73,Finance,314608.0,1,4.4,2018-08-05,employee73@company.com
+EMP-0078,Employee 78,Operations,1153099.0,13,4.4,2018-08-20,employee78@company.com
+EMP-0600,Employee 600,engineering,528162.0,14,5.0,2022-12-03,employee600@company.com
+EMP-0518,Employee 518,ENG,722853.0,22,3.7,2022-04-01,employee518@company.com
+EMP-0219,Employee 219, Human Resources,562481.0,22,3.9,2019-10-17,employee219@company.com
+EMP-0282,Employee 282, Human Resources,708871.0,15,3.3,2020-04-23,employee282@company.com
+EMP-0638,Employee 638,Finance,1349584.0,14,3.5,2023-03-27,employee638@company.com
+EMP-0663,Employee 663,HR,1050938.0,19,2.7,2023-06-10,employee663@company.com
+EMP-0356,Employee 356,Sales,1107674.0,23,4.8,2020-12-01,employee356@company.com
+EMP-0744,Employee 744,Operations,1139290.0,24,4.7,2024-02-08,employee744@company.com
+EMP-0260,Employee 260, Human Resources,392995.0,12,4.6,2020-02-17,employee260@company.com
+EMP-0364,Employee 364,Sales,1314581.0,15,3.4,2020-12-25,employee364@company.com
+EMP-0488,Employee 488,Engineering,824412.0,22,4.8,2022-01-01,employee488@company.com
+EMP-0451,Employee 451,engineering,961668.0,24,3.0,2021-09-12,employee451@company.com
+EMP-0577,Employee 577,HR,530591.0,11,3.1,2022-09-25,employee577@company.com
+EMP-0617,Employee 617, Human Resources,1086311.0,12,4.2,2023-01-23,employee617@company.com
+EMP-0214,Employee 214,HR,,15,3.0,2019-10-02,employee214@company.com
+EMP-0587,Employee 587,Finance,741155.0,3,4.3,2022-10-25,employee587@company.com
+EMP-0055,Employee 55, Human Resources,1073670.0,11,3.3,2018-06-12,employee55@company.com
+EMP-0766,Employee 766,Finance,813088.0,10,2.7,2024-04-14,employee766@company.com
+EMP-0001,Employee 545,Sales,1020400.0,16,2.7,2022-06-21,employee545@company.com
+EMP-0635,Employee 635,Engineering,744360.0,3,3.9,2023-03-18,employee635@company.com
+EMP-0267,Employee 267,HR,681618.0,11,4.0,2020-03-09,employee267@company.com
+EMP-0001,Employee 98,engineering,-50000.0,13,4.7,2018-10-19,employee98@company.com
+EMP-0430,Employee 430,engineering,701736.0,18,4.4,2021-07-11,employee430@company.com
+EMP-0001,Employee 77,ENG,890584.0,3,2.7,2018-08-17,employee77@company.com
+EMP-0286,Employee 286,HR,,1,4.2,2020-05-05,employee286@company.com
+EMP-0527,Employee 527, Human Resources,971680.0,5,3.0,2022-04-28,employee527@company.com
+EMP-0780,Employee 780, Human Resources,,14,3.4,2024-05-26,employee780@company.com
+EMP-0245,Employee 245,engineering,402012.0,5,2.8,2020-01-03,employee245@company.com
+EMP-0631,Employee 631,Finance,1070369.0,16,4.9,2023-03-06,employee631@company.com
+EMP-0432,Employee 432,engineering,868198.0,7,3.6,2021-07-17,employee432@company.com
+EMP-0003,Employee 3,ENG,1063490.0,8,4.7,2018-01-07,employee3@company.com
+EMP-0085,Employee 85,Operations,817262.0,22,3.6,2018-09-10,employee85@company.com
+EMP-0011,Employee 11, Human Resources,810333.0,15,3.8,2018-01-31,employee11@company.com
+EMP-0736,Employee 736,Finance,688419.0,7,2.9,2024-01-15,employee736@company.com
+EMP-0111,Employee 111,ENG,608201.0,9,3.1,2018-11-27,employee111@company.com
+EMP-0754,Employee 754,engineering,970934.0,20,4.2,2024-03-09,employee754@company.com
+EMP-0487,Employee 487,HR,,23,2.7,2021-12-29,employee487@company.com
+EMP-0216,Employee 216,Sales,847773.0,21,4.1,2019-10-08,employee216@company.com
+EMP-0793,Employee 793,Sales,,10,2.7,2024-07-04,employee793@company.com
+EMP-0482,Employee 482, Human Resources,1314255.0,19,3.5,2021-12-14,employee482@company.com
+EMP-0001,Employee 395, Human Resources,,23,3.6,2021-03-28,employee395@company.com
+EMP-0119,Employee 119,HR,550798.0,19,3.5,2018-12-21,employee119@company.com
+EMP-0738,Employee 738,HR,538164.0,2,3.9,2024-01-21,employee738@company.com
+EMP-0466,Employee 466,ENG,630018.0,15,4.7,2021-10-27,employee466@company.com
+EMP-0030,Employee 30,engineering,687742.0,15,0.0,2018-03-29,employee30@company.com
+EMP-0001,Employee 440,Finance,779724.0,20,3.8,2021-08-10,employee440@company.com
+EMP-0713,Employee 713,Finance,1168363.0,20,3.5,2023-11-07,employee713@company.com
+EMP-0343,Employee 343,ENG,1023666.0,22,4.2,2020-10-23,employee343@company.com
+EMP-0303,Employee 303,Finance,273716.0,0,3.8,2020-06-25,employee303@company.com
+EMP-0082,Employee 82, Human Resources,686482.0,21,4.9,2018-09-01,employee82@company.com
+EMP-0293,Employee 293,HR,614047.0,21,4.4,2020-05-26,missing-at-sign.com
+EMP-0796,Employee 796,Finance,849847.0,24,3.1,2024-07-13,employee796@company.com
+EMP-0513,Employee 513,Finance,397203.0,10,3.4,2022-03-17,employee513@company.com
+EMP-0698,Employee 698, Human Resources,904404.0,11,3.6,2023-09-23,employee698@company.com
+EMP-0447,Employee 447,ENG,0.0,4,4.3,2021-08-31,employee447@company.com
+EMP-0667,Employee 667,Operations,1062069.0,6,2.7,2023-06-22,employee667@company.com
+EMP-0719,Employee 719,HR,978161.0,17,4.6,2023-11-25,employee719@company.com
+EMP-0353,Employee 353, Human Resources,1262301.0,22,3.6,2020-11-22,employee353@company.com
+EMP-0595,Employee 595,engineering,514997.0,4,4.1,2022-11-18,employee595@company.com
+EMP-0361,Employee 361,engineering,1051508.0,11,4.8,2020-12-16,employee361@company.com
+EMP-0612,Employee 612,ENG,527136.0,7,2.8,2023-01-08,employee612@company.com
+EMP-0008,Employee 8, Human Resources,902285.0,12,3.7,2018-01-22,employee8@company.com
+EMP-0717,Employee 717,Finance,871395.0,21,4.4,2023-11-19,employee717@company.com
+EMP-0102,Employee 102,engineering,700270.0,19,3.1,2018-10-31,employee102@company.com
+EMP-0651,Employee 651,Operations,913802.0,11,3.2,2023-05-05,employee651@company.com
+EMP-0519,Employee 519,HR,753607.0,24,4.9,2022-04-04,employee519@company.com
+EMP-0752,Employee 752,Sales,381636.0,2,3.3,2024-03-03,employee752@company.com
+EMP-0328,Employee 328,Sales,971862.0,0,2.9,2020-09-08,employee328@company.com
+EMP-0003,Employee 3,ENG,1063490.0,8,4.7,2018-01-07,employee3@company.com
+EMP-0632,Employee 632,Operations,768624.0,0,6.5,2023-03-09,employee632@company.com
+EMP-0558,Employee 558,engineering,907968.0,23,3.2,2022-07-30,employee558@company.com
+EMP-0605,Employee 605,Engineering,798264.0,1,4.9,2022-12-18,employee605@company.com
+EMP-0764,Employee 764,Engineering,847480.0,1,4.6,2024-04-08,employee764@company.com
+EMP-0624,Employee 624,ENG,1205383.0,13,2.8,2023-02-13,employee624@company.com
+EMP-0001,Employee 625,HR,316669.0,15,4.8,2023-02-16,employee625@company.com
+EMP-0760,Employee 760,ENG,1182495.0,0,4.9,2024-03-27,employee760@company.com
+EMP-0520,Employee 520,HR,827531.0,18,4.0,2022-04-07,employee520@company.com
+EMP-0666,Employee 666,Operations,,10,3.1,2023-06-19,employee666@company.com
+EMP-0673,Employee 673,ENG,656018.0,21,4.0,2023-07-10,employee673@company.com
+EMP-0448,Employee 448,engineering,997288.0,17,4.3,2021-09-03,employee448@company.com
+EMP-0336,Employee 336,engineering,892743.0,21,3.1,2020-10-02,employee336@company.com
+EMP-0295,Employee 295,engineering,752060.0,4,4.8,2020-06-01,employee295@company.com
+EMP-0376,Employee 376,engineering,1075036.0,11,4.9,2021-01-30,employee376@company.com
+EMP-0080,Employee 80,Engineering,624680.0,21,3.9,2018-08-26,employee80@company.com
+EMP-0149,Employee 149,Finance,1281314.0,18,4.8,2019-03-21,employee149@company.com
+EMP-0357,Employee 357,Operations,726340.0,13,3.5,2020-12-04,employee357@company.com
+EMP-0496,Employee 496,Sales,1050541.0,9,4.1,2022-01-25,employee496@company.com
+EMP-0175,Employee 175,Sales,643238.0,20,2.8,2019-06-07,employee175@company.com
+EMP-0327,Employee 327,Operations,1135905.0,13,5.0,2020-09-05,employee327@company.com
+EMP-0301,Employee 301,HR,812539.0,18,3.4,2020-06-19,employee301@company.com
+EMP-0523,Employee 523, Human Resources,1136498.0,13,3.4,2022-04-16,employee523@company.com
+EMP-0193,Employee 193,HR,,20,3.9,2019-07-31,employee193@company.com
+EMP-0134,Employee 134,ENG,1112319.0,7,3.8,2019-02-04,employee134@company.com
+EMP-0746,Employee 746,engineering,542096.0,7,3.1,2024-02-14,employee746@company.com
+EMP-0637,Employee 637,Engineering,1103433.0,19,4.4,2023-03-24,employee637@company.com
+EMP-0491,Employee 491,Engineering,409948.0,16,3.3,2022-01-10,employee491@company.com
+EMP-0056,Employee 56,HR,628999.0,15,2.6,2018-06-15,employee56@company.com
+EMP-0434,Employee 434,Engineering,791981.0,5,6.5,2021-07-23,employee434@company.com
+EMP-0616,Employee 616,Finance,551015.0,10,3.8,2023-01-20,employee616@company.com
+EMP-0542,Employee 542,ENG,1060121.0,3,4.8,2022-06-12,employee542@company.com
+EMP-0773,Employee 773,Operations,405194.0,14,3.0,2024-05-05,employee773@company.com
+EMP-0381,Employee 381,ENG,805067.0,19,5.0,2021-02-14,employee381@company.com
+EMP-0604,Employee 604,Finance,533633.0,7,3.5,2022-12-15,employee604@company.com
+EMP-0312,Employee 312,Engineering,905311.0,19,4.5,2020-07-22,employee312@company.com
+EMP-0611,Employee 611, Human Resources,910747.0,4,3.3,2023-01-05,employee611@company.com
+EMP-0061,Employee 61,engineering,948271.0,19,3.8,2018-06-30,employee61@company.com
+EMP-0585,Employee 585,Engineering,1062798.0,4,3.0,2022-10-19,employee585@company.com
+EMP-0383,Employee 383,Operations,1600076.0,2,3.1,2021-02-20,employee383@company.com
+EMP-0598,Employee 598,Engineering,520450.0,3,3.0,2022-11-27,employee598@company.com
+EMP-0656,Employee 656,Engineering,521688.0,21,2.7,2023-05-20,employee656@company.com
+EMP-0449,Employee 449,HR,528104.0,11,3.2,2021-09-06,employee449@company.com
+EMP-0540,Employee 540,HR,1059447.0,10,2.8,2022-06-06,employee540@company.com
+EMP-0642,Employee 642, Human Resources,1199270.0,8,2.7,2023-04-08,employee642@company.com
+EMP-0776,Employee 776,Engineering,425657.0,23,2.9,2024-05-14,employee776@company.com
+EMP-0678,Employee 678,HR,1045508.0,9,3.2,2023-07-25,employee678@company.com
+EMP-0657,Employee 657,HR,927697.0,23,2.6,2023-05-23,employee657@company.com
+EMP-0091,Employee 91, Human Resources,559363.0,12,4.4,2018-09-28,employee91@company.com
+EMP-0251,Employee 251,engineering,868389.0,11,4.3,2020-01-21,employee251@company.com
+EMP-0182,Employee 182,engineering,833051.0,20,2.7,2019-06-28,employee182@company.com
+EMP-0579,Employee 579,engineering,689472.0,19,4.2,2022-10-01,employee579@company.com
+EMP-0443,Employee 443,Engineering,830992.0,18,4.3,2021-08-19,employee443@company.com
+EMP-0368,Employee 368,engineering,655847.0,14,10.0,2021-01-06,employee368@company.com
+EMP-0159,Employee 159,Sales,,10,4.0,2019-04-20,employee159@company.com
+EMP-0070,Employee 70,HR,697481.0,13,4.0,2018-07-27,employee70@company.com
+EMP-0652,Employee 652,Operations,,18,4.5,2023-05-08,employee652@company.com
+EMP-0132,Employee 132,Sales,696410.0,16,3.4,2019-01-29,employee132@company.com
+EMP-0045,Employee 45,engineering,1313993.0,3,2.7,2018-05-13,employee45@company.com
+EMP-0071,Employee 71,Sales,1211265.0,7,4.0,2018-07-30,employee71@company.com
+EMP-0661,Employee 661,Engineering,744775.0,15,4.0,2023-06-04,employee661@company.com
+EMP-0362,Employee 362,Engineering,710859.0,22,3.2,2020-12-19,employee362@company.com
+EMP-0394,Employee 394, Human Resources,728271.0,4,5.0,2021-03-25,employee394@company.com
+EMP-0255,Employee 255,HR,973538.0,1,4.6,2020-02-02,missing-at-sign.com
+EMP-0136,Employee 136,Finance,932936.0,7,4.0,2019-02-10,employee136@company.com
+EMP-0083,Employee 83,engineering,618920.0,15,3.3,2018-09-04,employee83@company.com
+EMP-0166,Employee 166,engineering,676384.0,24,4.1,2019-05-11,employee166@company.com
+EMP-0165,Employee 165,HR,683894.0,11,3.5,2019-05-08,employee165@company.com
+EMP-0029,Employee 29,Operations,,18,2.8,2018-03-26,employee29@company.com
+EMP-0792,Employee 792,Finance,894123.0,0,2.6,2024-07-01,employee792@company.com
+EMP-0194,Employee 194,ENG,1110280.0,8,3.6,2019-08-03,employee194@company.com
+EMP-0248,Employee 248,Engineering,860657.0,7,2.8,2020-01-12,employee248@company.com
+EMP-0528,Employee 528,Finance,822291.0,9,4.8,2022-05-01,employee528@company.com
+EMP-0333,Employee 333, Human Resources,726562.0,22,5.0,2020-09-23,employee333@company.com
+EMP-0137,Employee 137, Human Resources,914581.0,24,2.8,2019-02-13,employee137@company.com
+EMP-0423,Employee 423,ENG,952367.0,20,0.0,2021-06-20,employee423@company.com
+EMP-0654,Employee 654,ENG,572794.0,20,3.4,2023-05-14,employee654@company.com
+EMP-0141,Employee 141,ENG,1277459.0,5,2.7,2019-02-25,employee141@company.com
+EMP-0480,Employee 480,HR,415255.0,17,3.8,2021-12-08,employee480@company.com
+EMP-0007,Employee 7,Engineering,1362882.0,22,4.6,2018-01-19,employee7@company.com
+EMP-0532,Employee 532,Engineering,667343.0,1,5.0,2022-05-13,employee532@company.com
+EMP-0396,Employee 396,engineering,605267.0,20,3.8,2021-03-31,employee396@company.com
+EMP-0729,Employee 729,Engineering,840540.0,13,4.4,2023-12-25,employee729@company.com
+EMP-0074,Employee 74, Human Resources,1329233.0,19,4.9,2018-08-08,employee74@company.com
+EMP-0772,Employee 772,Finance,583111.0,11,2.6,2024-05-02,employee772@company.com
+EMP-0739,Employee 739, Human Resources,588934.0,15,4.2,2024-01-24,employee739@company.com
+EMP-0751,Employee 751,Finance,864683.0,13,4.1,2024-02-29,employee751@company.com
+EMP-0146,Employee 146,HR,496521.0,16,2.9,2019-03-12,employee146@company.com
+EMP-0465,Employee 465,engineering,650490.0,9,4.9,2021-10-24,employee465@company.com
+EMP-0235,Employee 235, Human Resources,565256.0,13,4.7,2019-12-04,employee235@company.com
+EMP-0221,Employee 221,HR,704444.0,22,3.3,2019-10-23,employee221@company.com
+EMP-0747,Employee 747,Operations,761932.0,3,3.2,2024-02-17,employee747@company.com
+EMP-0324,Employee 324,Finance,1005253.0,13,3.2,2020-08-27,employee324@company.com
+EMP-0133,Employee 133,Finance,556387.0,13,4.9,2019-02-01,employee133@company.com
+EMP-0382,Employee 382,Finance,891444.0,21,4.4,2021-02-17,employee382@company.com
+EMP-0266,Employee 266,Finance,1409321.0,24,3.2,2020-03-06,employee266@company.com
+EMP-0444,Employee 444,Engineering,250000.0,23,2.7,2021-08-22,employee444@company.com
+EMP-0765,Employee 765, Human Resources,1170905.0,23,3.2,2024-04-11,employee765@company.com
+EMP-0433,Employee 433,Sales,648481.0,1,2.6,2021-07-20,employee433@company.com
+EMP-0042,Employee 42,Sales,956029.0,22,4.7,2018-05-04,employee42@company.com
+EMP-0502,Employee 502,Finance,939000.0,1,4.0,2022-02-12,employee502@company.com
+EMP-0109,Employee 109,ENG,1015031.0,8,3.9,2018-11-21,employee109@company.com
+EMP-0351,Employee 351,ENG,748378.0,4,3.9,2020-11-16,employee351@company.com
+EMP-0057,Employee 57,engineering,1012799.0,21,4.7,2018-06-18,employee57@company.com
+EMP-0457,Employee 457, Human Resources,850372.0,12,4.8,2021-09-30,employee457@company.com
+EMP-0287,Employee 287,Sales,817628.0,9,2.9,2020-05-08,employee287@company.com
+EMP-0006,Employee 6,Finance,683836.0,1,3.7,2018-01-16,employee6@company.com
+EMP-0025,Employee 25,Finance,874906.0,14,4.3,2018-03-14,employee25@company.com
+EMP-0291,Employee 291,Operations,867297.0,20,4.6,2020-05-20,employee291@company.com
+EMP-0358,Employee 358,engineering,830327.0,21,2.9,2020-12-07,employee358@company.com
+EMP-0363,Employee 363,Sales,856442.0,9,4.2,2020-12-22,employee363@company.com
+EMP-0052,Employee 52,HR,1248669.0,21,3.5,2018-06-03,employee52@company.com
+EMP-0548,Employee 548,ENG,885963.0,16,4.9,2022-06-30,employee548@company.com
+EMP-0001,Employee 749,ENG,615209.0,6,2.7,2024-02-23,employee749@company.com
+EMP-0265,Employee 265,Engineering,1300178.0,3,3.1,2020-03-03,employee265@company.com
+EMP-0410,Employee 410,ENG,930845.0,15,2.7,2021-05-12,employee410@company.com
+EMP-0508,Employee 508,HR,1276997.0,19,3.5,2022-03-02,employee508@company.com
+EMP-0352,Employee 352, Human Resources,250000.0,14,4.6,2020-11-19,employee352@company.com
+EMP-0292,Employee 292,ENG,955118.0,10,4.2,2020-05-23,employee292@company.com
+EMP-0019,Employee 19,engineering,1138436.0,24,4.0,2018-02-24,employee19@company.com
+EMP-0706,Employee 706,Finance,1431235.0,9,3.6,2023-10-17,employee706@company.com
+EMP-0330,Employee 330,Finance,1318693.0,2,3.9,2020-09-14,employee330@company.com
+EMP-0084,Employee 84,HR,664086.0,0,4.4,2018-09-07,employee84@company.com
+EMP-0062,Employee 62,HR,754323.0,0,4.6,2018-07-03,employee62@company.com
+EMP-0494,Employee 494,Sales,830529.0,19,2.5,2022-01-19,employee494@company.com
+EMP-0659,Employee 659,ENG,932431.0,15,3.2,2023-05-29,employee659@company.com
+EMP-0536,Employee 536,ENG,643652.0,23,4.0,2022-05-25,employee536@company.com
+EMP-0454,Employee 454,HR,,12,2.8,2021-09-21,employee454@company.com
+EMP-0183,Employee 183,Operations,1481879.0,13,3.2,2019-07-01,employee183@company.com
+EMP-0320,Employee 320,ENG,589088.0,5,4.4,2020-08-15,employee320@company.com
+EMP-0507,Employee 507,ENG,250000.0,16,6.5,2022-02-27,employee507@company.com
+EMP-0224,Employee 224,Engineering,1019321.0,15,4.9,2019-11-01,employee224@company.com
+EMP-0777,Employee 777,Engineering,444826.0,19,3.1,2024-05-17,employee777@company.com
+EMP-0474,Employee 474,Finance,1173393.0,19,2.6,2021-11-20,employee474@company.com
+EMP-0658,Employee 658,Sales,861470.0,13,4.1,2023-05-26,employee658@company.com
+EMP-0335,Employee 335,engineering,801711.0,5,3.8,2020-09-29,employee335@company.com
+EMP-0583,Employee 583, Human Resources,895122.0,19,2.6,2022-10-13,employee583@company.com
+EMP-0500,Employee 500,Operations,387188.0,13,4.1,2022-02-06,employee500@company.com
+EMP-0177,Employee 177,ENG,683761.0,9,4.5,2019-06-13,employee177@company.com
+EMP-0676,Employee 676,Finance,,11,3.5,2023-07-19,employee676@company.com
+EMP-0539,Employee 539,HR,,20,4.1,2022-06-03,employee539@company.com
+EMP-0164,Employee 164,Engineering,988470.0,24,2.6,2019-05-05,employee164@company.com
+EMP-0249,Employee 249,Operations,903330.0,24,3.2,2020-01-15,employee249@company.com
+EMP-0526,Employee 526,Operations,903745.0,15,5.0,2022-04-25,employee526@company.com
+EMP-0722,Employee 722,ENG,250000.0,21,3.7,2023-12-04,employee722@company.com
+EMP-0075,Employee 75,Operations,602589.0,12,4.4,2018-08-11,employee75@company.com
+EMP-0478,Employee 478,Finance,665764.0,1,3.4,2021-12-02,employee478@company.com
+EMP-0412,Employee 412,Operations,513734.0,15,3.6,2021-05-18,employee412@company.com
+EMP-0105,Employee 105, Human Resources,651947.0,22,4.2,2018-11-09,employee105@company.com
+EMP-0115,Employee 115,Operations,1290538.0,12,2.5,2018-12-09,employee115@company.com
+EMP-0307,Employee 307,engineering,1276833.0,15,3.9,2020-07-07,employee307@company.com
+EMP-0093,Employee 93,Sales,1033908.0,22,4.2,2018-10-04,employee93@company.com
+EMP-0418,Employee 418,Sales,1405176.0,2,3.5,2021-06-05,employee418@company.com
+EMP-0090,Employee 90,Sales,780575.0,21,4.1,2018-09-25,employee90@company.com
+EMP-0437,Employee 437,HR,801627.0,4,3.4,2021-08-01,employee437@company.com
+EMP-0750,Employee 750,ENG,433419.0,3,3.0,2024-02-26,employee750@company.com
+EMP-0759,Employee 759,Finance,764440.0,16,3.9,2024-03-24,employee759@company.com
+EMP-0495,Employee 495,HR,1213692.0,4,4.9,2022-01-22,employee495@company.com
+EMP-0681,Employee 681,Sales,509674.0,24,3.9,2023-08-03,employee681@company.com
+EMP-0501,Employee 501,Sales,305016.0,5,2.6,2022-02-09,employee501@company.com
+EMP-0012,Employee 12,ENG,959781.0,24,4.1,2018-02-03,employee12@company.com
+EMP-0498,Employee 498,engineering,1002687.0,10,4.9,2022-01-31,employee498@company.com
+EMP-0044,Employee 44,ENG,865061.0,5,2.7,2018-05-10,employee44@company.com
+EMP-0043,Employee 43,engineering,1365814.0,11,2.9,2018-05-07,missing-at-sign.com
+EMP-0168,Employee 168,Operations,1039899.0,10,4.0,2019-05-17,employee168@company.com
+EMP-0715,Employee 715,Engineering,1330336.0,23,4.2,2023-11-13,employee715@company.com
+EMP-0623,Employee 623,Operations,791132.0,7,4.9,2023-02-10,employee623@company.com
+EMP-0740,Employee 740,Finance,662907.0,9,2.5,2024-01-27,employee740@company.com
+EMP-0179,Employee 179,HR,1100405.0,4,3.3,2019-06-19,employee179@company.com
+EMP-0538,Employee 538,HR,-50000.0,19,3.9,2022-05-31,employee538@company.com
+EMP-0774,Employee 774, Human Resources,958628.0,10,4.7,2024-05-08,employee774@company.com
+EMP-0178,Employee 178,Finance,834968.0,13,3.9,2019-06-16,employee178@company.com
+EMP-0782,Employee 782,Sales,1681553.0,20,3.9,2024-06-01,employee782@company.com
+EMP-0568,Employee 568,Sales,,18,4.6,2022-08-29,employee568@company.com
+EMP-0258,Employee 258,ENG,800084.0,24,4.8,2020-02-11,employee258@company.com
+EMP-0366,Employee 366,Sales,713390.0,13,3.9,2020-12-31,employee366@company.com
+EMP-0479,Employee 479,Operations,1010530.0,8,4.7,2021-12-05,employee479@company.com
+EMP-0016,Employee 16,HR,805453.0,19,4.5,2018-02-15,employee16@company.com
+EMP-0004,Employee 4,HR,868093.0,12,4.4,2018-01-10,employee4@company.com
+EMP-0426,Employee 426,ENG,474666.0,8,3.7,2021-06-29,employee426@company.com
+EMP-0257,Employee 257,ENG,1267802.0,18,4.1,2020-02-08,employee257@company.com
+EMP-0378,Employee 378,ENG,1060655.0,3,3.2,2021-02-05,employee378@company.com
+EMP-0397,Employee 397,Engineering,893204.0,23,4.8,2021-04-03,employee397@company.com
+EMP-0345,Employee 345,Finance,896345.0,8,2.6,2020-10-29,employee345@company.com
+EMP-0670,Employee 670,Engineering,943594.0,5,2.9,2023-07-01,employee670@company.com
+EMP-0424,Employee 424,Operations,781705.0,0,3.4,2021-06-23,employee424@company.com
+EMP-0010,Employee 10,Sales,1059199.0,20,2.9,2018-01-28,employee10@company.com
+EMP-0753,Employee 753,Engineering,635467.0,23,4.8,2024-03-06,employee753@company.com
+EMP-0325,Employee 325,Operations,1002417.0,4,3.7,2020-08-30,employee325@company.com
+EMP-0591,Employee 591,Operations,1102592.0,4,4.5,2022-11-06,employee591@company.com
+EMP-0010,Employee 10,Sales,1059199.0,20,2.9,2018-01-28,employee10@company.com
+EMP-0250,Employee 250,Sales,762197.0,7,3.1,2020-01-18,employee250@company.com
+EMP-0023,Employee 23,HR,951984.0,13,4.6,2018-03-08,employee23@company.com
+EMP-0222,Employee 222,Finance,1066178.0,1,2.7,2019-10-26,employee222@company.com
+EMP-0555,Employee 555,Operations,802791.0,7,3.8,2022-07-21,employee555@company.com
+EMP-0728,Employee 728,Sales,1067045.0,5,4.7,2023-12-22,employee728@company.com
+EMP-0800,Employee 800,Finance,678394.0,17,5.0,2024-07-25,employee800@company.com
+EMP-0685,Employee 685,Sales,599766.0,7,4.9,2023-08-15,employee685@company.com
+EMP-0341,Employee 341,ENG,474012.0,2,3.8,2020-10-17,employee341@company.com
+EMP-0778,Employee 778, Human Resources,807830.0,18,2.8,2024-05-20,missing-at-sign.com
+EMP-0204,Employee 204,HR,1124289.0,16,3.5,2019-09-02,employee204@company.com
+EMP-0238,Employee 238,HR,945118.0,1,3.1,2019-12-13,employee238@company.com
+EMP-0094,Employee 94, Human Resources,430580.0,15,4.3,2018-10-07,employee94@company.com
+EMP-0669,Employee 669,ENG,872407.0,7,4.5,2023-06-28,employee669@company.com
+EMP-0369,Employee 369,HR,,24,2.9,2021-01-09,employee369@company.com
+EMP-0522,Employee 522,Finance,1069697.0,21,6.5,2022-04-13,employee522@company.com
+EMP-0285,Employee 285,Finance,1015097.0,10,3.3,2020-05-02,employee285@company.com
+EMP-0185,Employee 185,Engineering,862073.0,17,2.8,2019-07-07,employee185@company.com
+EMP-0660,Employee 660,engineering,508517.0,16,4.5,2023-06-01,employee660@company.com
+EMP-0589,Employee 589,ENG,910280.0,16,2.7,2022-10-31,employee589@company.com
+EMP-0154,Employee 154,Engineering,1097363.0,18,4.6,2019-04-05,employee154@company.com
+EMP-0076,Employee 76,engineering,1360310.0,21,3.3,2018-08-14,employee76@company.com
+EMP-0537,Employee 537,Finance,903921.0,22,3.6,2022-05-28,employee537@company.com
+EMP-0795,Employee 795,engineering,1072444.0,2,2.8,2024-07-10,employee795@company.com
+EMP-0278,Employee 278, Human Resources,1290726.0,24,3.0,2020-04-11,employee278@company.com
+EMP-0069,Employee 69,ENG,573411.0,22,4.5,2018-07-24,employee69@company.com
+EMP-0714,Employee 714,Engineering,474804.0,23,3.2,2023-11-10,employee714@company.com
+EMP-0189,Employee 189,Operations,1054089.0,19,3.2,2019-07-19,employee189@company.com
+EMP-0272,Employee 272,ENG,1333598.0,22,4.5,2020-03-24,employee272@company.com
+EMP-0237,Employee 237,Operations,802887.0,23,3.0,2019-12-10,employee237@company.com
+EMP-0089,Employee 89,HR,318837.0,14,3.8,2018-09-22,employee89@company.com
+EMP-0693,Employee 693,Sales,894340.0,24,3.5,2023-09-08,employee693@company.com
+EMP-0118,Employee 118,Sales,1126105.0,4,2.6,2018-12-18,employee118@company.com
+EMP-0126,Employee 126,Finance,565173.0,3,4.6,2019-01-11,employee126@company.com
+EMP-0671,Employee 671,Sales,773640.0,14,2.7,2023-07-04,employee671@company.com
+EMP-0290,Employee 290,HR,1181664.0,7,4.6,2020-05-17,employee290@company.com
+EMP-0239,Employee 239,Finance,838568.0,0,4.8,2019-12-16,employee239@company.com
+EMP-0001,Employee 1,engineering,679612.0,12,2.9,2018-01-01,employee1@company.com
+EMP-0007,Employee 7,Engineering,1362882.0,22,4.6,2018-01-19,employee7@company.com
+EMP-0452,Employee 452,Finance,250000.0,3,3.7,2021-09-15,employee452@company.com
+EMP-0712,Employee 712,Sales,703078.0,22,4.8,2023-11-04,employee712@company.com
+EMP-0629,Employee 629,engineering,610386.0,0,2.7,2023-02-28,employee629@company.com
+EMP-0279,Employee 279,engineering,1178240.0,15,4.2,2020-04-14,employee279@company.com
+EMP-0634,Employee 634, Human Resources,754810.0,18,3.7,2023-03-15,employee634@company.com
+EMP-0117,Employee 117,engineering,655768.0,22,4.0,2018-12-15,employee117@company.com
+EMP-0229,Employee 229,Engineering,528287.0,16,4.6,2019-11-16,employee229@company.com
+EMP-0674,Employee 674,ENG,1071969.0,8,3.2,2023-07-13,employee674@company.com
+EMP-0001,Employee 427,Operations,1195895.0,24,3.6,2021-07-02,employee427@company.com
+EMP-0441,Employee 441,engineering,1271757.0,0,2.9,2021-08-13,employee441@company.com
+EMP-0275,Employee 275, Human Resources,420868.0,2,5.0,2020-04-02,employee275@company.com
+EMP-0319,Employee 319,ENG,603413.0,1,4.9,2020-08-12,employee319@company.com
+EMP-0559,Employee 559,Engineering,958623.0,13,3.5,2022-08-02,employee559@company.com
+EMP-0145,Employee 145,Finance,1385993.0,24,4.5,2019-03-09,employee145@company.com
+EMP-0586,Employee 586,HR,911404.0,12,3.7,2022-10-22,employee586@company.com
+EMP-0515,Employee 515,ENG,713888.0,12,3.2,2022-03-23,employee515@company.com
+EMP-0742,Employee 742,Engineering,1213795.0,9,4.7,2024-02-02,employee742@company.com
+EMP-0594,Employee 594,ENG,945073.0,2,4.5,2022-11-15,employee594@company.com
+EMP-0370,Employee 370, Human Resources,487409.0,24,4.3,2021-01-12,employee370@company.com
+EMP-0269,Employee 269,engineering,250000.0,6,3.9,2020-03-15,employee269@company.com
+EMP-0576,Employee 576,Operations,1344197.0,9,4.5,2022-09-22,employee576@company.com
+EMP-0308,Employee 308,Engineering,1285588.0,24,3.8,2020-07-10,employee308@company.com
+EMP-0311,Employee 311,Finance,845389.0,16,3.8,2020-07-19,employee311@company.com
+EMP-0458,Employee 458,HR,808316.0,22,2.8,2021-10-03,employee458@company.com
+EMP-0047,Employee 47,engineering,,12,4.2,2018-05-19,employee47@company.com
+EMP-0350,Employee 350,ENG,768601.0,3,4.3,2020-11-13,employee350@company.com
+EMP-0372,Employee 372,Sales,683282.0,12,4.5,2021-01-18,employee372@company.com
+EMP-0531,Employee 531, Human Resources,,3,4.3,2022-05-10,employee531@company.com
+EMP-0262,Employee 262,Sales,1196626.0,1,4.0,2020-02-23,employee262@company.com
+EMP-0196,Employee 196,HR,1092533.0,3,3.7,2019-08-09,employee196@company.com
+EMP-0015,Employee 15,Engineering,774754.0,15,4.5,2018-02-12,employee15@company.com
+EMP-0683,Employee 683,Engineering,1327039.0,3,4.5,2023-08-09,employee683@company.com
+EMP-0108,Employee 108,engineering,497234.0,4,3.8,2018-11-18,employee108@company.com
+EMP-0060,Employee 60,ENG,415062.0,20,3.2,2018-06-27,employee60@company.com
+EMP-0630,Employee 630,Operations,913370.0,24,2.7,2023-03-03,employee630@company.com
+EMP-0446,Employee 446,ENG,1227240.0,24,4.4,2021-08-28,employee446@company.com
+EMP-0101,Employee 101,Sales,867480.0,9,4.8,2018-10-28,employee101@company.com
+EMP-0484,Employee 484,Finance,992855.0,24,2.6,2021-12-20,employee484@company.com
+EMP-0733,Employee 733,Engineering,585507.0,3,3.2,2024-01-06,employee733@company.com
+EMP-0592,Employee 592,Operations,927866.0,22,3.8,2022-11-09,employee592@company.com
+EMP-0704,Employee 704,Sales,836342.0,11,3.0,2023-10-11,employee704@company.com
+EMP-0180,Employee 180,Finance,1194650.0,21,3.7,2019-06-22,employee180@company.com
+EMP-0305,Employee 305,Sales,373372.0,11,2.8,2020-07-01,employee305@company.com
+EMP-0014,Employee 14,Sales,612997.0,9,3.3,2018-02-09,employee14@company.com
+EMP-0483,Employee 483,Finance,581217.0,6,3.2,2021-12-17,employee483@company.com
+EMP-0786,Employee 786,ENG,609393.0,0,3.9,2024-06-13,employee786@company.com
+EMP-0150,Employee 150,Sales,874451.0,3,3.8,2019-03-24,employee150@company.com
+EMP-0125,Employee 125,engineering,1306067.0,22,4.8,2019-01-08,employee125@company.com
+EMP-0645,Employee 645,HR,948553.0,12,3.7,2023-04-17,employee645@company.com
+EMP-0709,Employee 709, Human Resources,1153212.0,8,2.8,2023-10-26,employee709@company.com
+EMP-0186,Employee 186,Finance,1038060.0,3,2.8,2019-07-10,employee186@company.com
+EMP-0549,Employee 549,Engineering,1212162.0,12,4.3,2022-07-03,employee549@company.com
+EMP-0051,Employee 51,Sales,1086041.0,20,4.2,2018-05-31,employee51@company.com
+EMP-0781,Employee 781,Finance,1094574.0,9,4.5,2024-05-29,employee781@company.com
+EMP-0005,Employee 5,engineering,1032450.0,11,4.4,2018-01-13,employee5@company.com
+EMP-0514,Employee 514,ENG,837991.0,24,4.7,2022-03-20,employee514@company.com
+EMP-0322,Employee 322,engineering,893311.0,10,3.8,2020-08-21,employee322@company.com
+EMP-0354,Employee 354,Operations,782701.0,1,4.6,2020-11-25,employee354@company.com
+EMP-0755,Employee 755,Finance,1315554.0,1,3.1,2024-03-12,employee755@company.com
+EMP-0143,Employee 143,Finance,618933.0,7,4.5,2019-03-03,employee143@company.com
+EMP-0371,Employee 371,Finance,587044.0,22,3.6,2021-01-15,employee371@company.com
+EMP-0142,Employee 142,Engineering,99999999.0,15,3.5,2019-02-28,employee142@company.com
+EMP-0400,Employee 400,HR,1286297.0,9,4.0,2021-04-12,employee400@company.com
+EMP-0264,Employee 264,Operations,1430753.0,9,2.5,2020-02-29,employee264@company.com
+EMP-0321,Employee 321,HR,1244948.0,8,4.5,2020-08-18,employee321@company.com
+EMP-0020,Employee 20,Operations,1260775.0,22,4.6,2018-02-27,employee20@company.com
+EMP-0173,Employee 173,ENG,951666.0,3,3.3,2019-06-01,employee173@company.com
+EMP-0799,Employee 799,Finance,498995.0,15,4.8,2024-07-22,employee799@company.com
+EMP-0313,Employee 313,Sales,643018.0,14,4.2,2020-07-25,employee313@company.com
+EMP-0391,Employee 391,engineering,615895.0,20,3.5,2021-03-16,employee391@company.com
+EMP-0001,Employee 761,ENG,250000.0,19,4.5,2024-03-30,employee761@company.com
+EMP-0013,Employee 13,Engineering,,16,3.5,2018-02-06,employee13@company.com
+EMP-0408,Employee 408, Human Resources,693257.0,19,3.2,2021-05-06,employee408@company.com
+EMP-0409,Employee 409, Human Resources,,11,3.3,2021-05-09,employee409@company.com
+EMP-0306,Employee 306,HR,747402.0,6,4.1,2020-07-04,employee306@company.com
+EMP-0355,Employee 355,engineering,452488.0,20,3.4,2020-11-28,employee355@company.com
+EMP-0026,Employee 26, Human Resources,667693.0,19,2.7,2018-03-17,employee26@company.com
+EMP-0606,Employee 606,Sales,776075.0,22,2.9,2022-12-21,employee606@company.com
+EMP-0170,Employee 170, Human Resources,1190506.0,7,4.0,2019-05-23,employee170@company.com
+EMP-0039,Employee 39,ENG,778888.0,2,3.8,2018-04-25,employee39@company.com
+EMP-0176,Employee 176,ENG,331505.0,12,2.5,2019-06-10,employee176@company.com
+EMP-0246,Employee 246,Sales,,13,4.1,2020-01-06,employee246@company.com
+EMP-0299,Employee 299, Human Resources,650610.0,3,3.3,2020-06-13,employee299@company.com
+EMP-0679,Employee 679,Finance,853214.0,2,2.8,2023-07-28,employee679@company.com
+EMP-0417,Employee 417,ENG,601641.0,6,3.5,2021-06-02,employee417@company.com
+EMP-0001,Employee 653, Human Resources,1253910.0,21,4.4,2023-05-11,employee653@company.com
+EMP-0273,Employee 273, Human Resources,816639.0,4,4.0,2020-03-27,employee273@company.com
+EMP-0621,Employee 621, Human Resources,585568.0,7,3.7,2023-02-04,employee621@company.com
+EMP-0155,Employee 155,HR,1281967.0,17,3.9,2019-04-08,employee155@company.com
+EMP-0127,Employee 127,engineering,840688.0,19,3.1,2019-01-14,missing-at-sign.com
+EMP-0450,Employee 450,ENG,949834.0,24,3.9,2021-09-09,employee450@company.com
+EMP-0580,Employee 580,engineering,770377.0,23,4.3,2022-10-04,employee580@company.com
+EMP-0342,Employee 342,HR,308629.0,23,4.1,2020-10-20,employee342@company.com
+EMP-0431,Employee 431,Engineering,1792393.0,22,3.3,2021-07-14,employee431@company.com
+EMP-0288,Employee 288, Human Resources,908787.0,23,4.7,2020-05-11,employee288@company.com
+EMP-0114,Employee 114,ENG,865512.0,19,4.1,2018-12-06,employee114@company.com
+EMP-0649,Employee 649,ENG,1113893.0,3,2.7,2023-04-29,employee649@company.com
+EMP-0174,Employee 174,Engineering,1369026.0,0,4.1,2019-06-04,employee174@company.com
+EMP-0360,Employee 360,Operations,1071318.0,7,4.8,2020-12-13,employee360@company.com
+EMP-0584,Employee 584,Engineering,928358.0,8,4.4,2022-10-16,employee584@company.com
+EMP-0058,Employee 58,engineering,444493.0,14,3.4,2018-06-21,employee58@company.com
+EMP-0560,Employee 560,Engineering,1154957.0,19,3.3,2022-08-05,employee560@company.com
+EMP-0223,Employee 223,ENG,1278178.0,19,2.9,2019-10-29,employee223@company.com
+EMP-0281,Employee 281,ENG,-50000.0,6,4.4,2020-04-20,employee281@company.com
+EMP-0018,Employee 18,engineering,1437868.0,24,3.1,2018-02-21,employee18@company.com
+EMP-0128,Employee 128,engineering,897083.0,1,2.6,2019-01-17,employee128@company.com
+EMP-0323,Employee 323,Engineering,1016974.0,0,4.4,2020-08-24,employee323@company.com
+EMP-0256,Employee 256,ENG,727224.0,19,4.5,2020-02-05,employee256@company.com
+EMP-0546,Employee 546,Engineering,1352998.0,23,2.8,2022-06-24,employee546@company.com
+EMP-0471,Employee 471,HR,757422.0,18,4.8,2021-11-11,employee471@company.com
+EMP-0607,Employee 607,ENG,1293318.0,7,4.2,2022-12-24,employee607@company.com
+EMP-0469,Employee 469,Finance,746382.0,5,3.9,2021-11-05,employee469@company.com
+EMP-0784,Employee 784,Finance,1232791.0,10,3.0,2024-06-07,employee784@company.com
+EMP-0191,Employee 191,Sales,809341.0,15,4.8,2019-07-25,employee191@company.com
+EMP-0116,Employee 116,HR,645679.0,21,3.1,2018-12-12,employee116@company.com
+EMP-0524,Employee 524,ENG,752774.0,10,3.8,2022-04-19,employee524@company.com
+EMP-0721,Employee 721,Operations,946887.0,22,4.3,2023-12-01,employee721@company.com
+EMP-0552,Employee 552,HR,1000407.0,10,3.1,2022-07-12,employee552@company.com
+EMP-0095,Employee 95,Operations,734393.0,20,3.7,2018-10-10,employee95@company.com
+EMP-0181,Employee 181,ENG,1072067.0,3,4.9,2019-06-25,employee181@company.com
+EMP-0302,Employee 302,Operations,599074.0,18,4.7,2020-06-22,employee302@company.com
+EMP-0626,Employee 626,HR,995288.0,2,2.7,2023-02-19,employee626@company.com
+EMP-0590,Employee 590,Operations,401655.0,6,2.8,2022-11-03,employee590@company.com
+EMP-0599,Employee 599,ENG,1231812.0,9,2.7,2022-11-30,employee599@company.com
+EMP-0569,Employee 569,HR,695975.0,0,4.6,2022-09-01,employee569@company.com
+EMP-0618,Employee 618,Engineering,857733.0,12,4.5,2023-01-26,employee618@company.com
+EMP-0726,Employee 726,Operations,983745.0,21,4.1,2023-12-16,employee726@company.com
+EMP-0550,Employee 550,Finance,786092.0,2,2.5,2022-07-06,employee550@company.com
+EMP-0006,Employee 6,Finance,683836.0,1,3.7,2018-01-16,employee6@company.com
+EMP-0001,Employee 1,engineering,679612.0,12,2.9,2018-01-01,employee1@company.com
+EMP-0046,Employee 46,Engineering,1151255.0,15,2.9,2018-05-16,employee46@company.com
+EMP-0741,Employee 741,ENG,1151010.0,3,3.8,2024-01-30,employee741@company.com
+EMP-0158,Employee 158,engineering,1292213.0,17,3.6,2019-04-17,employee158@company.com
+EMP-0614,Employee 614,Engineering,770048.0,13,4.2,2023-01-14,employee614@company.com
+EMP-0172,Employee 172,Sales,,15,3.0,2019-05-29,employee172@company.com
+EMP-0017,Employee 17,Finance,874996.0,0,3.8,2018-02-18,employee17@company.com
+EMP-0512,Employee 512,Engineering,1318615.0,15,4.8,2022-03-14,employee512@company.com
+EMP-0049,Employee 49, Human Resources,1308879.0,9,4.3,2018-05-25,employee49@company.com
+EMP-0790,Employee 790,Operations,1083274.0,0,3.4,2024-06-25,employee790@company.com
+EMP-0516,Employee 516,Sales,1164184.0,16,3.6,2022-03-26,employee516@company.com
+EMP-0570,Employee 570,ENG,322114.0,23,4.0,2022-09-04,employee570@company.com
+EMP-0481,Employee 481,Finance,653512.0,1,3.3,2021-12-11,employee481@company.com
+EMP-0284,Employee 284,Finance,1063490.0,16,4.9,2020-04-29,employee284@company.com
+EMP-0544,Employee 544,Engineering,457927.0,13,3.9,2022-06-18,employee544@company.com
+EMP-0226,Employee 226,Operations,515994.0,3,4.9,2019-11-07,employee226@company.com
+EMP-0027,Employee 27, Human Resources,1085497.0,10,4.6,2018-03-20,employee27@company.com
+EMP-0641,Employee 641,Engineering,858981.0,18,3.5,2023-04-05,employee641@company.com
+EMP-0438,Employee 438,Sales,837174.0,1,3.5,2021-08-04,employee438@company.com
+EMP-0365,Employee 365,ENG,,14,3.6,2020-12-28,employee365@company.com
+EMP-0230,Employee 230,Finance,1263462.0,13,3.9,2019-11-19,employee230@company.com
+EMP-0038,Employee 38,Operations,736201.0,5,2.9,2018-04-22,employee38@company.com
+EMP-0785,Employee 785, Human Resources,352322.0,18,4.9,2024-06-10,employee785@company.com
+EMP-0375,Employee 375,ENG,717064.0,6,4.0,2021-01-27,employee375@company.com
+EMP-0470,Employee 470,Sales,1213853.0,19,3.9,2021-11-08,employee470@company.com
+EMP-0787,Employee 787,Sales,843012.0,5,2.6,2024-06-16,employee787@company.com
+EMP-0694,Employee 694,HR,875822.0,24,4.5,2023-09-11,employee694@company.com
+EMP-0762,Employee 762,ENG,902487.0,18,2.7,2024-04-02,employee762@company.com
+EMP-0195,Employee 195,engineering,665364.0,12,4.8,2019-08-06,employee195@company.com
+EMP-0696,Employee 696,Sales,821068.0,12,3.7,2023-09-17,employee696@company.com
+EMP-0705,Employee 705,Finance,922403.0,18,3.8,2023-10-14,employee705@company.com
+EMP-0504,Employee 504,Sales,1262969.0,22,2.7,2022-02-18,employee504@company.com
+EMP-0789,Employee 789,Sales,355325.0,0,2.9,2024-06-22,employee789@company.com
+EMP-0680,Employee 680,HR,620079.0,2,3.6,2023-07-31,employee680@company.com
+EMP-0788,Employee 788,HR,916054.0,20,3.0,2024-06-19,employee788@company.com
+EMP-0163,Employee 163,Engineering,730646.0,8,3.1,2019-05-02,employee163@company.com
+EMP-0582,Employee 582,Sales,1124978.0,24,2.9,2022-10-10,employee582@company.com
+EMP-0153,Employee 153,Engineering,627454.0,0,3.7,2019-04-02,employee153@company.com
+EMP-0757,Employee 757,Engineering,,14,3.9,2024-03-18,employee757@company.com
+EMP-0581,Employee 581, Human Resources,909134.0,8,2.9,2022-10-07,employee581@company.com
+EMP-0622,Employee 622,ENG,,20,3.7,2023-02-07,employee622@company.com
+EMP-0112,Employee 112,engineering,954671.0,22,4.7,2018-11-30,employee112@company.com
+EMP-0227,Employee 227,engineering,747803.0,0,3.5,2019-11-10,employee227@company.com
+EMP-0571,Employee 571,Engineering,,14,2.9,2022-09-07,employee571@company.com
+EMP-0104,Employee 104,Finance,1054529.0,24,2.8,2018-11-06,employee104@company.com
+EMP-0422,Employee 422,Engineering,592565.0,8,3.0,2021-06-17,employee422@company.com
+EMP-0420,Employee 420,engineering,1023228.0,18,4.1,2021-06-11,employee420@company.com
+EMP-0120,Employee 120,HR,1063870.0,11,4.9,2018-12-24,employee120@company.com
+EMP-0054,Employee 54, Human Resources,1280043.0,10,2.6,2018-06-09,employee54@company.com
+EMP-0152,Employee 152,Engineering,1502708.0,15,4.6,2019-03-30,employee152@company.com
+EMP-0404,Employee 404,HR,705764.0,2,2.7,2021-04-24,employee404@company.com
+EMP-0769,Employee 769,engineering,673038.0,21,2.6,2024-04-23,employee769@company.com
+EMP-0208,Employee 208,ENG,1113876.0,23,4.7,2019-09-14,employee208@company.com
+EMP-0689,Employee 689,Sales,694093.0,13,3.5,2023-08-27,employee689@company.com
+EMP-0639,Employee 639,HR,779576.0,17,5.0,2023-03-30,employee639@company.com
+EMP-0009,Employee 9,Operations,759304.0,7,2.6,2018-01-25,employee9@company.com
+EMP-0797,Employee 797,HR,697059.0,11,4.2,2024-07-16,employee797@company.com
+EMP-0037,Employee 37,Operations,1138131.0,10,2.9,2018-04-19,employee37@company.com
+EMP-0453,Employee 453,Operations,1180335.0,15,3.8,2021-09-18,employee453@company.com
+EMP-0254,Employee 254, Human Resources,1276100.0,15,2.7,2020-01-30,employee254@company.com
+EMP-0304,Employee 304, Human Resources,1108499.0,23,3.9,2020-06-28,employee304@company.com
+EMP-0008,Employee 8, Human Resources,902285.0,12,3.7,2018-01-22,employee8@company.com
+EMP-0572,Employee 572,ENG,570009.0,17,3.1,2022-09-10,employee572@company.com
+EMP-0588,Employee 588,HR,866933.0,1,3.7,2022-10-28,employee588@company.com
+EMP-0596,Employee 596,HR,685344.0,11,2.8,2022-11-21,employee596@company.com
+EMP-0263,Employee 263,Engineering,1310919.0,1,4.3,2020-02-26,employee263@company.com
+EMP-0298,Employee 298,Operations,1260725.0,4,2.7,2020-06-10,employee298@company.com
+EMP-0415,Employee 415,HR,450052.0,15,3.2,2021-05-27,employee415@company.com
+EMP-0151,Employee 151,Sales,,24,4.1,2019-03-27,employee151@company.com
+EMP-0767,Employee 767,engineering,679569.0,5,4.0,2024-04-17,employee767@company.com
+EMP-0724,Employee 724,Finance,579567.0,22,4.9,2023-12-10,employee724@company.com
+EMP-0551,Employee 551,HR,758353.0,24,3.1,2022-07-09,employee551@company.com
+EMP-0489,Employee 489,HR,-50000.0,3,3.2,2022-01-04,employee489@company.com
+EMP-0148,Employee 148,Operations,923582.0,6,3.8,2019-03-18,missing-at-sign.com
+EMP-0147,Employee 147,Finance,449287.0,24,4.3,2019-03-15,missing-at-sign.com
+EMP-0001,Employee 597,Engineering,876925.0,2,2.5,2022-11-24,employee597@company.com
+EMP-0758,Employee 758,engineering,1023024.0,6,4.7,2024-03-21,employee758@company.com
+EMP-0610,Employee 610,Finance,250000.0,17,3.9,2023-01-02,employee610@company.com
+EMP-0349,Employee 349,Operations,1203172.0,7,3.3,2020-11-10,employee349@company.com
+EMP-0464,Employee 464,HR,884847.0,20,2.6,2021-10-21,employee464@company.com
+EMP-0326,Employee 326,Engineering,1381740.0,23,3.1,2020-09-02,employee326@company.com
+EMP-0187,Employee 187,Operations,,6,2.7,2019-07-13,employee187@company.com
+EMP-0124,Employee 124,engineering,729163.0,22,4.0,2019-01-05,employee124@company.com
+EMP-0695,Employee 695,engineering,1132283.0,10,4.3,2023-09-14,employee695@company.com
+EMP-0144,Employee 144,HR,761530.0,23,3.6,2019-03-06,employee144@company.com
+EMP-0779,Employee 779,Operations,539299.0,24,3.2,2024-05-23,employee779@company.com
+EMP-0198,Employee 198,ENG,996749.0,8,2.9,2019-08-15,employee198@company.com
+EMP-0280,Employee 280,Sales,630430.0,17,3.9,2020-04-17,employee280@company.com
+EMP-0294,Employee 294,Sales,980540.0,13,4.7,2020-05-29,employee294@company.com
+EMP-0401,Employee 401,Finance,1374064.0,5,3.5,2021-04-15,employee401@company.com
+EMP-0123,Employee 123, Human Resources,798431.0,9,3.2,2019-01-02,employee123@company.com
+EMP-0184,Employee 184,Sales,657129.0,14,4.2,2019-07-04,employee184@company.com
+EMP-0203,Employee 203,Finance,998044.0,12,4.6,2019-08-30,employee203@company.com
+EMP-0439,Employee 439,HR,700204.0,20,4.0,2021-08-07,employee439@company.com
+EMP-0247,Employee 247,Finance,1093322.0,2,5.0,2020-01-09,employee247@company.com
+EMP-0416,Employee 416,HR,1114160.0,1,4.4,2021-05-30,employee416@company.com
+EMP-0723,Employee 723,engineering,367068.0,5,3.9,2023-12-07,employee723@company.com
+EMP-0130,Employee 130, Human Resources,1189194.0,15,4.1,2019-01-23,employee130@company.com
+EMP-0403,Employee 403,HR,630437.0,12,3.5,2021-04-21,employee403@company.com
+EMP-0688,Employee 688,engineering,271737.0,8,4.6,2023-08-24,employee688@company.com
+EMP-0650,Employee 650,Sales,746035.0,1,5.0,2023-05-02,employee650@company.com
+EMP-0743,Employee 743, Human Resources,603432.0,3,4.9,2024-02-05,employee743@company.com
+EMP-0220,Employee 220,Engineering,1142498.0,13,4.5,2019-10-20,employee220@company.com
+EMP-0745,Employee 745,engineering,815591.0,0,4.9,2024-02-11,employee745@company.com
+EMP-0619,Employee 619,Sales,714958.0,6,4.4,2023-01-29,employee619@company.com
+EMP-0783,Employee 783,Engineering,886297.0,4,4.5,2024-06-04,employee783@company.com
+EMP-0686,Employee 686,engineering,590896.0,2,3.6,2023-08-18,employee686@company.com
+EMP-0627,Employee 627, Human Resources,772929.0,24,4.9,2023-02-22,employee627@company.com
+EMP-0387,Employee 387,HR,397393.0,17,3.2,2021-03-04,employee387@company.com
+EMP-0791,Employee 791,Sales,949010.0,10,3.1,2024-06-28,employee791@company.com
+EMP-0510,Employee 510,Engineering,1020790.0,20,4.6,2022-03-08,employee510@company.com
+EMP-0268,Employee 268,Sales,471334.0,6,3.9,2020-03-12,employee268@company.com
+EMP-0672,Employee 672,Sales,587664.0,12,3.0,2023-07-07,employee672@company.com
+EMP-0442,Employee 442,HR,790463.0,0,4.2,2021-08-16,employee442@company.com
+EMP-0497,Employee 497, Human Resources,927828.0,8,4.8,2022-01-28,employee497@company.com
+EMP-0113,Employee 113,Sales,1062570.0,16,4.2,2018-12-03,employee113@company.com
+EMP-0233,Employee 233, Human Resources,1051943.0,17,4.8,2019-11-28,employee233@company.com
+EMP-0710,Employee 710, Human Resources,852291.0,6,4.8,2023-10-29,employee710@company.com
+EMP-0608,Employee 608,Sales,1473062.0,12,3.7,2022-12-27,employee608@company.com
+EMP-0374,Employee 374,Finance,,0,2.7,2021-01-24,employee374@company.com
+EMP-0234,Employee 234,ENG,838840.0,9,4.3,2019-12-01,employee234@company.com
+EMP-0644,Employee 644,Finance,1364087.0,2,4.8,2023-04-14,employee644@company.com
+EMP-0318,Employee 318,Engineering,,21,3.3,2020-08-09,employee318@company.com
+EMP-0411,Employee 411,Operations,905964.0,19,3.9,2021-05-15,employee411@company.com
+EMP-0732,Employee 732,Operations,,18,2.8,2024-01-03,employee732@company.com
+EMP-0359,Employee 359,ENG,654790.0,22,4.6,2020-12-10,employee359@company.com
+EMP-0259,Employee 259,engineering,1068058.0,8,3.0,2020-02-14,employee259@company.com
+EMP-0628,Employee 628, Human Resources,,5,4.1,2023-02-25,employee628@company.com
+EMP-0633,Employee 633, Human Resources,840493.0,19,3.0,2023-03-12,employee633@company.com
+EMP-0283,Employee 283,Finance,1152898.0,14,3.5,2020-04-26,employee283@company.com
+EMP-0377,Employee 377,ENG,822315.0,1,2.7,2021-02-02,employee377@company.com
+EMP-0385,Employee 385, Human Resources,1274974.0,22,3.5,2021-02-26,employee385@company.com
+EMP-0225,Employee 225,HR,1252511.0,9,2.6,2019-11-04,employee225@company.com
+EMP-0775,Employee 775, Human Resources,-50000.0,13,4.9,2024-05-11,employee775@company.com
+EMP-0668,Employee 668,Finance,709246.0,24,4.8,2023-06-25,employee668@company.com
+EMP-0473,Employee 473,Sales,250000.0,11,3.9,2021-11-17,employee473@company.com
+EMP-0348,Employee 348,ENG,808873.0,2,3.8,2020-11-07,employee348@company.com
+EMP-0506,Employee 506,Engineering,324323.0,3,4.1,2022-02-24,employee506@company.com
+EMP-0640,Employee 640,Finance,1012380.0,13,3.1,2023-04-02,employee640@company.com
+EMP-0004,Employee 4,HR,868093.0,12,4.4,2018-01-10,employee4@company.com
+EMP-0756,Employee 756,ENG,781077.0,5,3.3,2024-03-15,employee756@company.com
+EMP-0737,Employee 737,Engineering,,22,2.5,2024-01-18,employee737@company.com
+EMP-0620,Employee 620,HR,929942.0,8,3.1,2023-02-01,employee620@company.com
+EMP-0697,Employee 697, Human Resources,346034.0,22,4.0,2023-09-20,employee697@company.com
+EMP-0646,Employee 646,Sales,784408.0,18,3.4,2023-04-20,employee646@company.com
+EMP-0690,Employee 690,Finance,811904.0,24,4.3,2023-08-30,employee690@company.com
+EMP-0557,Employee 557,engineering,713034.0,0,2.7,2022-07-27,employee557@company.com
+EMP-0578,Employee 578,Sales,99999999.0,19,4.2,2022-09-28,employee578@company.com
+EMP-0086,Employee 86,ENG,-50000.0,17,4.9,2018-09-13,employee86@company.com
+EMP-0243,Employee 243,Operations,928223.0,24,2.5,2019-12-28,employee243@company.com
+EMP-0160,Employee 160,ENG,1087106.0,15,4.1,2019-04-23,employee160@company.com
+EMP-0525,Employee 525,Finance,808124.0,13,2.6,2022-04-22,employee525@company.com
+EMP-0036,Employee 36, Human Resources,807027.0,22,3.7,2018-04-16,employee36@company.com
+EMP-0541,Employee 541,Operations,1225329.0,12,2.6,2022-06-09,employee541@company.com
+EMP-0171,Employee 171,ENG,250000.0,1,3.1,2019-05-26,employee171@company.com
+EMP-0655,Employee 655, Human Resources,805691.0,23,4.2,2023-05-17,employee655@company.com
+EMP-0699,Employee 699,HR,694471.0,3,3.9,2023-09-26,employee699@company.com
+EMP-0691,Employee 691,HR,654877.0,11,3.4,2023-09-02,employee691@company.com
+EMP-0768,Employee 768,Operations,826497.0,16,3.0,2024-04-20,employee768@company.com
+EMP-0096,Employee 96,Operations,1126682.0,13,3.1,2018-10-13,employee96@company.com
+EMP-0564,Employee 564, Human Resources,719371.0,12,4.2,2022-08-17,employee564@company.com
+EMP-0241,Employee 241,ENG,491141.0,3,4.5,2019-12-22,employee241@company.com
+EMP-0001,Employee 575,Operations,,15,4.9,2022-09-19,employee575@company.com
+EMP-0461,Employee 461,Finance,814835.0,23,4.8,2021-10-12,employee461@company.com
+EMP-0554,Employee 554,HR,674774.0,7,2.7,2022-07-18,employee554@company.com
+EMP-0716,Employee 716, Human Resources,1360814.0,1,2.8,2023-11-16,employee716@company.com
+EMP-0207,Employee 207,engineering,489136.0,2,4.2,2019-09-11,employee207@company.com
+EMP-0393,Employee 393,Engineering,886135.0,1,4.0,2021-03-22,employee393@company.com
+EMP-0398,Employee 398,ENG,928630.0,24,2.8,2021-04-06,employee398@company.com
+EMP-0692,Employee 692,Finance,1425785.0,24,4.8,2023-09-05,employee692@company.com
+EMP-0218,Employee 218,Engineering,885486.0,8,3.5,2019-10-14,employee218@company.com
+EMP-0005,Employee 5,engineering,1032450.0,11,4.4,2018-01-13,employee5@company.com
+EMP-0643,Employee 643,HR,971601.0,7,4.3,2023-04-11,employee643@company.com
+EMP-0731,Employee 731,Operations,971420.0,7,3.7,2023-12-31,employee731@company.com
+EMP-0613,Employee 613,HR,875607.0,18,3.6,2023-01-11,employee613@company.com
+EMP-0547,Employee 547, Human Resources,1253599.0,11,3.1,2022-06-27,employee547@company.com
+EMP-0684,Employee 684,engineering,796599.0,17,3.2,2023-08-12,employee684@company.com
+EMP-0099,Employee 99,Operations,1118769.0,0,4.2,2018-10-22,missing-at-sign.com
+EMP-0574,Employee 574,Engineering,754868.0,9,4.8,2022-09-16,employee574@company.com
+EMP-0407,Employee 407,Engineering,719105.0,7,10.0,2021-05-03,employee407@company.com
+EMP-0503,Employee 503,Sales,551437.0,19,3.0,2022-02-15,employee503@company.com
+EMP-0048,Employee 48,Operations,1080899.0,6,4.0,2018-05-22,employee48@company.com
+EMP-0033,Employee 33,Operations,1116402.0,15,4.8,2018-04-07,employee33@company.com
+EMP-0201,Employee 201,HR,825672.0,11,3.2,2019-08-24,employee201@company.com
+EMP-0135,Employee 135,Sales,928374.0,8,3.3,2019-02-07,employee135@company.com
+EMP-0028,Employee 28, Human Resources,809830.0,14,3.2,2018-03-23,employee28@company.com
+EMP-0718,Employee 718,engineering,953607.0,9,3.2,2023-11-22,employee718@company.com
+EMP-0231,Employee 231, Human Resources,1236421.0,12,3.6,2019-11-22,employee231@company.com
+EMP-0490,Employee 490,ENG,,1,3.9,2022-01-07,employee490@company.com
+EMP-0379,Employee 379,HR,614437.0,18,3.6,2021-02-08,employee379@company.com
+EMP-0289,Employee 289,Finance,250000.0,12,2.6,2020-05-14,employee289@company.com
+EMP-0419,Employee 419,Sales,1262516.0,8,4.1,2021-06-08,employee419@company.com
+EMP-0675,Employee 675,HR,913076.0,4,2.9,2023-07-16,employee675@company.com
+EMP-0001,Employee 392,Engineering,1888667.0,4,3.3,2021-03-19,employee392@company.com
+EMP-0593,Employee 593,ENG,1087707.0,23,4.6,2022-11-12,employee593@company.com
+EMP-0499,Employee 499,Engineering,616909.0,6,3.7,2022-02-03,employee499@company.com
+EMP-0139,Employee 139, Human Resources,999476.0,18,3.4,2019-02-19,employee139@company.com
+EMP-0063,Employee 63,HR,,22,5.0,2018-07-06,employee63@company.com
+EMP-0472,Employee 472,Finance,784936.0,5,4.8,2021-11-14,employee472@company.com
+EMP-0648,Employee 648,Finance,720599.0,15,3.7,2023-04-26,employee648@company.com
+EMP-0129,Employee 129,Sales,818748.0,10,2.6,2019-01-20,employee129@company.com
+EMP-0794,Employee 794, Human Resources,651654.0,15,4.0,2024-07-07,employee794@company.com
+EMP-0521,Employee 521,Sales,852467.0,0,4.3,2022-04-10,employee521@company.com
+EMP-0065,Employee 65,Finance,838165.0,4,4.9,2018-07-12,employee65@company.com
+EMP-0015,Employee 15,Engineering,774754.0,15,4.5,2018-02-12,employee15@company.com
+EMP-0157,Employee 157, Human Resources,1032949.0,3,4.1,2019-04-14,employee157@company.com
+EMP-0041,Employee 41, Human Resources,737478.0,18,3.4,2018-05-01,employee41@company.com
+EMP-0493,Employee 493,Engineering,,5,2.6,2022-01-16,employee493@company.com
+EMP-0380,Employee 380, Human Resources,932350.0,21,3.1,2021-02-11,employee380@company.com
+EMP-0188,Employee 188,ENG,795659.0,7,3.6,2019-07-16,missing-at-sign.com
+EMP-0217,Employee 217,Engineering,1164677.0,2,4.7,2019-10-11,employee217@company.com
+EMP-0053,Employee 53,ENG,649051.0,2,4.2,2018-06-06,employee53@company.com
+EMP-0338,Employee 338,Engineering,250000.0,18,4.5,2020-10-08,employee338@company.com
+EMP-0720,Employee 720,ENG,752589.0,24,3.7,2023-11-28,employee720@company.com
+EMP-0725,Employee 725,HR,637989.0,8,4.5,2023-12-13,employee725@company.com
+EMP-0296,Employee 296,Operations,1361458.0,6,2.7,2020-06-04,employee296@company.com
+EMP-0702,Employee 702,engineering,585375.0,17,3.0,2023-10-05,employee702@company.com
+EMP-0252,Employee 252, Human Resources,770463.0,1,4.6,2020-01-24,employee252@company.com
+EMP-0727,Employee 727,Sales,897045.0,2,3.6,2023-12-19,employee727@company.com
+EMP-0462,Employee 462,Sales,1155305.0,22,4.4,2021-10-15,employee462@company.com
+EMP-0456,Employee 456,engineering,524268.0,22,2.8,2021-09-27,employee456@company.com
+EMP-0013,Employee 13,Engineering,,16,3.5,2018-02-06,employee13@company.com
+EMP-0270,Employee 270,Sales,913756.0,4,2.5,2020-03-18,employee270@company.com
+EMP-0202,Employee 202,Engineering,481744.0,11,4.2,2019-08-27,employee202@company.com
+EMP-0162,Employee 162,engineering,1226798.0,0,3.3,2019-04-29,employee162@company.com
+EMP-0556,Employee 556,HR,1183132.0,3,2.6,2022-07-24,employee556@company.com
+EMP-0730,Employee 730,Sales,843769.0,2,4.5,2023-12-28,employee730@company.com
+EMP-0402,Employee 402,Finance,1173674.0,19,5.0,2021-04-18,employee402@company.com
+EMP-0703,Employee 703,Finance,844215.0,7,3.9,2023-10-08,employee703@company.com
+EMP-0001,Employee 477,engineering,1012503.0,14,4.4,2021-11-29,employee477@company.com
+EMP-0001,Employee 106,HR,991357.0,9,4.2,2018-11-12,employee106@company.com
+EMP-0566,Employee 566,ENG,440197.0,8,3.1,2022-08-23,employee566@company.com
+EMP-0390,Employee 390,Operations,391613.0,23,3.1,2021-03-13,employee390@company.com
+EMP-0002,Employee 2,Engineering,,24,5.0,2018-01-04,employee2@company.com
+EMP-0763,Employee 763,Operations,563966.0,24,4.9,2024-04-05,employee763@company.com
+EMP-0562,Employee 562,ENG,948748.0,21,3.9,2022-08-11,missing-at-sign.com
+EMP-0081,Employee 81,HR,662734.0,23,4.4,2018-08-29,employee81@company.com
+EMP-0206,Employee 206,ENG,927413.0,17,4.4,2019-09-08,employee206@company.com
+EMP-0035,Employee 35,Engineering,894106.0,1,4.0,2018-04-13,employee35@company.com
+EMP-0509,Employee 509,Sales,867903.0,17,5.0,2022-03-05,employee509@company.com
+EMP-0428,Employee 428,Engineering,,14,0.0,2021-07-05,employee428@company.com
+EMP-0455,Employee 455, Human Resources,809374.0,2,4.3,2021-09-24,employee455@company.com
+EMP-0367,Employee 367,Sales,1271272.0,23,4.9,2021-01-03,employee367@company.com
+EMP-0092,Employee 92, Human Resources,821544.0,6,4.3,2018-10-01,employee92@company.com
+EMP-0340,Employee 340,Operations,629504.0,16,4.0,2020-10-14,employee340@company.com
+EMP-0565,Employee 565,Sales,668675.0,1,4.3,2022-08-20,employee565@company.com
+EMP-0346,Employee 346,Sales,1222590.0,15,3.4,2020-11-01,employee346@company.com
+EMP-0242,Employee 242,Finance,,2,5.0,2019-12-25,missing-at-sign.com
+EMP-0014,Employee 14,Sales,612997.0,9,3.3,2018-02-09,employee14@company.com
+EMP-0316,Employee 316,engineering,976958.0,2,3.5,2020-08-03,employee316@company.com
+EMP-0601,Employee 601,Engineering,1365350.0,5,2.9,2022-12-06,employee601@company.com
+EMP-0388,Employee 388,engineering,978197.0,6,4.6,2021-03-07,employee388@company.com
+EMP-0274,Employee 274,engineering,1363763.0,22,4.3,2020-03-30,employee274@company.com
+EMP-0167,Employee 167,Operations,577258.0,11,3.3,2019-05-14,missing-at-sign.com
+EMP-0009,Employee 9,Operations,759304.0,7,2.6,2018-01-25,employee9@company.com
+EMP-0647,Employee 647,ENG,608653.0,3,4.1,2023-04-23,employee647@company.com
+EMP-0485,Employee 485,ENG,869070.0,18,4.8,2021-12-23,employee485@company.com
+EMP-0001,Employee 798,Finance,946245.0,22,2.7,2024-07-19,employee798@company.com
+EMP-0505,Employee 505,Finance,488081.0,9,5.0,2022-02-21,employee505@company.com
+EMP-0244,Employee 244,Engineering,1160658.0,22,3.4,2019-12-31,employee244@company.com
+EMP-0001,Employee 567,Engineering,1082927.0,22,2.8,2022-08-26,employee567@company.com
+EMP-0563,Employee 563,Finance,1221742.0,14,2.7,2022-08-14,employee563@company.com
+EMP-0687,Employee 687, Human Resources,1127836.0,7,4.3,2023-08-21,employee687@company.com
+EMP-0190,Employee 190,Operations,596711.0,8,4.4,2019-07-22,employee190@company.com
+EMP-0700,Employee 700,Engineering,668883.0,22,2.9,2023-09-29,employee700@company.com
+EMP-0476,Employee 476,Sales,1053334.0,2,3.9,2021-11-26,employee476@company.com
+EMP-0682,Employee 682,engineering,-50000.0,18,4.7,2023-08-06,employee682@company.com
+EMP-0511,Employee 511,Finance,477969.0,15,3.5,2022-03-11,employee511@company.com
+EMP-0059,Employee 59,HR,502411.0,10,3.8,2018-06-24,employee59@company.com
+EMP-0475,Employee 475,HR,749134.0,17,3.6,2021-11-23,employee475@company.com
+EMP-0561,Employee 561,ENG,838775.0,5,4.5,2022-08-08,employee561@company.com
+EMP-0748,Employee 748,Finance,628732.0,6,4.1,2024-02-20,employee748@company.com
+EMP-0253,Employee 253,Engineering,439362.0,5,2.6,2020-01-27,employee253@company.com
+EMP-0022,Employee 22, Human Resources,1017909.0,22,4.1,2018-03-05,employee22@company.com
+EMP-0314,Employee 314,engineering,1283813.0,18,4.0,2020-07-28,employee314@company.com
+EMP-0460,Employee 460,engineering,836428.0,1,4.8,2021-10-09,employee460@company.com
+EMP-0161,Employee 161,Sales,,6,2.9,2019-04-26,employee161@company.com
+EMP-0277,Employee 277,ENG,864123.0,7,4.3,2020-04-08,employee277@company.com
+EMP-0192,Employee 192, Human Resources,819161.0,2,2.7,2019-07-28,employee192@company.com
+EMP-0386,Employee 386,Sales,1176835.0,16,3.0,2021-03-01,employee386@company.com
+EMP-0414,Employee 414,HR,911066.0,21,4.1,2021-05-24,employee414@company.com
+EMP-0492,Employee 492,Finance,834723.0,17,3.9,2022-01-13,employee492@company.com
+EMP-0344,Employee 344,ENG,558706.0,21,4.5,2020-10-26,employee344@company.com
+EMP-0770,Employee 770,HR,824407.0,9,3.7,2024-04-26,employee770@company.com
+EMP-0309,Employee 309,ENG,971691.0,19,3.9,2020-07-13,employee309@company.com
+EMP-0662,Employee 662,Sales,380740.0,19,2.8,2023-06-07,employee662@company.com
+EMP-0131,Employee 131,Sales,,12,2.8,2019-01-26,employee131@company.com
+EMP-0664,Employee 664,Sales,721565.0,24,4.6,2023-06-13,employee664@company.com
+EMP-0100,Employee 100,HR,939491.0,24,3.6,2018-10-25,employee100@company.com
+EMP-0373,Employee 373,engineering,1015697.0,11,4.8,2021-01-21,employee373@company.com
+EMP-0088,Employee 88, Human Resources,952384.0,19,4.8,2018-09-19,employee88@company.com
+EMP-0459,Employee 459,Sales,1133091.0,21,4.0,2021-10-06,employee459@company.com
+EMP-0331,Employee 331,Sales,343341.0,22,4.4,2020-09-17,employee331@company.com
+EMP-0215,Employee 215, Human Resources,983710.0,17,3.8,2019-10-05,employee215@company.com
+EMP-0467,Employee 467,Engineering,654826.0,18,4.2,2021-10-30,employee467@company.com
+EMP-0122,Employee 122,Finance,554048.0,17,4.6,2018-12-30,employee122@company.com
+EMP-0615,Employee 615,ENG,416192.0,20,4.4,2023-01-17,employee615@company.com
+EMP-0021,Employee 21,Finance,250000.0,19,4.5,2018-03-02,employee21@company.com
+EMP-0701,Employee 701,HR,,2,4.9,2023-10-02,employee701@company.com
+EMP-0072,Employee 72,Sales,965976.0,13,3.7,2018-08-02,employee72@company.com
+EMP-0107,Employee 107,Engineering,505351.0,12,4.9,2018-11-15,employee107@company.com
+EMP-0271,Employee 271,Operations,812377.0,0,3.9,2020-03-21,employee271@company.com
+EMP-0436,Employee 436,engineering,825115.0,22,4.9,2021-07-29,employee436@company.com
+EMP-0103,Employee 103,HR,932528.0,4,4.0,2018-11-03,employee103@company.com

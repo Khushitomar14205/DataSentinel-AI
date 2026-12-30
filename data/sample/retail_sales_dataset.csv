@@ -1,0 +1,1531 @@
+order_id,order_date,product,category,quantity,unit_price,discount_pct,region,sales_rep
+ORD-000655,2024-07-09,Headphones,Electronics,2,10141.24,2.0,East,Rep-6
+ORD-000077,2024-01-23,Laptop,ELECTRONICS,9,64796.5,14.0,North,Rep-10
+ORD-000317,2024-04-02,Chair,electronics,8,5378.63,2.3,West,Rep-6
+ORD-001348,2025-01-27,Laptop,Clothing,1,42632.52,9.0,East,Rep-1
+ORD-000572,2024-06-15,Phone,Clothing,7,,22.2,South,Rep-9
+ORD-000919,2024-09-24,Phone, Clothing,1,17130.44,28.7,north,Rep-8
+ORD-000755,2024-08-07,Laptop,Furniture,1,250.37,24.0,South,Rep-11
+ORD-000001,2024-01-01,Rice 5kg,Electronics,8,6165.79,6.3,north,Rep-14
+ORD-001340,2025-01-25,Rice 5kg,Clothing,5,21071.8,27.8,South,Rep-8
+ORD-001194,2024-12-13,Rice 5kg,Groceries,9,66090.43,4.4,North,Rep-1
+ORD-001084,2024-11-11,Chair,Groceries,10,41913.63,13.4,South,Rep-2
+ORD-000875,2024-09-11,Headphones, Clothing,7,8351.47,13.9,South,Rep-9
+ORD-001271,2025-01-05,Shirt,ELECTRONICS,2,9526.35,33.9,north,Rep-4
+ORD-000019,2024-01-06,Rice 5kg,Groceries,8,34659.92,6.4,South,Rep-9
+ORD-000986,2024-10-14,Laptop,Groceries,10,17502.31,29.2,north,Rep-3
+ORD-001415,2025-02-16,Phone,Groceries,4,14477.08,39.0,North,Rep-3
+ORD-001499,2025-03-12,Laptop,Clothing,7,14182.77,34.9,South,Rep-15
+ORD-000031,2024-01-09,Shirt,Electronics,4,67089.91,18.2,North,Rep-2
+ORD-000050,2024-01-15,Headphones,electronics,4,33956.01,39.3,North,Rep-18
+ORD-000241,2024-03-11,Rice 5kg,electronics,10,30601.73,11.9,East,Rep-13
+ORD-000310,2024-03-31,Rice 5kg,electronics,10,894.38,33.6,East,
+ORD-000353,2024-04-12,Phone,Furniture,4,47283.13,19.1,North,Rep-16
+ORD-000125,2024-02-06,Laptop,Furniture,5,63628.43,8.5,West,Rep-12
+ORD-001158,2024-12-03,Laptop, Clothing,3,21125.87,4.0,South,Rep-2
+ORD-000651,2024-07-08,Shirt,Clothing,8,73620.93,17.7,West,Rep-12
+ORD-000071,2024-01-21,Rice 5kg,ELECTRONICS,10,40904.38,24.7,East,Rep-10
+ORD-001498,2025-03-12,Phone,Furniture,10,49580.95,38.0,West,Rep-19
+ORD-000702,2024-07-23,Rice 5kg,Furniture,11,42447.51,11.9,West,Rep-5
+ORD-001103,2024-11-17,Phone,ELECTRONICS,2,13518.82,35.5,East,
+ORD-001317,2025-01-18,Headphones,Electronics,7,20247.53,26.0,North,
+ORD-001104,2024-11-17,Phone,Furniture,9,74693.57,33.0,West,Rep-10
+ORD-001314,2025-01-17,Chair, Clothing,8,59813.49,1.0,South,Rep-20
+ORD-001482,2025-03-07,Phone,Furniture,7,33838.42,2.1,north,Rep-14
+ORD-000584,2024-06-19,Laptop,ELECTRONICS,9,74828.32,23.7,North,Rep-18
+ORD-001217,2024-12-20,Shirt,Electronics,7,,2.0,South,Rep-1
+ORD-001302,2025-01-14,Shirt,electronics,4,45765.23,32.9,North,Rep-19
+ORD-000501,2024-05-25,Rice 5kg,Clothing,8,12269.79,30.1,South,Rep-4
+ORD-001401,2025-02-12,Shirt,Furniture,9,24956.01,28.6,north,Rep-4
+ORD-001189,2024-12-12,Chair, Clothing,7,3144.35,38.6,North,Rep-20
+ORD-000486,2024-05-21,Headphones,ELECTRONICS,5,10554.91,8.9,north,Rep-17
+ORD-000883,2024-09-14,Laptop,ELECTRONICS,6,73595.21,27.7,West,Rep-13
+ORD-000950,2024-10-03,Phone,Furniture,5,29126.15,10.1,West,Rep-20
+ORD-000611,2024-06-26,Phone, Clothing,7,69374.52,30.9,South,Rep-6
+ORD-000491,2024-05-22,Headphones,Clothing,5,61508.63,36.0,South,Rep-8
+ORD-000354,2024-04-12,Phone,electronics,1,72543.13,15.9,South,Rep-18
+ORD-000262,2024-03-17,Headphones,Electronics,9,47634.37,9.1,South,
+ORD-000060,2024-01-18,Shirt,Clothing,9,72953.69,32.1,South,
+ORD-001038,2024-10-29,Chair,ELECTRONICS,7,73887.6,24.5,North,Rep-5
+ORD-000539,2024-06-05,Headphones,Clothing,7,6645.52,5.7,West,Rep-7
+ORD-001174,2024-12-08,Headphones,ELECTRONICS,2,57634.05,19.8,north,Rep-7
+ORD-000260,2024-03-16,Headphones,Electronics,9,2982.45,39.0,South,Rep-15
+ORD-000766,2024-08-11,Shirt,ELECTRONICS,5,12528.53,25.0,West,Rep-15
+ORD-001496,2025-03-12,Rice 5kg, Clothing,2,21043.45,8.3,West,Rep-6
+ORD-001099,2024-11-16,Laptop,Clothing,1,38633.25,29.1,South,Rep-8
+ORD-001188,2024-12-12,Rice 5kg,Clothing,3,74733.26,14.5,West,Rep-3
+ORD-000463,2024-05-14,Phone,electronics,10,,26.0,north,Rep-9
+ORD-000052,2024-01-15,Laptop,Electronics,3,61664.75,17.5,South,Rep-18
+ORD-000472,2024-05-17,Phone,electronics,5,14102.76,24.6,North,Rep-4
+ORD-000345,2024-04-10,Phone,Clothing,3,,10.6,North,Rep-7
+ORD-000678,2024-07-16,Rice 5kg,ELECTRONICS,1,56965.35,23.2,East,Rep-7
+ORD-000304,2024-03-29,Chair,Electronics,1,70709.86,17.4,South,Rep-19
+ORD-000869,2024-09-10,Shirt,Groceries,5,17843.01,37.8,north,Rep-14
+ORD-000024,2024-01-07,Headphones,Furniture,2,42163.39,29.5,West,Rep-1
+ORD-000590,2024-06-20,Shirt,electronics,1,7117.37,27.4,north,Rep-12
+ORD-001409,2025-02-14,Rice 5kg,Groceries,7,23753.9,11.2,South,Rep-6
+ORD-000462,2024-05-14,Phone,Furniture,1,40001.32,32.2,north,Rep-11
+ORD-000859,2024-09-07,Phone,electronics,9,44657.3,-10.0,East,Rep-7
+ORD-000765,2024-08-10,Laptop,Clothing,1,15539.52,31.1,north,Rep-15
+ORD-000760,2024-08-09,Phone,Clothing,10,57985.62,37.9,East,Rep-12
+ORD-000169,2024-02-19,Headphones,Clothing,8,15104.48,20.9,West,Rep-7
+ORD-001479,2025-03-07,Rice 5kg,Electronics,9,58796.09,23.0,North,Rep-5
+ORD-000561,2024-06-12,Shirt,Groceries,0,359.74,4.8,West,Rep-1
+ORD-000568,2024-06-14,Chair, Clothing,2,13222.45,26.6,North,Rep-14
+ORD-001478,2025-03-06,Rice 5kg, Clothing,10,43302.81,1.6,north,Rep-17
+ORD-000238,2024-03-10,Shirt, Clothing,0,68667.2,28.4,north,Rep-17
+ORD-000908,2024-09-21,Shirt,ELECTRONICS,3,44698.19,0.7,north,Rep-10
+ORD-001117,2024-11-21,Phone,Clothing,2,26968.69,17.5,north,
+ORD-000421,2024-05-02,Laptop,electronics,9,8041.92,11.6,East,Rep-9
+ORD-001329,2025-01-22,Rice 5kg,Furniture,3,20047.19,30.4,South,Rep-8
+ORD-000100,2024-01-29,Laptop,Groceries,10,3670.74,21.2,West,Rep-10
+ORD-000022,2024-01-07,Headphones, Clothing,6,70805.43,19.0,North,Rep-11
+ORD-000825,2024-08-28,Laptop,electronics,3,65351.29,37.2,East,Rep-11
+ORD-000416,2024-05-01,Chair,Electronics,6,32743.38,4.3,East,Rep-11
+ORD-000068,2024-01-20,Shirt,Clothing,2,64442.7,39.6,West,Rep-13
+ORD-001106,2024-11-18,Headphones,Electronics,5,56093.16,25.8,East,Rep-11
+ORD-000248,2024-03-13,Chair,Groceries,4,59120.56,18.3,West,Rep-15
+ORD-001177,2024-12-09,Rice 5kg,Groceries,7,35053.61,2.7,West,Rep-4
+ORD-000789,2024-08-17,Headphones,Furniture,7,55309.5,19.8,East,Rep-7
+ORD-001353,2025-01-29,Chair,Electronics,1,,27.8,East,Rep-15
+ORD-000839,2024-09-01,Chair, Clothing,1,42993.36,22.3,West,Rep-10
+ORD-000555,2024-06-10,Headphones,Clothing,2,30324.72,38.5,East,Rep-20
+ORD-000810,2024-08-23,Headphones,Furniture,3,64530.83,36.2,South,
+ORD-000124,2024-02-05,Phone,Furniture,4,15902.6,8.5,north,Rep-14
+ORD-001133,2024-11-26,Phone,Groceries,11,25562.89,27.7,West,Rep-2
+ORD-001384,2025-02-07,Phone,Groceries,7,5163.48,10.8,East,Rep-4
+ORD-000423,2024-05-03,Laptop,Electronics,4,15892.62,18.3,north,Rep-3
+ORD-001064,2024-11-06,Laptop,ELECTRONICS,4,62349.46,18.2,South,
+ORD-001122,2024-11-22,Shirt,Groceries,9,10720.81,23.1,North,Rep-5
+ORD-001027,2024-10-26,Shirt,electronics,11,49171.48,20.1,East,Rep-12
+ORD-001449,2025-02-26,Laptop,Clothing,3,42085.59,33.6,West,Rep-18
+ORD-000985,2024-10-14,Chair,Groceries,7,4068.34,29.1,South,Rep-19
+ORD-001260,2025-01-02,Shirt,Clothing,2,62633.89,0.3,North,Rep-18
+ORD-000240,2024-03-10,Headphones,Furniture,11,25822.7,4.8,South,Rep-4
+ORD-000368,2024-04-17,Shirt,ELECTRONICS,11,61344.09,29.2,West,Rep-18
+ORD-000482,2024-05-20,Rice 5kg,Furniture,10,40005.4,39.2,East,Rep-4
+ORD-000020,2024-01-06,Shirt,Clothing,2,11162.28,0.3,West,Rep-8
+ORD-001400,2025-02-12,Laptop,Groceries,11,9526.87,37.9,South,Rep-2
+ORD-000013,2024-01-04,Headphones,ELECTRONICS,1,4923.15,4.2,West,Rep-5
+ORD-000991,2024-10-15,Headphones,electronics,7,5276.26,33.6,East,Rep-10
+ORD-001324,2025-01-20,Chair,Furniture,4,8332.03,10.3,West,Rep-9
+ORD-000030,2024-01-09,Shirt,ELECTRONICS,4,31485.84,38.2,East,Rep-17
+ORD-001030,2024-10-27,Chair,electronics,10,528.86,32.0,north,Rep-15
+ORD-000343,2024-04-09,Headphones,Furniture,1,28633.58,0.9,South,Rep-12
+ORD-000847,2024-09-03,Headphones,electronics,5,49321.08,31.9,South,Rep-20
+ORD-000417,2024-05-01,Rice 5kg,electronics,2,8022.99,17.3,north,Rep-15
+ORD-000066,2024-01-19,Laptop,electronics,5,4190.73,8.5,North,Rep-15
+ORD-000359,2024-04-14,Chair,Furniture,11,28590.26,13.0,North,Rep-3
+ORD-001233,2024-12-25,Headphones, Clothing,1,3212.24,5.4,North,Rep-18
+ORD-001259,2025-01-01,Rice 5kg, Clothing,10,36550.46,38.4,North,Rep-20
+ORD-001036,2024-10-28,Headphones,Clothing,2,36326.29,4.8,north,Rep-19
+ORD-001175,2024-12-08,Chair,ELECTRONICS,9,1388.18,35.0,South,Rep-5
+ORD-000142,2024-02-11,Laptop,ELECTRONICS,4,48858.4,8.6,South,Rep-19
+ORD-000800,2024-08-21,Headphones,Groceries,9,39571.06,1.8,north,Rep-6
+ORD-000951,2024-10-04,Headphones,Clothing,4,42650.06,32.0,north,
+ORD-000515,2024-05-29,Phone,Furniture,9,48587.42,9.4,South,Rep-17
+ORD-000725,2024-07-30,Laptop, Clothing,7,48427.31,0.2,East,
+ORD-000276,2024-03-21,Headphones,electronics,3,14345.36,20.9,East,Rep-19
+ORD-001275,2025-01-06,Chair,electronics,1,29907.5,18.3,north,Rep-16
+ORD-001108,2024-11-18,Chair,Electronics,10,62407.19,1.9,East,Rep-2
+ORD-000514,2024-05-29,Shirt, Clothing,10,52255.92,39.5,South,Rep-18
+ORD-000627,2024-07-01,Shirt,Furniture,9,55079.19,4.0,West,Rep-5
+ORD-001139,2024-11-27,Rice 5kg,Electronics,5,41697.52,33.1,South,Rep-11
+ORD-001044,2024-10-31,Headphones,Clothing,5,30519.52,31.3,South,Rep-5
+ORD-000926,2024-09-26,Shirt, Clothing,9,69405.67,19.6,South,Rep-3
+ORD-001007,2024-10-20,Laptop,Furniture,-2,53429.63,29.3,East,Rep-13
+ORD-000045,2024-01-13,Headphones,Groceries,2,28223.11,8.8,South,Rep-7
+ORD-001277,2025-01-07,Headphones,electronics,5,58552.84,22.0,East,Rep-19
+ORD-000271,2024-03-19,Headphones,ELECTRONICS,8,35868.01,28.3,South,Rep-18
+ORD-000406,2024-04-28,Chair,Groceries,6,68877.72,19.0,South,Rep-19
+ORD-001090,2024-11-13,Headphones,Groceries,11,10500.17,12.0,North,Rep-9
+ORD-000116,2024-02-03,Rice 5kg, Clothing,5,63729.16,26.3,north,Rep-7
+ORD-001058,2024-11-04,Chair,electronics,7,15503.49,-10.0,East,Rep-11
+ORD-001001,2024-10-18,Rice 5kg,ELECTRONICS,1,70633.96,28.8,north,Rep-20
+ORD-000793,2024-08-19,Rice 5kg,Groceries,6,12030.42,24.0,East,Rep-4
+ORD-000528,2024-06-02,Phone,ELECTRONICS,6,26084.64,39.3,East,Rep-18
+ORD-000433,2024-13-45,Laptop,Furniture,4,13666.68,36.6,South,Rep-14
+ORD-000894,2024-09-17,Rice 5kg,electronics,7,10296.45,38.8,South,Rep-18
+ORD-001197,2024-12-14,Phone, Clothing,2,43962.75,4.8,North,Rep-12
+ORD-000079,2024-01-23,Rice 5kg, Clothing,2,71150.52,28.2,North,Rep-11
+ORD-001234,2024-12-25,Phone,ELECTRONICS,11,47244.6,25.6,north,Rep-13
+ORD-000029,2024-01-09,Headphones,Groceries,6,33544.63,19.9,South,Rep-16
+ORD-000937,2024-09-30,Headphones,Groceries,3,56283.34,21.0,north,Rep-14
+ORD-001081,2024-11-11,Headphones,ELECTRONICS,2,38052.22,18.6,West,Rep-7
+ORD-000630,2024-07-02,Laptop,Clothing,8,50080.67,12.4,North,Rep-13
+ORD-001043,2024-10-30,Shirt,Electronics,8,8288.66,18.7,West,
+ORD-000016,2024-01-05,Phone, Clothing,8,46439.27,38.3,north,Rep-8
+ORD-001118,2024-11-21,Chair, Clothing,3,51673.24,7.5,north,Rep-18
+ORD-001028,2024-10-26,Shirt,ELECTRONICS,3,40987.91,29.2,East,Rep-18
+ORD-000176,2024-02-21,Chair,Electronics,1,14384.28,18.7,South,Rep-8
+ORD-000987,2024-10-14,Shirt,Electronics,7,64426.66,8.4,South,Rep-18
+ORD-001312,2025-01-17,Phone,electronics,3,62515.03,35.5,East,
+ORD-000866,2024-09-09,Rice 5kg, Clothing,9,53588.75,15.5,East,Rep-2
+ORD-000507,2024-05-27,Shirt, Clothing,8,9193.01,34.0,East,Rep-18
+ORD-000941,2024-10-01,Phone,ELECTRONICS,2,66224.77,9.5,West,Rep-12
+ORD-000366,2024-04-16,Chair,ELECTRONICS,8,,6.5,North,Rep-13
+ORD-000549,2024-06-08,Shirt, Clothing,11,18380.4,5.7,north,Rep-11
+ORD-000204,2024-02-29,Headphones,Groceries,1,31016.59,2.4,East,Rep-17
+ORD-000781,2024-08-15,Rice 5kg,Electronics,9,4567.21,4.2,East,
+ORD-001221,2024-12-21,Laptop,Clothing,1,74310.73,15.9,South,Rep-16
+ORD-001297,2025-01-13,Shirt,ELECTRONICS,2,50832.49,5.4,East,Rep-7
+ORD-001262,2025-01-02,Rice 5kg,ELECTRONICS,7,4159.29,11.8,South,Rep-17
+ORD-000809,2024-08-23,Rice 5kg,ELECTRONICS,6,14489.21,12.8,West,Rep-3
+ORD-000911,2024-09-22,Phone,electronics,11,16373.11,26.4,East,Rep-2
+ORD-001388,2025-02-08,Phone,Electronics,10,62879.98,31.0,East,Rep-15
+ORD-000185,2024-02-23,Shirt,ELECTRONICS,6,47352.5,18.6,north,Rep-3
+ORD-001465,2025-03-03,Chair,electronics,1,17530.65,17.6,North,Rep-11
+ORD-000480,2024-05-19,Shirt,Groceries,9,48277.48,21.6,South,Rep-4
+ORD-000057,2024-01-17,Laptop,Furniture,8,43454.3,9.9,north,Rep-11
+ORD-001146,2024-11-29,Headphones, Clothing,2,15038.93,7.4,North,Rep-4
+ORD-000487,2024-05-21,Rice 5kg, Clothing,10,15172.5,3.4,East,
+ORD-000384,2024-04-21,Rice 5kg,Furniture,9,74513.08,20.3,North,Rep-12
+ORD-000044,2024-01-13,Headphones,ELECTRONICS,9,22836.5,38.7,West,Rep-4
+ORD-000533,2024-06-04,Chair, Clothing,3,55746.09,26.0,North,Rep-15
+ORD-000756,2024-08-08,Chair,Groceries,7,36400.54,38.5,South,Rep-5
+ORD-001183,2024-12-10,Laptop,Furniture,2,7134.19,11.6,South,Rep-13
+ORD-000597,2024-06-22,Phone,Groceries,1,48415.63,1.8,South,Rep-9
+ORD-000102,2024-01-30,Phone,Groceries,2,52389.83,6.9,North,Rep-15
+ORD-000552,2024-06-09,Chair,Clothing,2,58167.59,14.0,North,Rep-12
+ORD-000579,2024-06-17,Headphones,ELECTRONICS,10,23520.43,3.3,East,Rep-12
+ORD-000108,2024-02-01,Laptop,ELECTRONICS,7,15882.78,39.9,north,Rep-1
+ORD-001290,2025-01-10,Laptop,Furniture,1,20635.59,7.9,South,Rep-18
+ORD-001069,2024-11-07,Shirt,Electronics,6,42457.41,22.0,North,Rep-10
+ORD-000221,2024-03-05,Shirt,electronics,11,69401.7,32.0,East,Rep-12
+ORD-000944,2024-10-02,Phone,ELECTRONICS,10,10871.12,12.7,South,Rep-15
+ORD-000452,2024-05-11,Laptop,Clothing,5,53115.25,27.5,West,Rep-4
+ORD-001497,2025-03-12,Headphones,Furniture,11,9356.36,36.7,West,Rep-8
+ORD-000887,2024-09-15,Phone,Clothing,7,26265.12,22.8,West,Rep-4
+ORD-000723,2024-07-29,Chair,Clothing,3,36087.53,7.7,North,Rep-11
+ORD-000129,2024-02-07,Phone,Clothing,2,5742.49,21.5,north,Rep-5
+ORD-000333,2024-04-06,Headphones,Clothing,9,29092.4,26.5,North,Rep-16
+ORD-000298,2024-03-27,Chair, Clothing,11,37218.68,39.5,South,Rep-12
+ORD-001462,2025-03-02,Headphones,ELECTRONICS,9,8047.8,8.2,South,Rep-16
+ORD-000705,2024-07-24,Shirt,Groceries,2,41623.62,20.1,East,Rep-11
+ORD-000679,2024-07-16,Headphones,electronics,1,21547.7,10.9,South,Rep-11
+ORD-000245,2024-03-12,Laptop,Clothing,10,7953.62,15.0,West,Rep-16
+ORD-000017,2024-01-05,Phone,Furniture,3,67681.81,20.4,East,Rep-16
+ORD-000662,2024-07-11,Rice 5kg,Electronics,5,54033.21,23.6,north,Rep-5
+ORD-000845,2024-09-03,Rice 5kg,Electronics,7,60242.52,29.2,East,Rep-18
+ORD-000707,2024-07-24,Phone,Clothing,5,72551.42,33.6,East,Rep-3
+ORD-001168,2024-12-06,Phone,ELECTRONICS,2,43498.25,34.6,north,Rep-8
+ORD-000232,2024-03-08,Chair,Electronics,6,24545.51,31.3,north,Rep-2
+ORD-000033,2024-01-10,Shirt,Furniture,3,32456.91,39.7,South,Rep-3
+ORD-001198,2024-12-15,Phone,Electronics,10,36625.71,5.2,South,Rep-5
+ORD-000495,2024-05-24,Chair,Furniture,2,72194.89,12.0,north,Rep-9
+ORD-000599,2024-06-23,Chair,Electronics,11,37912.35,-10.0,north,Rep-1
+ORD-001289,2025-01-10,Chair,Groceries,11,7496.46,26.2,West,Rep-9
+ORD-001182,2024-12-10,Rice 5kg,Furniture,6,45745.11,28.2,South,Rep-17
+ORD-000351,2024-04-12,Phone,Groceries,10,70320.61,7.8,South,
+ORD-000990,2024-10-15,Rice 5kg, Clothing,9,71371.27,19.0,South,Rep-15
+ORD-001152,2024-12-01,Chair,Clothing,11,35881.68,19.6,North,Rep-4
+ORD-000965,2024-10-08,Shirt,Electronics,1,6338.95,24.8,South,
+ORD-001311,2025-01-17,Rice 5kg,electronics,1,24700.77,4.4,West,Rep-14
+ORD-000412,2024-04-29,Chair, Clothing,4,69746.32,26.0,West,Rep-13
+ORD-000164,2024-02-17,Shirt,Furniture,1,31356.59,9.1,West,Rep-3
+ORD-000904,2024-09-20,Chair, Clothing,5,32974.75,39.0,South,Rep-1
+ORD-000498,2024-05-24,Laptop,Furniture,7,53035.12,19.5,East,Rep-9
+ORD-000307,2024-03-30,Chair,ELECTRONICS,3,56305.66,36.6,East,Rep-15
+ORD-000434,2024-05-06,Rice 5kg,Electronics,3,70056.52,39.5,South,Rep-2
+ORD-000670,2024-07-14,Shirt,electronics,9,14988.48,4.6,West,Rep-13
+ORD-000600,2024-06-23,Headphones,Clothing,1,22670.4,7.7,South,Rep-11
+ORD-000372,2024-04-18,Shirt,Furniture,10,10798.48,29.1,East,Rep-8
+ORD-001422,2025-02-18,Shirt,Groceries,3,42606.76,11.6,South,Rep-5
+ORD-001213,2024-12-19,Headphones,Furniture,4,67380.39,11.1,north,Rep-11
+ORD-001085,2024-11-12,Phone,electronics,1,21915.76,14.1,East,Rep-7
+ORD-000193,2024-02-26,Phone,Clothing,7,51669.12,6.0,north,Rep-8
+ORD-001111,2024-11-19,Rice 5kg,Furniture,11,56943.12,6.3,north,
+ORD-001098,2024-11-15,Laptop,Groceries,11,15216.95,11.0,South,Rep-3
+ORD-000927,2024-09-27,Shirt,Furniture,7,14065.28,16.3,South,Rep-2
+ORD-000064,2024-01-19,Rice 5kg,Groceries,9,48170.85,0.2,North,Rep-7
+ORD-000708,2024-07-25,Rice 5kg, Clothing,10,56625.29,15.6,East,Rep-8
+ORD-001147,2024-11-30,Phone,Furniture,6,33774.09,5.5,north,Rep-11
+ORD-001204,2024-12-16,Shirt,Clothing,5,16471.33,0.4,North,Rep-18
+ORD-000940,2024-09-30,Chair, Clothing,1,15561.1,31.6,East,Rep-7
+ORD-000909,2024-09-21,Phone,electronics,6,25165.34,17.1,South,Rep-13
+ORD-000275,2024-03-20,Laptop,ELECTRONICS,8,43053.69,15.5,north,Rep-14
+ORD-001376,2025-02-05,Phone,Electronics,6,38592.61,10.7,East,
+ORD-000669,2024-07-13,Phone,Groceries,4,,25.3,East,Rep-6
+ORD-001378,2025-02-05,Rice 5kg,Clothing,8,55251.25,23.4,north,
+ORD-000199,2024-02-27,Rice 5kg,Furniture,8,19636.06,27.1,East,Rep-2
+ORD-000454,2024-05-12,Headphones,Groceries,11,13180.39,7.2,north,Rep-1
+ORD-000340,2024-13-45,Phone,ELECTRONICS,6,46559.39,22.4,North,
+ORD-001037,2024-10-29,Phone, Clothing,3,34844.41,37.0,South,Rep-6
+ORD-000890,2024-09-16,Headphones,Furniture,7,22903.76,36.1,North,Rep-7
+ORD-000272,2024-03-20,Phone,Electronics,8,,33.3,East,Rep-3
+ORD-000577,2024-06-17,Laptop,Furniture,5,9042.67,18.3,West,Rep-14
+ORD-000219,2024-03-04,Headphones,Furniture,4,32706.78,7.5,South,Rep-20
+ORD-000797,2024-08-20,Headphones,electronics,6,68084.18,16.8,West,Rep-4
+ORD-001237,2024-12-26,Shirt,Electronics,3,72457.33,39.4,East,Rep-3
+ORD-000428,2024-05-04,Headphones,Groceries,4,,5.9,East,Rep-10
+ORD-000352,2024-04-12,Laptop,Groceries,6,22505.2,9.6,West,Rep-10
+ORD-001031,2024-10-27,Chair,Furniture,8,,37.3,West,Rep-19
+ORD-001263,2025-01-03,Headphones,Clothing,5,20737.03,20.2,north,Rep-9
+ORD-000325,2024-04-04,Phone,Furniture,11,60686.63,2.8,North,
+ORD-000414,2024-04-30,Rice 5kg,Clothing,2,42442.98,0.7,East,Rep-10
+ORD-001336,2025-01-24,Shirt,Electronics,3,21539.43,2.2,North,Rep-14
+ORD-001041,2024-10-30,Chair,Electronics,9,60238.01,4.0,West,Rep-4
+ORD-000695,2024-07-21,Rice 5kg,Groceries,4,46926.35,26.2,north,Rep-14
+ORD-001094,2024-11-14,Chair,Furniture,1,62932.31,26.3,north,Rep-9
+ORD-001484,2025-03-08,Rice 5kg, Clothing,3,15854.94,37.4,North,Rep-16
+ORD-001156,2024-12-02,Laptop, Clothing,9,63415.24,33.9,West,
+ORD-000290,2024-03-25,Headphones,Clothing,7,17110.26,6.5,South,Rep-6
+ORD-001170,2024-12-06,Shirt,Groceries,7,46399.0,9.4,West,Rep-16
+ORD-001423,2025-02-18,Phone,Electronics,9,30135.48,20.8,north,Rep-1
+ORD-001006,2024-10-20,Rice 5kg,electronics,2,42546.73,19.7,north,Rep-19
+ORD-001005,2024-10-19,Shirt,ELECTRONICS,6,43337.35,1.5,North,Rep-3
+ORD-000619,2024-06-29,Chair,Furniture,9,69776.93,25.3,East,Rep-15
+ORD-000998,2024-10-17,Chair,Groceries,4,13690.35,32.2,East,Rep-9
+ORD-000278,2024-03-21,Phone,electronics,3,41873.53,19.0,north,Rep-16
+ORD-001190,2024-12-12,Shirt,electronics,7,26273.44,5.1,South,Rep-14
+ORD-000862,2024-09-08,Shirt, Clothing,4,30374.37,30.3,East,Rep-3
+ORD-000237,2024-03-09,Rice 5kg, Clothing,8,53993.96,8.9,South,Rep-6
+ORD-000615,2024-06-28,Phone,Electronics,5,22890.6,2.0,East,Rep-8
+ORD-001331,2025-01-22,Laptop,Furniture,9,21748.19,16.2,North,Rep-7
+ORD-001476,2025-03-06,Rice 5kg,Clothing,5,67355.17,5.9,North,Rep-5
+ORD-001398,2025-02-11,Chair,Furniture,11,12259.45,31.9,North,Rep-6
+ORD-001303,2025-01-14,Headphones,Electronics,5,61818.03,3.7,north,
+ORD-000209,2024-03-01,Rice 5kg,Groceries,2,58664.39,19.3,North,Rep-17
+ORD-000381,2024-04-20,Rice 5kg,electronics,2,63854.87,20.7,north,
+ORD-001248,2024-12-29,Chair,Electronics,4,4152.71,35.8,North,Rep-8
+ORD-000939,2024-09-30,Shirt,Groceries,7,11716.88,10.2,East,Rep-2
+ORD-000059,2024-01-17,Laptop,ELECTRONICS,2,41844.62,38.6,South,Rep-6
+ORD-000383,2024-04-21,Headphones,Electronics,8,54183.14,32.3,West,Rep-15
+ORD-000375,2024-04-19,Phone,Groceries,10,55930.88,32.8,East,Rep-18
+ORD-000430,2024-05-05,Shirt,Furniture,7,34086.58,5.8,North,Rep-17
+ORD-000995,2024-10-16,Phone,ELECTRONICS,7,24663.0,37.8,North,Rep-9
+ORD-001226,2024-12-23,Shirt,Electronics,10,69855.23,15.2,South,Rep-11
+ORD-000742,2024-08-04,Chair,Clothing,7,23533.96,34.5,north,Rep-2
+ORD-001236,2024-12-26,Headphones,Electronics,6,63061.01,26.9,West,Rep-20
+ORD-000362,2024-04-15,Chair,ELECTRONICS,11,901.42,9.8,north,Rep-14
+ORD-001080,2024-11-10,Phone,Electronics,3,74986.13,19.9,north,Rep-18
+ORD-000465,2024-05-15,Shirt,Groceries,6,55142.4,32.7,North,Rep-6
+ORD-000583,2024-06-18,Rice 5kg,Electronics,1,6765.26,7.5,north,Rep-4
+ORD-001179,2024-12-09,Laptop,electronics,1,63817.09,34.0,North,Rep-12
+ORD-000842,2024-09-02,Laptop,electronics,9,53442.32,24.7,South,Rep-11
+ORD-001068,2024-11-07,Phone,Electronics,7,46768.29,6.8,north,Rep-1
+ORD-000234,2024-03-08,Headphones,Groceries,10,26460.66,22.7,West,Rep-10
+ORD-001432,2025-02-21,Shirt,Furniture,9,15661.54,0.6,north,Rep-13
+ORD-000197,2024-02-27,Rice 5kg,Electronics,10,19849.62,30.0,north,Rep-7
+ORD-000665,2024-07-12,Phone,Furniture,9,27225.5,10.2,West,Rep-7
+ORD-001288,2025-01-10,Rice 5kg,Groceries,6,18973.66,31.7,East,Rep-16
+ORD-000082,2024-01-24,Shirt,Clothing,7,72777.77,12.3,South,Rep-18
+ORD-001434,2025-02-21,Headphones, Clothing,8,10430.12,27.8,West,Rep-5
+ORD-000999,2024-10-18,Shirt,Groceries,2,13715.48,9.0,East,Rep-16
+ORD-001430,2025-02-20,Headphones,Groceries,8,33513.92,39.0,South,Rep-3
+ORD-000112,2024-02-02,Headphones,Groceries,4,39864.44,39.7,West,Rep-1
+ORD-001305,2025-01-15,Chair,ELECTRONICS,3,2010.84,12.5,West,Rep-6
+ORD-000807,2024-08-23,Phone,electronics,11,40715.03,21.7,East,
+ORD-001014,2024-10-22,Shirt,Electronics,2,71130.7,0.6,East,Rep-12
+ORD-001441,2025-02-24,Headphones,Electronics,3,15345.99,5.2,North,Rep-8
+ORD-001294,2025-01-12,Rice 5kg,Electronics,5,13798.31,25.2,north,Rep-11
+ORD-000675,2024-07-15,Laptop,electronics,6,60437.64,30.6,north,Rep-15
+ORD-000311,2024-03-31,Rice 5kg, Clothing,8,30338.92,15.2,East,Rep-20
+ORD-000612,2024-06-27,Chair,Furniture,4,66448.25,12.8,north,Rep-20
+ORD-000923,2024-09-25,Headphones,Groceries,8,36546.93,39.6,West,Rep-12
+ORD-000918,2024-09-24,Rice 5kg, Clothing,4,62377.62,5.4,East,Rep-6
+ORD-000846,2024-09-03,Phone,Electronics,5,14094.33,26.9,South,Rep-13
+ORD-001134,2024-11-26,Phone, Clothing,4,2770.96,33.3,north,Rep-1
+ORD-000620,2024-06-29,Chair,Furniture,2,48350.12,27.1,West,Rep-15
+ORD-000367,2024-04-16,Headphones,Furniture,11,34889.54,25.4,North,Rep-19
+ORD-000018,2024-01-05,Shirt,ELECTRONICS,3,27552.15,3.6,East,Rep-13
+ORD-001243,2024-12-28,Headphones,electronics,7,11198.46,11.5,South,Rep-5
+ORD-000426,2024-05-03,Rice 5kg,Electronics,11,21178.36,25.8,north,
+ORD-000882,2024-09-13,Phone,ELECTRONICS,7,60209.46,36.3,north,Rep-19
+ORD-000830,2024-08-29,Headphones,Electronics,2,68845.84,3.9,North,Rep-16
+ORD-001354,2025-01-29,Rice 5kg,Clothing,1,8901.77,9.9,North,Rep-8
+ORD-001404,2025-02-13,Chair,Electronics,10,10059.21,10.2,East,Rep-12
+ORD-000650,2024-07-08,Headphones,Furniture,8,65230.7,4.7,East,Rep-5
+ORD-000589,2024-06-20,Chair,electronics,8,3159.96,35.6,north,Rep-19
+ORD-001210,2024-12-18,Phone,ELECTRONICS,4,6062.41,2.1,East,Rep-3
+ORD-001431,2025-02-21,Shirt,Clothing,5,40608.95,39.9,South,Rep-4
+ORD-000783,2024-08-16,Headphones,Electronics,6,60370.17,8.7,north,Rep-12
+ORD-001310,2025-01-16,Headphones, Clothing,8,18505.38,33.1,South,Rep-12
+ORD-000255,2024-03-15,Phone,Clothing,9,67139.86,36.6,West,
+ORD-000323,2024-04-03,Shirt,Furniture,8,13271.18,21.5,north,Rep-4
+ORD-001115,2024-11-20,Laptop, Clothing,1,56124.05,33.4,West,Rep-17
+ORD-000429,2024-05-04,Phone,Electronics,1,46640.85,24.8,north,Rep-17
+ORD-000576,2024-06-16,Phone,electronics,9,20747.1,14.1,North,Rep-17
+ORD-001076,2024-11-09,Chair,Groceries,5,57917.53,5.2,north,Rep-7
+ORD-000870,2024-09-10,Headphones,Furniture,10,39593.51,39.1,South,Rep-16
+ORD-000355,2024-04-13,Shirt,Clothing,9,55523.01,4.5,West,Rep-8
+ORD-000025,2024-01-08,Phone,Groceries,8,6181.46,5.7,East,Rep-12
+ORD-000087,2024-01-26,Rice 5kg,Groceries,1,27465.05,38.1,West,Rep-12
+ORD-001451,2025-02-26,Chair, Clothing,7,53104.03,26.2,East,Rep-13
+ORD-000266,2024-03-18,Shirt,ELECTRONICS,7,44164.98,32.2,North,Rep-5
+ORD-000288,2024-03-24,Laptop,Clothing,10,70480.05,27.7,East,Rep-6
+ORD-000014,2024-01-04,Chair,Groceries,7,9425.54,18.0,West,Rep-15
+ORD-000439,2024-05-07,Headphones,Groceries,9,22845.42,29.8,South,
+ORD-001425,2025-02-19,Rice 5kg,Groceries,9,20298.91,26.7,East,Rep-9
+ORD-001086,2024-11-12,Rice 5kg, Clothing,10,59630.3,1.2,South,Rep-7
+ORD-000440,2024-05-08,Shirt,electronics,1,7771.63,9.0,north,Rep-9
+ORD-000757,2024-08-08,Chair,Furniture,11,71012.45,34.0,West,Rep-2
+ORD-000222,2024-03-05,Phone,Groceries,3,6590.65,14.7,north,Rep-4
+ORD-000114,2024-02-02,Shirt, Clothing,6,20699.83,24.3,north,Rep-2
+ORD-000591,2024-06-21,Rice 5kg,Furniture,6,4625.26,35.7,north,Rep-18
+ORD-000602,2024-06-24,Laptop,Clothing,6,50910.88,16.4,East,Rep-9
+ORD-000175,2024-02-20,Rice 5kg,Electronics,9,12584.41,37.8,West,Rep-5
+ORD-000553,2024-06-10,Chair,Groceries,5,7289.01,25.2,West,Rep-13
+ORD-000382,2024-04-21,Phone,Groceries,2,27014.24,9.0,East,
+ORD-001201,2024-12-16,Chair,electronics,5,55177.26,10.9,South,Rep-18
+ORD-000019,2024-01-06,Rice 5kg,Groceries,8,34659.92,6.4,South,Rep-9
+ORD-001191,2024-12-13,Laptop,Electronics,7,64348.09,27.8,East,Rep-13
+ORD-000286,2024-03-24,Laptop,ELECTRONICS,7,14704.15,25.4,North,
+ORD-001211,2024-12-18,Phone,Electronics,8,39006.76,35.3,South,Rep-20
+ORD-000747,2024-08-05,Laptop,Furniture,7,35657.13,17.5,South,Rep-1
+ORD-001222,2024-12-22,Phone,electronics,10,39289.09,23.8,north,Rep-12
+ORD-000032,2024-01-10,Laptop,Furniture,3,47333.3,20.3,East,Rep-7
+ORD-001162,2024-12-04,Chair,Furniture,1,58226.84,36.7,north,
+ORD-000211,2024-03-02,Shirt,Electronics,9,68717.27,37.9,West,Rep-2
+ORD-001000,2024-10-18,Phone,electronics,2,58862.86,23.4,South,
+ORD-000479,2024-05-19,Laptop,electronics,4,67062.01,36.0,north,Rep-7
+ORD-000837,2024-08-31,Laptop,electronics,4,31575.99,7.4,South,Rep-13
+ORD-000026,2024-01-08,Phone,Clothing,9,1485.32,20.5,North,
+ORD-000963,2024-10-07,Chair,Furniture,2,511.04,13.6,South,Rep-15
+ORD-000395,2024-04-24,Chair,electronics,1,73915.78,17.5,West,Rep-13
+ORD-001193,2024-12-13,Rice 5kg, Clothing,7,64380.01,0.8,West,Rep-3
+ORD-000189,2024-02-24,Chair, Clothing,1,15924.29,31.3,north,Rep-2
+ORD-001176,2024-12-08,Shirt,ELECTRONICS,2,36153.1,28.1,South,Rep-12
+ORD-000967,2024-10-08,Headphones,electronics,9,70900.58,2.8,East,Rep-19
+ORD-000635,2024-07-03,Phone,Clothing,5,64151.12,1.0,north,
+ORD-000494,2024-05-23,Laptop,Electronics,6,28666.53,32.5,North,Rep-20
+ORD-001342,2025-01-26,Chair,Groceries,7,29675.96,26.2,South,Rep-8
+ORD-000932,2024-09-28,Laptop,electronics,10,54833.7,37.3,North,Rep-2
+ORD-000084,2024-01-25,Laptop,Furniture,3,39940.89,26.3,West,
+ORD-000694,2024-07-21,Shirt,ELECTRONICS,9,2539.06,37.5,North,Rep-20
+ORD-000049,2024-01-15,Headphones,Electronics,7,58018.6,12.0,South,Rep-8
+ORD-001138,2024-11-27,Chair,Clothing,6,58522.8,16.2,East,Rep-16
+ORD-000156,2024-02-15,Chair, Clothing,1,1670.25,5.6,West,Rep-14
+ORD-000427,2024-05-04,Chair,electronics,3,33174.2,7.9,North,Rep-7
+ORD-001164,2024-12-05,Chair,Furniture,2,67281.54,2.4,West,Rep-20
+ORD-000436,2024-05-06,Shirt,electronics,6,4412.66,0.0,South,Rep-16
+ORD-001074,2024-11-08,Phone, Clothing,9,59769.27,27.4,north,Rep-19
+ORD-000835,2024-08-31,Phone,electronics,8,4213.21,1.9,north,Rep-3
+ORD-001256,2025-01-01,Headphones,Clothing,3,51924.35,28.7,north,Rep-19
+ORD-000011,2024-01-03,Headphones,Furniture,11,66015.88,6.4,North,Rep-10
+ORD-000536,2024-06-05,Phone,electronics,6,23815.65,25.5,East,Rep-12
+ORD-000180,2024-02-22,Phone, Clothing,10,48896.96,21.8,North,Rep-9
+ORD-000544,2024-06-07,Phone,Clothing,8,12543.38,4.8,north,Rep-4
+ORD-001274,2025-01-06,Shirt,Groceries,7,24816.05,6.8,North,Rep-16
+ORD-000632,2024-07-03,Rice 5kg,Groceries,3,32956.53,9.5,West,Rep-19
+ORD-000715,2024-07-27,Shirt,Furniture,1,17801.32,24.6,East,Rep-20
+ORD-000844,2024-09-02,Chair,Furniture,2,27411.57,17.8,East,Rep-14
+ORD-000364,2024-04-15,Shirt,ELECTRONICS,5,43905.15,4.9,East,Rep-18
+ORD-001202,2024-12-16,Shirt,Furniture,1,44547.16,27.2,West,Rep-16
+ORD-001224,2024-12-22,Shirt,Groceries,11,38710.58,28.6,north,Rep-19
+ORD-000347,2024-04-10,Chair,electronics,2,70713.33,30.5,West,
+ORD-000819,2024-08-26,Headphones, Clothing,11,65618.86,30.4,West,Rep-14
+ORD-000535,2024-06-04,Chair, Clothing,5,3590.72,24.7,North,Rep-16
+ORD-000680,2024-07-17,Rice 5kg,Groceries,9,39745.66,1.3,north,Rep-5
+ORD-001321,2025-01-20,Headphones,Groceries,11,,22.0,East,Rep-7
+ORD-000608,2024-06-26,Chair,Clothing,4,37703.46,22.6,North,
+ORD-001270,2025-01-05,Shirt, Clothing,10,27835.74,30.4,South,Rep-3
+ORD-000942,2024-10-01,Headphones,Clothing,8,24919.35,31.4,north,Rep-20
+ORD-000244,2024-03-11,Shirt,Electronics,8,36027.86,27.4,north,Rep-2
+ORD-001486,2025-03-09,Chair,ELECTRONICS,3,32014.41,18.4,North,Rep-9
+ORD-001426,2025-02-19,Shirt,ELECTRONICS,8,15547.02,26.8,East,Rep-17
+ORD-000637,2024-07-04,Rice 5kg,Groceries,10,70136.76,8.6,North,Rep-14
+ORD-001129,2024-11-25,Chair,Clothing,9,21900.74,38.7,South,Rep-16
+ORD-001186,2024-12-11,Rice 5kg,Clothing,10,40994.12,11.1,north,
+ORD-001091,2024-11-13,Phone,Electronics,11,73214.55,18.4,West,Rep-17
+ORD-001450,2025-02-26,Shirt, Clothing,5,55285.93,16.6,north,Rep-9
+ORD-000813,2024-08-24,Headphones,electronics,11,7647.5,26.6,South,Rep-20
+ORD-000309,2024-03-30,Chair,electronics,5,13679.84,34.4,North,Rep-16
+ORD-000431,2024-05-05,Phone, Clothing,2,6825.26,37.0,West,Rep-19
+ORD-001102,2024-11-17,Chair,Electronics,5,11813.82,22.1,South,Rep-4
+ORD-000399,2024-04-26,Chair,Electronics,7,61749.56,36.7,East,Rep-11
+ORD-000424,2024-05-03,Laptop,Electronics,1,41538.78,1.0,East,Rep-16
+ORD-000371,2024-04-17,Shirt,Furniture,10,30207.24,21.7,West,
+ORD-000055,2024-01-16,Headphones,electronics,8,26100.31,28.2,West,Rep-11
+ORD-000788,2024-08-17,Phone, Clothing,10,60196.58,36.7,north,Rep-20
+ORD-001166,2024-12-05,Rice 5kg, Clothing,3,3960.44,24.8,North,Rep-12
+ORD-000994,2024-10-16,Chair,Clothing,10,42669.4,21.7,West,Rep-5
+ORD-000313,2024-04-01,Shirt, Clothing,3,3947.75,27.8,North,Rep-5
+ORD-001341,2025-01-25,Phone,electronics,4,39593.94,29.5,North,Rep-5
+ORD-000592,2024-06-21,Chair,Clothing,4,3710.5,23.7,South,Rep-6
+ORD-000110,2024-02-01,Laptop, Clothing,11,67864.26,4.7,West,Rep-16
+ORD-001089,2024-11-13,Laptop,Groceries,7,3602.28,1.3,north,Rep-17
+ORD-000811,2024-08-24,Headphones, Clothing,9,18603.1,25.4,West,Rep-19
+ORD-000101,2024-01-30,Phone,Clothing,5,15803.93,33.6,East,Rep-11
+ORD-000483,2024-05-20,Rice 5kg,Electronics,7,58409.86,34.8,north,Rep-15
+ORD-000692,2024-07-20,Phone,ELECTRONICS,3,29524.17,28.5,North,Rep-15
+ORD-001405,2025-02-13,Shirt, Clothing,10,64200.45,35.0,South,Rep-15
+ORD-000267,2024-03-18,Rice 5kg,Electronics,3,6245.37,26.0,north,Rep-11
+ORD-000701,2024-07-23,Rice 5kg,Clothing,5,63649.15,7.8,South,Rep-1
+ORD-000297,2024-03-27,Phone, Clothing,11,973.5,17.2,West,Rep-19
+ORD-001344,2025-01-26,Laptop,electronics,3,6139.94,14.9,South,Rep-6
+ORD-000975,2024-10-11,Rice 5kg, Clothing,9,46779.27,38.1,East,Rep-20
+ORD-000721,2024-07-29,Chair,ELECTRONICS,11,13694.38,25.0,South,Rep-2
+ORD-001205,2024-12-17,Headphones, Clothing,6,56638.8,28.8,East,Rep-20
+ORD-000378,2024-04-19,Laptop,electronics,6,62482.25,26.2,South,Rep-10
+ORD-000287,2024-03-24,Headphones,Electronics,7,46471.57,27.7,north,Rep-18
+ORD-001469,2025-03-04,Headphones,Furniture,8,69511.57,1.3,East,Rep-6
+ORD-000753,2024-08-07,Phone,ELECTRONICS,2,32720.7,30.8,South,Rep-6
+ORD-000127,2024-02-06,Laptop,Furniture,9,18281.27,16.3,East,Rep-4
+ORD-000328,2024-04-05,Shirt,Electronics,3,,28.5,East,Rep-4
+ORD-000293,2024-03-26,Headphones,Clothing,1,57675.32,36.0,East,Rep-10
+ORD-000567,2024-06-14,Rice 5kg,Electronics,10,19270.33,12.4,South,Rep-8
+ORD-001396,2025-02-10,Laptop,Electronics,10,21932.97,38.9,West,Rep-6
+ORD-000671,2024-07-14,Phone,Electronics,500,7392.16,36.4,North,Rep-18
+ORD-000356,2024-04-13,Laptop,Furniture,9,10583.96,26.5,north,Rep-10
+ORD-001246,2024-12-29,Headphones,Groceries,7,73689.53,31.8,north,Rep-8
+ORD-000171,2024-02-19,Shirt,Electronics,5,54089.45,39.1,West,Rep-10
+ORD-001392,2025-02-09,Rice 5kg,Clothing,7,56185.64,12.0,North,Rep-2
+ORD-000529,2024-06-03,Shirt,Electronics,10,48356.45,32.4,north,Rep-13
+ORD-000644,2024-07-06,Chair, Clothing,11,50843.27,2.8,north,Rep-19
+ORD-001296,2025-01-12,Shirt,Clothing,7,23027.14,8.9,East,Rep-6
+ORD-000210,2024-03-01,Chair,Furniture,2,70727.45,4.3,North,Rep-7
+ORD-000621,2024-06-29,Laptop,Groceries,11,39001.26,29.6,West,Rep-4
+ORD-001350,2025-01-28,Chair,ELECTRONICS,3,44675.91,37.3,South,Rep-6
+ORD-000141,2024-02-10,Phone,electronics,4,55495.61,14.0,East,Rep-2
+ORD-001101,2024-11-16,Laptop,electronics,7,10275.71,5.0,West,Rep-3
+ORD-001055,2024-11-03,Phone,electronics,11,57025.49,31.0,North,Rep-3
+ORD-001171,2024-12-07,Headphones,Furniture,2,3725.94,17.4,South,Rep-11
+ORD-001214,2024-12-19,Chair,electronics,2,12671.47,20.6,North,Rep-4
+ORD-000818,2024-08-26,Headphones,ELECTRONICS,3,66115.17,19.8,West,Rep-11
+ORD-001247,2024-12-29,Headphones,Electronics,7,33869.26,27.5,North,Rep-13
+ORD-000616,2024-06-28,Rice 5kg, Clothing,8,32448.35,10.0,South,Rep-9
+ORD-000200,2024-02-28,Chair,Electronics,1,27423.69,38.7,South,Rep-12
+ORD-001051,2024-11-02,Chair,ELECTRONICS,9,53047.67,9.5,North,Rep-2
+ORD-001241,2024-12-27,Phone,ELECTRONICS,4,61405.38,18.3,North,Rep-10
+ORD-000731,2024-07-31,Headphones,electronics,11,65712.62,24.8,north,Rep-2
+ORD-000746,2024-08-05,Rice 5kg,electronics,8,66528.81,14.8,North,Rep-11
+ORD-001427,2025-02-19,Rice 5kg, Clothing,10,51270.92,2.3,South,Rep-9
+ORD-000011,2024-01-03,Headphones,Furniture,11,66015.88,6.4,North,Rep-10
+ORD-000148,2024-02-12,Headphones,electronics,7,29790.11,39.7,north,Rep-10
+ORD-000744,2024-08-04,Rice 5kg, Clothing,10,62270.16,27.8,West,Rep-5
+ORD-000283,2024-03-23,Laptop, Clothing,1,66553.75,19.3,North,Rep-20
+ORD-000299,2024-03-27,Headphones,Clothing,10,66702.72,8.4,West,Rep-16
+ORD-000722,2024-07-29,Shirt,Furniture,2,72805.35,6.2,East,Rep-2
+ORD-000292,2024-03-25,Rice 5kg, Clothing,1,71148.43,28.1,North,Rep-9
+ORD-000527,2024-06-02,Headphones,Groceries,3,70499.5,8.5,East,Rep-14
+ORD-001059,2024-11-04,Laptop,Groceries,3,4446.29,6.3,north,Rep-14
+ORD-001375,2025-02-04,Rice 5kg,Furniture,10,,27.8,West,Rep-1
+ORD-000571,2024-13-45,Laptop, Clothing,9,64108.43,11.7,South,Rep-15
+ORD-000523,2024-06-01,Rice 5kg, Clothing,6,32813.86,24.4,East,Rep-15
+ORD-000130,2024-02-07,Shirt, Clothing,6,62154.36,31.6,West,Rep-18
+ORD-000598,2024-06-23,Headphones,ELECTRONICS,7,57998.39,22.5,north,Rep-12
+ORD-000332,2024-04-06,Headphones,Electronics,5,34895.28,20.0,South,
+ORD-000324,2024-04-04,Headphones,Groceries,3,55605.44,18.9,north,Rep-1
+ORD-001454,2025-02-27,Shirt,Electronics,4,58310.44,23.1,East,Rep-13
+ORD-001019,2024-10-23,Headphones,Electronics,11,49388.41,13.6,north,Rep-13
+ORD-000652,2024-07-08,Shirt,Clothing,4,15596.25,33.4,north,Rep-14
+ORD-000136,2024-02-09,Headphones, Clothing,2,34884.96,21.0,north,Rep-4
+ORD-000545,2024-06-07,Chair,Electronics,3,40856.72,29.2,North,Rep-14
+ORD-000947,2024-10-02,Shirt,Electronics,8,1651.96,22.2,West,Rep-13
+ORD-000681,2024-07-17,Rice 5kg,Furniture,4,5124.8,8.6,North,Rep-11
+ORD-000712,2024-07-26,Chair,Groceries,9,1934.61,26.8,South,Rep-19
+ORD-000159,2024-02-16,Laptop, Clothing,11,47044.5,22.2,north,Rep-11
+ORD-000853,2024-09-05,Rice 5kg, Clothing,10,29336.72,12.9,East,Rep-8
+ORD-001493,2025-03-11,Shirt,Electronics,6,43487.63,16.5,South,Rep-16
+ORD-000196,2024-02-26,Phone,electronics,10,60813.86,38.0,North,Rep-15
+ORD-001487,2025-03-09,Phone,Electronics,7,535.76,24.9,South,Rep-10
+ORD-000530,2024-06-03,Headphones, Clothing,4,32845.28,15.7,North,Rep-15
+ORD-000411,2024-04-29,Shirt,Electronics,10,15845.01,21.3,north,Rep-10
+ORD-000097,2024-01-29,Phone,Clothing,3,23322.16,34.8,South,
+ORD-000603,2024-06-24,Headphones,Electronics,6,62277.24,38.4,West,Rep-11
+ORD-000157,2024-02-15,Shirt,ELECTRONICS,3,69348.87,9.0,South,Rep-3
+ORD-000420,2024-05-02,Shirt, Clothing,1,33106.91,25.4,North,Rep-18
+ORD-000661,2024-07-11,Laptop,Electronics,11,64789.53,28.7,East,Rep-14
+ORD-000478,2024-05-19,Laptop,Clothing,2,46846.41,27.3,North,Rep-19
+ORD-000629,2024-07-02,Headphones,Furniture,1,42634.24,9.4,North,Rep-7
+ORD-000880,2024-09-13,Shirt,Electronics,1,38207.39,20.7,West,Rep-10
+ORD-000966,2024-10-08,Shirt,electronics,5,54417.4,9.2,East,Rep-13
+ORD-000448,2024-05-10,Chair, Clothing,5,34887.2,26.4,South,Rep-17
+ORD-000179,2024-02-21,Rice 5kg,Electronics,3,67532.77,39.1,West,Rep-13
+ORD-000391,2024-04-23,Headphones,Furniture,6,36832.31,150.0,East,Rep-18
+ORD-001318,2025-01-19,Laptop,Groceries,6,59295.01,22.3,north,Rep-9
+ORD-001145,2024-11-29,Laptop,ELECTRONICS,1,17326.58,10.7,North,Rep-8
+ORD-001269,2025-01-04,Shirt,Clothing,1,30381.06,31.1,East,Rep-14
+ORD-001079,2024-11-10,Shirt,Electronics,1,62956.18,31.1,north,Rep-4
+ORD-001421,2025-02-18,Headphones,electronics,5,50883.01,6.1,South,Rep-3
+ORD-000888,2024-09-15,Shirt,Furniture,9,25947.69,4.4,West,Rep-9
+ORD-000933,2024-09-28,Headphones,Clothing,3,72210.97,28.7,East,Rep-3
+ORD-000814,2024-08-25,Laptop,Furniture,9,65762.74,150.0,West,Rep-17
+ORD-000768,2024-08-11,Shirt,Furniture,5,15668.98,17.4,East,Rep-2
+ORD-000812,2024-08-24,Phone,Groceries,1,51587.91,33.0,North,Rep-20
+ORD-000295,2024-03-26,Chair,ELECTRONICS,11,34618.7,24.5,North,Rep-18
+ORD-000562,2024-06-12,Phone, Clothing,11,63391.13,33.2,north,Rep-6
+ORD-000900,2024-09-19,Laptop,ELECTRONICS,5,7673.67,14.8,West,Rep-8
+ORD-000089,2024-01-26,Chair,Electronics,6,26922.79,7.2,West,Rep-2
+ORD-001008,2024-10-20,Laptop,electronics,8,38508.27,8.3,north,Rep-10
+ORD-001232,2024-12-25,Chair, Clothing,4,40809.75,15.0,north,Rep-8
+ORD-001490,2025-03-10,Shirt,ELECTRONICS,10,57749.8,38.8,north,Rep-19
+ORD-000716,2024-07-27,Chair,Groceries,11,33663.26,30.9,South,Rep-1
+ORD-001417,2025-02-17,Laptop,ELECTRONICS,6,3956.68,27.3,north,Rep-15
+ORD-000719,2024-07-28,Phone, Clothing,8,74561.4,10.6,South,Rep-13
+ORD-000974,2024-10-10,Phone,electronics,2,58604.24,28.9,North,Rep-20
+ORD-000291,2024-03-25,Headphones,ELECTRONICS,7,18326.52,33.3,north,Rep-3
+ORD-001448,2025-02-26,Laptop, Clothing,9,16237.1,34.9,North,Rep-10
+ORD-000614,2024-06-27,Shirt,electronics,3,24686.01,25.4,north,Rep-16
+ORD-000349,2024-04-11,Laptop,Groceries,8,8304.01,30.9,East,
+ORD-000586,2024-06-19,Laptop,Furniture,3,70099.44,6.4,north,Rep-2
+ORD-001442,2025-02-24,Laptop,Electronics,5,63339.04,6.9,West,Rep-3
+ORD-000713,2024-07-26,Phone,Groceries,9,9748.76,20.1,North,
+ORD-000856,2024-09-06,Laptop, Clothing,7,57054.61,8.2,north,Rep-13
+ORD-000618,2024-06-28,Chair,electronics,1,53988.44,13.9,West,Rep-10
+ORD-000459,2024-05-13,Headphones, Clothing,11,54070.37,10.4,South,Rep-9
+ORD-000376,2024-04-19,Laptop,Clothing,5,37788.27,4.9,West,Rep-15
+ORD-000334,2024-04-07,Phone,Furniture,6,54302.05,24.3,north,Rep-16
+ORD-000782,2024-08-15,Chair,Electronics,8,24836.72,25.0,north,Rep-10
+ORD-001352,2025-01-29,Headphones, Clothing,8,62980.17,20.2,West,Rep-5
+ORD-001410,2025-02-14,Chair,Clothing,8,48440.37,25.1,South,Rep-4
+ORD-001419,2025-02-17,Laptop,ELECTRONICS,2,52418.15,14.2,North,Rep-13
+ORD-000585,2024-06-19,Rice 5kg, Clothing,4,69187.16,36.1,North,Rep-16
+ORD-000329,2024-04-05,Chair,Electronics,8,44951.87,11.6,East,Rep-9
+ORD-000319,2024-04-02,Chair,Electronics,10,7216.27,7.0,West,Rep-2
+ORD-001178,2024-12-09,Rice 5kg,Electronics,7,15492.35,34.5,South,
+ORD-000983,2024-10-13,Rice 5kg, Clothing,2,41943.57,11.8,north,Rep-14
+ORD-000013,2024-01-04,Headphones,ELECTRONICS,1,4923.15,4.2,West,Rep-5
+ORD-000172,2024-02-19,Rice 5kg,Groceries,11,34536.4,4.1,South,Rep-1
+ORD-000261,2024-03-16,Rice 5kg,electronics,1,27815.99,2.2,North,Rep-19
+ORD-000848,2024-09-04,Phone,ELECTRONICS,1,7241.7,22.6,West,
+ORD-000889,2024-09-16,Headphones,Furniture,3,,24.7,East,Rep-20
+ORD-001142,2024-11-28,Phone,Groceries,6,19074.83,34.8,East,Rep-8
+ORD-000139,2024-02-10,Chair,Furniture,9,21347.81,17.7,West,Rep-6
+ORD-000550,2024-06-09,Shirt,Groceries,6,53525.38,1.5,East,Rep-1
+ORD-001358,2025-01-30,Shirt,Clothing,10,25324.53,2.1,South,Rep-15
+ORD-000874,2024-09-11,Laptop,Clothing,7,29996.38,0.4,South,Rep-11
+ORD-000959,2024-10-06,Shirt,electronics,0,57190.66,24.1,North,Rep-2
+ORD-000559,2024-06-11,Phone,electronics,10,46744.96,13.2,South,Rep-9
+ORD-000140,2024-02-10,Shirt,Clothing,2,26066.59,18.3,north,Rep-7
+ORD-000002,2024-01-01,Rice 5kg,Groceries,8,3926.03,24.2,North,Rep-8
+ORD-000902,2024-09-19,Laptop, Clothing,3,37244.42,33.2,South,Rep-8
+ORD-000225,2024-03-06,Chair,Furniture,3,26511.21,26.2,East,
+ORD-000606,2024-06-25,Headphones,Furniture,2,27375.96,36.9,West,Rep-18
+ORD-000410,2024-04-29,Headphones,Furniture,1,24645.82,2.5,West,Rep-6
+ORD-000326,2024-04-04,Headphones,ELECTRONICS,4,68627.78,26.4,South,Rep-2
+ORD-000300,2024-03-28,Laptop,electronics,7,529.08,39.0,South,Rep-6
+ORD-000915,2024-09-23,Shirt,Furniture,3,,11.7,East,Rep-13
+ORD-001054,2024-11-03,Phone,Groceries,3,5633.7,2.3,South,Rep-11
+ORD-001047,2024-11-01,Chair,electronics,9,1728.72,-10.0,West,Rep-12
+ORD-001420,2025-02-17,Phone,Groceries,5,,5.6,North,Rep-4
+ORD-000977,2024-10-11,Phone,Electronics,1,62839.11,20.7,East,Rep-11
+ORD-000901,2024-09-19,Laptop,Groceries,2,46575.76,19.5,West,Rep-19
+ORD-000574,2024-06-16,Phone,ELECTRONICS,1,65325.54,8.0,North,Rep-7
+ORD-000504,2024-05-26,Shirt,ELECTRONICS,11,49446.53,25.8,North,
+ORD-001245,2024-12-28,Headphones,ELECTRONICS,1,852.32,39.1,South,
+ORD-000004,2024-01-01,Laptop,Groceries,10,34480.27,36.8,East,Rep-8
+ORD-000786,2024-08-16,Headphones, Clothing,11,72684.98,12.2,North,Rep-1
+ORD-000468,2024-05-16,Rice 5kg,ELECTRONICS,1,63942.06,30.3,South,Rep-19
+ORD-000322,2024-04-03,Chair,Electronics,11,30574.34,5.5,North,Rep-3
+ORD-000006,2024-01-02,Laptop,Groceries,10,3241.54,31.1,North,Rep-1
+ORD-001151,2024-12-01,Shirt,ELECTRONICS,4,9914.7,30.3,West,Rep-10
+ORD-000548,2024-13-45,Headphones,Electronics,6,37197.42,28.3,North,Rep-16
+ORD-000773,2024-08-13,Headphones, Clothing,3,74833.09,10.0,north,Rep-8
+ORD-000040,2024-13-45,Rice 5kg,Groceries,4,67564.24,13.9,East,Rep-12
+ORD-000543,2024-06-07,Headphones, Clothing,3,7956.69,19.7,North,Rep-5
+ORD-000243,2024-03-11,Headphones,Clothing,5,69300.77,6.7,North,Rep-12
+ORD-000137,2024-02-09,Headphones,electronics,7,40995.91,25.6,East,Rep-7
+ORD-001212,2024-12-19,Rice 5kg,electronics,4,74333.89,1.0,South,Rep-10
+ORD-000622,2024-06-30,Rice 5kg,ELECTRONICS,11,47702.11,30.1,East,Rep-10
+ORD-000799,2024-08-20,Headphones,electronics,9,61339.08,36.0,north,Rep-14
+ORD-001480,2025-03-07,Headphones,ELECTRONICS,5,2051.68,39.9,North,Rep-4
+ORD-001088,2024-11-13,Chair,Electronics,4,35541.61,6.2,West,Rep-1
+ORD-001474,2025-03-05,Phone, Clothing,9,37210.08,3.4,north,Rep-9
+ORD-001395,2025-02-10,Chair,Electronics,9,40151.85,38.9,North,Rep-11
+ORD-000582,2024-06-18,Phone,Clothing,4,3930.03,19.0,East,Rep-11
+ORD-000005,2024-01-02,Rice 5kg,Furniture,1,41415.99,31.5,North,
+ORD-000850,2024-09-04,Rice 5kg, Clothing,3,62468.03,0.9,South,Rep-13
+ORD-001418,2025-02-17,Rice 5kg, Clothing,1,29825.16,18.7,East,Rep-17
+ORD-000377,2024-04-19,Shirt, Clothing,7,9249.17,33.5,East,Rep-15
+ORD-000315,2024-04-01,Headphones, Clothing,1,23132.29,20.2,South,
+ORD-000443,2024-05-08,Headphones,ELECTRONICS,7,25645.0,27.9,South,Rep-2
+ORD-000320,2024-04-03,Rice 5kg,Furniture,4,38305.81,22.3,West,Rep-2
+ORD-000968,2024-10-09,Phone,Electronics,11,17201.96,32.1,North,Rep-9
+ORD-000820,2024-08-26,Shirt,Groceries,8,61245.69,27.9,West,Rep-3
+ORD-001444,2025-02-24,Chair,Electronics,9,50333.25,33.7,South,Rep-3
+ORD-000425,2024-05-03,Laptop,Groceries,1,33740.27,36.5,South,Rep-13
+ORD-000554,2024-06-10,Laptop, Clothing,8,46237.66,27.4,West,Rep-4
+ORD-000595,2024-06-22,Shirt,Groceries,8,59489.07,37.3,West,Rep-9
+ORD-000924,2024-09-26,Chair,electronics,9,31063.32,34.3,West,Rep-15
+ORD-000673,2024-07-15,Phone,Clothing,4,71542.89,1.8,North,
+ORD-001365,2025-02-01,Chair,electronics,3,8534.24,31.9,South,Rep-18
+ORD-001244,2024-12-28,Chair,electronics,11,,18.1,North,Rep-1
+ORD-001366,2025-02-02,Headphones,Groceries,10,23181.05,25.5,East,Rep-8
+ORD-000228,2024-03-07,Rice 5kg,Furniture,10,68747.5,39.5,West,Rep-16
+ORD-000737,2024-08-02,Laptop,Groceries,1,22386.58,26.4,South,Rep-8
+ORD-001252,2024-12-30,Phone,Electronics,3,73899.49,28.2,East,Rep-5
+ORD-001010,2024-10-21,Rice 5kg,electronics,11,12547.18,24.1,north,Rep-4
+ORD-000711,2024-07-26,Chair,Clothing,5,47931.43,5.8,East,Rep-20
+ORD-000067,2024-01-20,Chair,Clothing,8,12296.9,31.8,South,Rep-8
+ORD-000394,2024-04-24,Rice 5kg, Clothing,8,3611.9,14.9,North,Rep-10
+ORD-000580,2024-06-17,Headphones,Furniture,10,53094.53,19.6,East,Rep-8
+ORD-001230,2024-12-24,Shirt,Clothing,4,3074.8,37.7,north,Rep-15
+ORD-000212,2024-03-02,Phone,Clothing,10,67903.36,37.5,North,Rep-1
+ORD-001363,2025-02-01,Shirt,Clothing,11,68688.11,14.7,north,Rep-2
+ORD-000808,2024-08-23,Headphones, Clothing,4,42570.53,21.3,South,Rep-1
+ORD-000537,2024-06-05,Laptop,Furniture,1,61288.81,0.6,West,Rep-16
+ORD-001049,2024-11-01,Shirt,ELECTRONICS,8,8837.44,31.1,East,Rep-2
+ORD-001349,2025-01-28,Rice 5kg, Clothing,1,66647.41,35.3,South,Rep-17
+ORD-000086,2024-01-25,Rice 5kg,Electronics,9,36480.09,25.3,West,Rep-9
+ORD-001379,2025-02-05,Shirt, Clothing,3,60641.26,1.0,north,Rep-12
+ORD-000273,2024-03-20,Phone, Clothing,2,33445.99,8.1,West,Rep-19
+ORD-000980,2024-10-12,Chair,Groceries,11,55737.66,0.5,West,Rep-8
+ORD-000683,2024-07-17,Phone,Clothing,4,46022.65,33.1,East,Rep-8
+ORD-001380,2025-02-06,Phone, Clothing,3,11891.6,34.2,West,Rep-13
+ORD-000631,2024-07-02,Chair,Groceries,8,65712.24,21.9,north,Rep-6
+ORD-001050,2024-11-01,Phone,Groceries,6,244.41,2.1,north,Rep-8
+ORD-001429,2025-02-20,Laptop,electronics,10,44036.85,11.5,north,Rep-3
+ORD-000506,2024-05-27,Rice 5kg,Furniture,9,38542.46,8.8,North,Rep-11
+ORD-000274,2024-03-20,Laptop,Groceries,7,23954.94,6.7,East,Rep-15
+ORD-000745,2024-08-05,Phone,Clothing,6,33713.77,30.7,North,Rep-20
+ORD-000363,2024-04-15,Phone,Electronics,7,12154.35,13.2,West,Rep-6
+ORD-000623,2024-06-30,Headphones,electronics,6,21656.51,16.8,South,Rep-18
+ORD-000003,2024-13-45,Shirt,Clothing,1,29736.48,2.4,north,Rep-4
+ORD-000007,2024-01-02,Phone,electronics,4,60990.87,24.4,East,Rep-11
+ORD-000312,2024-03-31,Shirt,ELECTRONICS,7,18971.68,34.6,North,Rep-8
+ORD-001109,2024-11-19,Rice 5kg,Groceries,8,39911.52,13.0,East,Rep-4
+ORD-000666,2024-07-12,Shirt,Electronics,7,11244.64,32.8,North,Rep-7
+ORD-000969,2024-10-09,Rice 5kg,ELECTRONICS,5,53633.4,1.3,South,Rep-10
+ORD-000008,2024-01-03,Headphones,ELECTRONICS,10,31935.65,9.0,North,Rep-13
+ORD-000216,2024-03-03,Chair,electronics,2,3340.83,24.6,North,Rep-20
+ORD-000706,2024-07-24,Phone,ELECTRONICS,7,36396.75,17.1,North,Rep-15
+ORD-000028,2024-01-08,Phone, Clothing,2,8604.52,17.7,West,Rep-5
+ORD-001114,2024-11-20,Headphones,ELECTRONICS,6,74871.23,0.9,South,Rep-14
+ORD-001165,2024-12-05,Laptop, Clothing,10,39467.76,2.0,West,Rep-6
+ORD-001035,2024-10-28,Chair, Clothing,4,68777.48,34.2,South,Rep-11
+ORD-000639,2024-07-05,Laptop,ELECTRONICS,3,31231.96,25.2,South,Rep-20
+ORD-000775,2024-08-13,Rice 5kg,Electronics,7,45018.08,1.4,West,Rep-2
+ORD-001334,2025-01-23,Laptop,ELECTRONICS,3,64314.86,26.2,north,Rep-12
+ORD-000625,2024-07-01,Headphones,Furniture,8,57836.07,8.6,north,Rep-3
+ORD-001261,2025-01-02,Laptop,Furniture,3,34261.51,26.6,north,Rep-20
+ORD-000257,2024-03-15,Laptop, Clothing,11,36725.1,28.4,north,Rep-18
+ORD-000026,2024-01-08,Phone,Clothing,9,1485.32,20.5,North,
+ORD-000337,2024-04-08,Chair,ELECTRONICS,10,44231.09,19.2,North,Rep-2
+ORD-000573,2024-06-15,Rice 5kg, Clothing,3,26119.17,5.0,West,Rep-1
+ORD-000048,2024-01-14,Headphones,electronics,4,42602.74,25.7,East,Rep-3
+ORD-000107,2024-01-31,Headphones,Groceries,6,65344.63,21.1,East,Rep-14
+ORD-000350,2024-04-11,Phone,Electronics,2,38340.44,6.0,North,Rep-5
+ORD-000056,2024-01-17,Chair,ELECTRONICS,4,17439.01,22.5,South,Rep-10
+ORD-001327,2025-01-21,Shirt,electronics,5,68366.2,37.3,West,Rep-9
+ORD-000214,2024-03-03,Phone,Clothing,9,46218.42,17.3,South,Rep-1
+ORD-000121,2024-02-05,Laptop,ELECTRONICS,2,65406.63,24.6,North,Rep-3
+ORD-000899,2024-09-18,Headphones, Clothing,6,36705.69,10.2,West,
+ORD-000758,2024-08-08,Phone,Electronics,2,35401.82,10.1,East,Rep-8
+ORD-000073,2024-01-22,Rice 5kg,ELECTRONICS,1,34196.07,27.8,West,Rep-14
+ORD-000009,2024-01-03,Shirt, Clothing,5,69652.16,33.9,East,Rep-5
+ORD-001385,2025-02-07,Headphones,Groceries,5,32082.29,26.7,north,Rep-20
+ORD-000046,2024-01-14,Rice 5kg,Furniture,7,25442.19,21.2,north,Rep-12
+ORD-001343,2025-01-26,Chair,Clothing,7,52352.33,24.7,East,Rep-2
+ORD-000524,2024-06-01,Chair,Clothing,11,59423.42,10.6,East,Rep-17
+ORD-001471,2025-03-04,Laptop,ELECTRONICS,9,12170.96,3.2,West,Rep-11
+ORD-000817,2024-08-26,Rice 5kg,Clothing,3,23613.18,0.1,East,
+ORD-000893,2024-09-17,Phone,electronics,3,10547.89,0.1,South,Rep-11
+ORD-000821,2024-08-27,Rice 5kg,ELECTRONICS,4,55931.95,38.6,North,
+ORD-000534,2024-06-04,Laptop, Clothing,11,2371.31,28.0,north,Rep-9
+ORD-001160,2024-12-04,Headphones, Clothing,6,66191.69,3.1,North,Rep-16
+ORD-000604,2024-06-24,Phone,Clothing,5,6830.42,38.7,East,Rep-2
+ORD-000466,2024-05-15,Laptop,Furniture,3,4950.41,10.0,South,Rep-6
+ORD-001112,2024-11-20,Rice 5kg,Clothing,11,42000.64,26.0,East,Rep-19
+ORD-001306,2025-01-15,Chair,ELECTRONICS,6,64057.37,22.1,West,Rep-17
+ORD-000803,2024-08-21,Chair,electronics,8,33714.24,25.2,East,Rep-10
+ORD-001048,2024-11-01,Phone,electronics,8,31403.74,6.8,north,Rep-9
+ORD-000061,2024-01-18,Headphones,Groceries,3,36867.99,38.1,South,Rep-11
+ORD-000916,2024-09-23,Laptop,Furniture,3,8486.82,25.4,East,Rep-18
+ORD-000093,2024-01-27,Phone,electronics,4,69844.35,37.4,West,Rep-19
+ORD-000667,2024-07-13,Laptop,Clothing,11,17811.95,17.5,West,Rep-4
+ORD-000728,2024-07-31,Phone, Clothing,6,37914.81,3.3,North,
+ORD-000195,2024-02-26,Rice 5kg,ELECTRONICS,7,22059.43,35.6,East,Rep-9
+ORD-000281,2024-03-22,Laptop,Electronics,8,16367.34,1.2,South,Rep-8
+ORD-000696,2024-07-21,Phone, Clothing,9,72861.1,32.7,West,Rep-18
+ORD-000360,2024-04-14,Chair,Electronics,1,74121.75,10.6,South,Rep-15
+ORD-000520,2024-05-31,Rice 5kg,Furniture,5,46303.02,7.2,West,Rep-16
+ORD-000840,2024-09-01,Laptop,Clothing,7,13750.07,11.0,South,Rep-19
+ORD-000794,2024-08-19,Phone,Electronics,1,7555.99,12.6,north,Rep-1
+ORD-000183,2024-02-23,Headphones,Groceries,8,10098.62,20.1,South,Rep-9
+ORD-000024,2024-01-07,Headphones,Furniture,2,42163.39,29.5,West,Rep-1
+ORD-000111,2024-02-02,Laptop,Electronics,10,33380.11,7.6,East,Rep-11
+ORD-000043,2024-01-13,Chair,Clothing,6,52720.91,40.0,north,Rep-19
+ORD-000945,2024-10-02,Laptop,Clothing,8,29850.84,9.8,West,Rep-9
+ORD-000205,2024-02-29,Chair,Clothing,10,13203.12,11.8,North,Rep-18
+ORD-001075,2024-11-09,Phone,Groceries,7,16653.02,30.1,North,Rep-8
+ORD-000053,2024-01-16,Rice 5kg,Groceries,11,23234.16,15.5,north,Rep-7
+ORD-000546,2024-06-07,Chair,electronics,2,20170.94,25.7,West,Rep-17
+ORD-001023,2024-10-25,Phone,Groceries,10,74518.87,37.5,West,Rep-18
+ORD-000925,2024-09-26,Phone, Clothing,10,35897.2,34.2,East,Rep-20
+ORD-001024,2024-10-25,Laptop,Clothing,1,192.19,26.4,West,Rep-4
+ORD-000778,2024-08-14,Chair,ELECTRONICS,8,5215.66,4.2,West,Rep-14
+ORD-000184,2024-02-23,Phone,Furniture,11,5245.41,10.8,East,Rep-14
+ORD-000138,2024-02-09,Chair,Electronics,5,29013.87,4.9,South,Rep-7
+ORD-001002,2024-10-18,Shirt, Clothing,-2,54483.19,27.6,South,Rep-1
+ORD-000081,2024-01-24,Phone,Furniture,3,53115.68,39.6,South,Rep-2
+ORD-000021,2024-01-06,Laptop, Clothing,8,71920.47,12.4,North,Rep-18
+ORD-000106,2024-01-31,Rice 5kg,ELECTRONICS,4,6183.39,8.2,north,Rep-7
+ORD-000542,2024-06-06,Headphones,ELECTRONICS,8,446.81,15.4,north,Rep-20
+ORD-001092,2024-11-14,Phone,electronics,9,71880.8,6.4,West,Rep-3
+ORD-000481,2024-05-20,Shirt,Clothing,11,21420.06,0.0,East,Rep-7
+ORD-000166,2024-02-18,Headphones,Furniture,1,41000.12,36.2,North,Rep-13
+ORD-000249,2024-03-13,Chair, Clothing,3,6132.48,1.6,West,Rep-19
+ORD-000308,2024-03-30,Laptop,Clothing,3,23778.83,18.6,North,Rep-1
+ORD-000447,2024-05-10,Shirt,Electronics,9,55588.8,9.5,East,Rep-19
+ORD-000012,2024-01-04,Phone,Furniture,11,25193.12,19.6,East,Rep-12
+ORD-000335,2024-04-07,Phone,electronics,6,48588.19,12.4,South,Rep-16
+ORD-000098,2024-01-29,Phone,electronics,5,47941.75,39.3,East,Rep-8
+ORD-001192,2024-12-13,Laptop, Clothing,11,26002.7,110.0,West,Rep-5
+ORD-000738,2024-08-02,Headphones,electronics,5,33677.38,4.7,North,
+ORD-000907,2024-09-21,Laptop,Clothing,6,56132.89,36.6,South,
+ORD-000865,2024-09-09,Shirt,Groceries,1,8773.76,20.0,East,Rep-6
+ORD-001356,2025-01-30,Phone, Clothing,7,5869.12,24.5,South,Rep-18
+ORD-000103,2024-01-30,Phone,Groceries,11,11840.22,23.9,North,Rep-3
+ORD-000435,2024-05-06,Rice 5kg,Furniture,5,64392.16,31.6,north,Rep-4
+ORD-000075,2024-01-22,Chair,ELECTRONICS,5,56443.95,21.1,South,Rep-17
+ORD-001473,2025-03-05,Headphones,Electronics,10,53317.62,38.4,north,Rep-3
+ORD-000906,2024-09-20,Headphones,Electronics,4,70516.55,19.7,East,Rep-10
+ORD-001389,2025-02-08,Chair, Clothing,10,54343.8,27.9,North,Rep-17
+ORD-000303,2024-03-29,Phone, Clothing,4,54585.41,23.5,West,Rep-14
+ORD-001322,2025-01-20,Rice 5kg,ELECTRONICS,2,44463.48,28.8,West,Rep-6
+ORD-001291,2025-01-11,Laptop,Clothing,7,3904.31,3.0,South,Rep-16
+ORD-001250,2024-12-30,Headphones,Groceries,3,38144.63,3.1,East,Rep-16
+ORD-000763,2024-08-10,Chair,electronics,10,32218.42,0.7,north,Rep-9
+ORD-000734,2024-08-01,Shirt,ELECTRONICS,3,15148.6,23.3,north,Rep-15
+ORD-000389,2024-04-23,Chair,Groceries,3,32913.36,32.7,South,Rep-8
+ORD-000236,2024-03-09,Chair,electronics,5,41981.51,13.5,north,Rep-14
+ORD-001273,2025-01-06,Chair,Groceries,4,71653.61,27.2,North,Rep-2
+ORD-000268,2024-03-18,Laptop,Clothing,4,56341.77,2.3,West,Rep-17
+ORD-000306,2024-03-29,Phone,electronics,7,17528.71,21.5,north,
+ORD-001229,2024-12-24,Chair,Electronics,8,66281.35,15.8,north,Rep-8
+ORD-000118,2024-02-04,Chair, Clothing,6,,25.5,North,Rep-7
+ORD-001238,2024-12-26,Phone, Clothing,8,20647.85,34.9,north,Rep-8
+ORD-000674,2024-07-15,Phone,electronics,8,24679.89,14.5,North,Rep-16
+ORD-000250,2024-03-13,Rice 5kg,ELECTRONICS,9,54148.47,39.0,North,Rep-10
+ORD-001113,2024-11-20,Headphones,electronics,1,61074.94,25.4,East,Rep-4
+ORD-001097,2024-11-15,Rice 5kg, Clothing,11,56288.84,24.7,East,Rep-18
+ORD-000072,2024-01-21,Laptop,Electronics,1,45879.79,9.3,North,Rep-2
+ORD-000095,2024-01-28,Laptop,Furniture,10,20055.75,-10.0,north,
+ORD-000953,2024-10-04,Laptop,Furniture,3,18469.87,6.1,East,Rep-12
+ORD-000034,2024-01-10,Phone,Furniture,8,8498.35,16.3,West,Rep-1
+ORD-001121,2024-11-22,Headphones,ELECTRONICS,3,59653.78,150.0,South,Rep-6
+ORD-000449,2024-05-10,Headphones,Electronics,9,3932.99,37.9,South,Rep-3
+ORD-000446,2024-05-09,Shirt,electronics,11,59773.98,31.4,South,Rep-12
+ORD-000772,2024-08-12,Chair,Groceries,1,45338.77,20.4,East,Rep-1
+ORD-000717,2024-07-27,Shirt,Electronics,9,60385.2,6.4,South,Rep-10
+ORD-000917,2024-09-24,Rice 5kg, Clothing,5,38939.67,29.8,North,Rep-20
+ORD-001304,2025-01-15,Laptop,Clothing,2,57568.48,20.2,East,Rep-20
+ORD-000931,2024-09-28,Laptop,Electronics,3,12304.89,110.0,East,Rep-15
+ORD-001470,2025-03-04,Laptop,ELECTRONICS,11,35442.95,24.4,East,Rep-5
+ORD-000078,2024-01-23,Phone, Clothing,8,2139.58,8.0,North,Rep-20
+ORD-000085,2024-01-25,Chair,Furniture,1,5063.38,2.7,North,Rep-9
+ORD-000863,2024-09-08,Shirt,ELECTRONICS,5,26360.5,33.9,North,Rep-15
+ORD-000083,2024-01-24,Phone, Clothing,7,65343.0,14.6,South,Rep-18
+ORD-000458,2024-05-13,Chair,electronics,8,2588.33,11.0,North,Rep-8
+ORD-000949,2024-10-03,Rice 5kg,Clothing,5,70306.54,36.1,South,Rep-17
+ORD-000677,2024-07-16,Shirt, Clothing,2,60837.75,22.8,North,Rep-17
+ORD-001282,2025-01-08,Phone,Groceries,10,26283.06,25.2,North,Rep-19
+ORD-001095,2024-11-15,Shirt,Groceries,5,74180.75,6.6,north,Rep-7
+ORD-000437,2024-05-07,Phone,Clothing,3,52196.25,3.1,South,Rep-3
+ORD-000771,2024-08-12,Chair,electronics,10,27701.94,21.5,North,
+ORD-000645,2024-07-06,Laptop,Electronics,4,15380.13,26.3,East,Rep-17
+ORD-001459,2025-03-01,Chair,ELECTRONICS,6,38205.04,35.2,East,Rep-2
+ORD-001141,2024-11-28,Headphones, Clothing,3,41233.33,34.1,South,Rep-2
+ORD-001372,2025-02-03,Headphones, Clothing,1,26359.78,26.3,north,Rep-2
+ORD-000405,2024-04-27,Chair,Groceries,4,5329.46,0.8,north,Rep-9
+ORD-001332,2025-01-23,Chair,ELECTRONICS,9,641.92,18.5,East,Rep-2
+ORD-000964,2024-10-07,Laptop,Electronics,0,17556.43,12.6,West,Rep-15
+ORD-001062,2024-11-05,Phone,ELECTRONICS,3,31614.22,29.2,North,Rep-8
+ORD-000105,2024-01-31,Rice 5kg,Groceries,11,73177.5,28.6,North,Rep-9
+ORD-000610,2024-06-26,Headphones,electronics,4,24913.81,11.5,North,Rep-14
+ORD-000860,2024-09-07,Headphones,electronics,11,8613.32,9.7,South,Rep-3
+ORD-000689,2024-07-19,Rice 5kg,ELECTRONICS,5,56960.12,14.1,North,Rep-7
+ORD-000979,2024-10-12,Phone,Groceries,4,59484.36,1.1,South,Rep-5
+ORD-000827,2024-08-28,Headphones,Furniture,8,48686.11,32.1,north,Rep-18
+ORD-001377,2025-02-05,Shirt,ELECTRONICS,11,22537.53,23.4,North,
+ORD-000063,2024-01-19,Chair,Furniture,5,30279.62,38.5,north,Rep-4
+ORD-000282,2024-03-22,Shirt,Clothing,4,39433.49,0.2,West,Rep-17
+ORD-000779,2024-08-14,Laptop,Clothing,6,34500.45,2.3,North,Rep-6
+ORD-001034,2024-10-28,Rice 5kg,Electronics,3,68595.45,4.8,East,Rep-7
+ORD-000239,2024-03-10,Laptop,ELECTRONICS,2,47956.95,33.2,South,Rep-6
+ORD-000224,2024-03-06,Phone,Clothing,11,21393.74,13.9,North,Rep-16
+ORD-000146,2024-02-12,Headphones,Clothing,7,16190.12,6.0,West,Rep-13
+ORD-001428,2025-02-20,Headphones,Groceries,1,56882.45,31.5,South,Rep-9
+ORD-000374,2024-04-18,Laptop,Electronics,-2,11977.81,18.7,East,Rep-6
+ORD-001362,2025-01-31,Chair,ELECTRONICS,5,47912.27,31.9,East,Rep-18
+ORD-000119,2024-02-04,Rice 5kg,Furniture,4,73128.88,23.5,West,Rep-9
+ORD-001150,2024-12-01,Headphones, Clothing,10,17006.15,10.9,West,Rep-17
+ORD-000251,2024-03-13,Shirt,Groceries,2,3181.77,13.5,West,Rep-13
+ORD-001475,2025-03-05,Phone,Furniture,5,31852.86,28.0,West,Rep-6
+ORD-001235,2024-12-25,Chair,electronics,6,18845.0,24.4,East,Rep-11
+ORD-000922,2024-09-25,Headphones,electronics,4,42763.57,3.2,north,Rep-19
+ORD-000010,2024-01-03,Rice 5kg,Groceries,6,73537.98,16.5,South,Rep-20
+ORD-000450,2024-05-10,Laptop, Clothing,2,43992.51,3.0,South,Rep-1
+ORD-000989,2024-10-15,Rice 5kg,Electronics,8,69714.14,6.5,East,Rep-17
+ORD-000709,2024-07-25,Chair,Electronics,7,46365.56,20.3,South,Rep-8
+ORD-000256,2024-03-15,Rice 5kg,Groceries,4,7272.1,20.4,South,Rep-19
+ORD-000594,2024-06-21,Shirt,Groceries,5,14284.59,28.1,South,Rep-15
+ORD-000390,2024-04-23,Headphones,Furniture,11,72939.59,19.2,South,Rep-17
+ORD-000988,2024-10-14,Shirt,Electronics,8,53347.99,6.7,north,Rep-2
+ORD-001227,2024-12-23,Shirt,Groceries,9,44434.83,34.9,North,Rep-3
+ORD-000558,2024-06-11,Phone,Furniture,9,63190.48,1.0,East,Rep-3
+ORD-001316,2025-01-18,Rice 5kg,ELECTRONICS,11,29937.53,3.2,West,Rep-17
+ORD-000868,2024-09-09,Chair, Clothing,5,38480.74,18.7,East,Rep-15
+ORD-000461,2024-05-14,Phone,ELECTRONICS,7,44169.42,14.5,East,Rep-11
+ORD-000724,2024-07-29,Headphones,Groceries,8,20614.15,2.6,East,Rep-11
+ORD-001411,2025-02-15,Headphones, Clothing,5,68549.02,24.4,East,Rep-1
+ORD-000145,2024-02-12,Chair,Clothing,4,7544.21,16.3,East,Rep-8
+ORD-000502,2024-05-26,Rice 5kg,Electronics,2,69436.11,26.5,East,Rep-12
+ORD-001119,2024-11-22,Rice 5kg,Furniture,3,55212.77,11.6,West,Rep-1
+ORD-000740,2024-08-03,Rice 5kg,electronics,9,10963.28,14.0,North,Rep-5
+ORD-001457,2025-02-28,Phone,Clothing,5,27463.37,27.1,East,Rep-11
+ORD-000732,2024-08-01,Chair,Clothing,5,44004.29,19.2,north,Rep-12
+ORD-000540,2024-06-06,Rice 5kg,Furniture,1,10365.9,14.4,West,Rep-12
+ORD-000178,2024-02-21,Chair, Clothing,7,25540.55,23.4,West,Rep-13
+ORD-001477,2025-03-06,Rice 5kg,Electronics,8,64559.92,38.6,West,Rep-18
+ORD-000698,2024-07-22,Headphones, Clothing,1,34062.85,30.2,north,Rep-17
+ORD-000971,2024-10-09,Rice 5kg,Electronics,6,14016.27,34.7,North,Rep-6
+ORD-001066,2024-11-06,Rice 5kg,electronics,1,46576.18,9.7,North,Rep-15
+ORD-000905,2024-09-20,Shirt,Furniture,8,69401.48,38.0,North,
+ORD-001301,2025-01-14,Shirt,Clothing,10,18741.16,13.0,North,Rep-19
+ORD-000023,2024-01-07,Shirt,electronics,11,61855.33,14.0,North,Rep-6
+ORD-000008,2024-01-03,Headphones,ELECTRONICS,10,31935.65,9.0,North,Rep-13
+ORD-001387,2025-02-08,Phone,ELECTRONICS,10,3910.3,6.1,South,Rep-10
+ORD-000668,2024-07-13,Phone,electronics,8,7366.75,3.5,East,Rep-6
+ORD-001203,2024-12-16,Rice 5kg,Electronics,4,65102.03,39.7,north,Rep-5
+ORD-000358,2024-04-14,Rice 5kg,electronics,6,65093.21,8.5,North,Rep-4
+ORD-000784,2024-08-16,Phone,electronics,8,62664.32,9.7,West,Rep-19
+ORD-000736,2024-08-02,Headphones,ELECTRONICS,2,16039.7,27.2,north,
+ORD-000330,2024-04-05,Phone,Electronics,11,63295.73,11.8,North,Rep-18
+ORD-001407,2025-02-14,Chair,Groceries,5,,39.7,South,Rep-3
+ORD-001173,2024-12-07,Rice 5kg,Groceries,8,17754.16,31.8,north,
+ORD-001325,2025-01-21,Chair,electronics,9,69951.05,5.8,West,Rep-15
+ORD-000259,2024-03-16,Headphones,Clothing,11,10710.64,11.6,West,Rep-13
+ORD-000910,2024-09-22,Phone,Groceries,-2,59946.29,40.0,north,Rep-19
+ORD-001200,2024-12-15,Rice 5kg,electronics,3,57905.71,25.7,South,
+ORD-000373,2024-04-18,Headphones,Furniture,7,6742.1,29.0,North,Rep-6
+ORD-001125,2024-11-23,Chair,electronics,10,56594.01,10.7,North,Rep-20
+ORD-001467,2025-03-03,Rice 5kg,Electronics,3,11895.44,25.5,East,Rep-17
+ORD-000143,2024-02-11,Headphones,Furniture,4,4798.94,30.2,South,Rep-18
+ORD-000526,2024-06-02,Shirt,Electronics,6,34825.67,30.2,West,Rep-2
+ORD-001161,2024-12-04,Shirt,Groceries,11,68280.65,2.1,West,Rep-10
+ORD-000233,2024-03-08,Rice 5kg,Groceries,4,26896.66,28.5,South,Rep-12
+ORD-001272,2025-01-05,Laptop,Clothing,6,61893.28,20.9,South,Rep-2
+ORD-001453,2025-02-27,Headphones,Groceries,10,55706.19,0.8,West,Rep-11
+ORD-000441,2024-05-08,Chair,Electronics,4,63339.19,30.6,South,Rep-9
+ORD-000532,2024-06-03,Rice 5kg,Groceries,2,3575.4,2.9,East,Rep-16
+ORD-001228,2024-12-23,Laptop,Furniture,1,69431.37,17.9,East,
+ORD-000227,2024-03-06,Phone,Clothing,11,3726.66,3.0,East,Rep-6
+ORD-001053,2024-11-02,Rice 5kg,ELECTRONICS,9,12823.99,23.2,North,Rep-16
+ORD-000229,2024-03-07,Laptop,Groceries,8,8694.06,36.1,East,
+ORD-001308,2025-01-16,Laptop,electronics,2,71937.28,9.0,North,Rep-17
+ORD-001326,2025-01-21,Phone, Clothing,6,40843.16,39.0,East,Rep-11
+ORD-000213,2024-03-02,Chair,Clothing,11,37597.1,35.3,North,
+ORD-000886,2024-09-15,Chair,Electronics,1,22843.18,12.2,North,Rep-9
+ORD-000080,2024-01-24,Shirt,Furniture,7,8830.15,23.5,north,Rep-9
+ORD-000149,2024-02-13,Phone,electronics,5,13564.55,40.0,South,Rep-2
+ORD-000815,2024-08-25,Phone,Electronics,10,32243.65,0.5,East,
+ORD-000934,2024-09-29,Chair,Clothing,8,36937.03,5.6,North,Rep-5
+ORD-000943,2024-10-01,Shirt,Furniture,3,30607.41,31.8,north,Rep-14
+ORD-000672,2024-07-14,Shirt, Clothing,11,67243.45,17.3,East,Rep-12
+ORD-001180,2024-12-09,Rice 5kg,ELECTRONICS,5,1583.86,24.5,West,Rep-4
+ORD-000556,2024-06-10,Shirt, Clothing,8,6849.9,6.7,West,Rep-8
+ORD-000938,2024-09-30,Shirt,ELECTRONICS,2,58903.85,12.9,East,Rep-6
+ORD-000134,2024-02-08,Rice 5kg,Groceries,1,32829.26,20.0,East,Rep-11
+ORD-001266,2025-01-03,Laptop,Clothing,6,17850.81,2.0,South,Rep-12
+ORD-000824,2024-08-28,Shirt,Electronics,3,68067.75,20.7,north,Rep-14
+ORD-000409,2024-04-29,Headphones,ELECTRONICS,6,3327.66,31.5,West,Rep-2
+ORD-000369,2024-04-17,Rice 5kg,electronics,8,35935.01,3.2,West,Rep-13
+ORD-000508,2024-05-27,Rice 5kg,Groceries,4,12699.69,9.6,East,
+ORD-001207,2024-12-17,Headphones,electronics,7,46258.73,30.4,north,Rep-7
+ORD-000505,2024-05-27,Phone,ELECTRONICS,4,13488.3,32.3,north,Rep-7
+ORD-001361,2025-01-31,Phone,electronics,2,40025.11,5.9,East,Rep-19
+ORD-000348,2024-04-11,Headphones,Furniture,11,31686.01,6.1,East,Rep-1
+ORD-000387,2024-04-22,Shirt,electronics,2,28341.7,36.7,South,Rep-9
+ORD-000001,2024-01-01,Rice 5kg,Electronics,8,6165.79,6.3,north,Rep-14
+ORD-000361,2024-04-15,Laptop,Electronics,9,16340.73,38.0,North,Rep-18
+ORD-000895,2024-09-17,Chair,electronics,11,12372.89,28.4,North,Rep-6
+ORD-000829,2024-08-29,Phone,Clothing,5,1453.29,38.9,North,Rep-4
+ORD-001445,2025-02-25,Phone,Furniture,2,49338.51,2.1,West,Rep-17
+ORD-000476,2024-05-18,Chair,Groceries,6,32746.99,1.7,South,Rep-18
+ORD-001309,2025-01-16,Headphones,Groceries,4,55852.33,28.6,East,
+ORD-000058,2024-01-17,Laptop,Groceries,6,72077.52,23.1,West,Rep-10
+ORD-000638,2024-07-04,Chair,Electronics,11,4718.0,0.4,East,Rep-19
+ORD-001335,2025-01-24,Laptop,Clothing,5,1399.73,22.4,North,Rep-18
+ORD-001220,2024-12-21,Phone,electronics,11,55299.81,2.1,East,Rep-9
+ORD-000984,2024-10-13,Rice 5kg,electronics,5,49536.71,12.1,West,Rep-9
+ORD-000173,2024-02-20,Chair, Clothing,11,42301.48,31.5,South,Rep-15
+ORD-000451,2024-05-11,Laptop, Clothing,11,29574.06,3.2,South,Rep-19
+ORD-000126,2024-02-06,Phone,Furniture,2,38266.54,15.5,East,Rep-17
+ORD-001011,2024-10-21,Shirt,Electronics,10,49383.89,13.5,North,Rep-3
+ORD-000531,2024-06-03,Headphones, Clothing,8,40023.4,22.6,north,Rep-1
+ORD-000858,2024-09-06,Laptop,Clothing,11,3821.5,20.5,South,
+ORD-000714,2024-07-26,Phone,ELECTRONICS,2,2492.63,14.2,South,Rep-19
+ORD-000091,2024-01-27,Chair,electronics,9,8292.79,26.3,South,Rep-8
+ORD-001481,2025-03-07,Headphones,Electronics,4,42880.13,35.5,West,Rep-19
+ORD-000182,2024-02-22,Headphones,Clothing,11,69712.82,15.2,West,Rep-12
+ORD-000876,2024-09-12,Rice 5kg,ELECTRONICS,2,32107.65,34.9,East,Rep-10
+ORD-001032,2024-10-27,Headphones,electronics,5,3654.49,11.3,North,Rep-16
+ORD-000787,2024-08-17,Headphones,ELECTRONICS,2,22778.37,7.8,north,Rep-18
+ORD-000415,2024-04-30,Shirt,electronics,8,63717.96,29.2,West,Rep-1
+ORD-000252,2024-03-14,Shirt, Clothing,9,36430.67,39.9,East,Rep-15
+ORD-000070,2024-01-21,Rice 5kg,electronics,9,36050.81,24.8,East,Rep-9
+ORD-000804,2024-08-22,Shirt,Furniture,6,14140.49,2.0,North,Rep-2
+ORD-000132,2024-02-08,Rice 5kg,Electronics,4,51231.46,16.9,South,Rep-10
+ORD-000301,2024-03-28,Headphones,Groceries,11,2117.27,5.7,South,Rep-14
+ORD-001042,2024-10-30,Laptop,Furniture,7,39721.96,35.7,North,Rep-3
+ORD-000327,2024-04-05,Laptop,Electronics,11,2335.67,22.9,East,Rep-10
+ORD-001495,2025-03-11,Chair, Clothing,8,27727.15,39.7,South,Rep-6
+ORD-001135,2024-11-26,Phone,Groceries,1,5644.43,9.5,East,Rep-5
+ORD-000500,2024-05-25,Phone,Furniture,4,26331.23,24.2,north,Rep-1
+ORD-000342,2024-04-09,Shirt,ELECTRONICS,8,10788.84,9.2,South,Rep-17
+ORD-000833,2024-08-30,Chair, Clothing,10,37712.84,24.0,north,Rep-8
+ORD-000365,2024-04-16,Headphones,Groceries,6,28152.8,37.8,North,Rep-14
+ORD-000496,2024-05-24,Phone,Electronics,6,18910.59,37.9,North,Rep-15
+ORD-001424,2025-02-19,Headphones,electronics,8,38190.24,7.9,North,Rep-7
+ORD-000339,2024-04-08,Phone,Furniture,4,7449.41,23.1,north,Rep-16
+ORD-000422,2024-05-02,Shirt, Clothing,8,,20.8,North,Rep-9
+ORD-000165,2024-02-17,Headphones, Clothing,6,35459.76,1.7,East,Rep-19
+ORD-000029,2024-01-09,Headphones,Groceries,6,33544.63,19.9,South,Rep-16
+ORD-000517,2024-05-30,Rice 5kg,ELECTRONICS,0,73674.61,36.4,West,Rep-9
+ORD-000194,2024-02-26,Chair, Clothing,5,26816.88,5.8,north,Rep-8
+ORD-001157,2024-12-03,Laptop,Clothing,4,,10.5,South,Rep-11
+ORD-001468,2025-03-03,Headphones,Groceries,10,24600.73,39.6,South,Rep-16
+ORD-000946,2024-10-02,Shirt,ELECTRONICS,8,28600.96,39.6,South,Rep-1
+ORD-001390,2025-02-09,Rice 5kg,Groceries,6,41587.22,8.5,South,Rep-6
+ORD-000170,2024-02-19,Chair,Electronics,1,64585.14,36.8,East,Rep-19
+ORD-000168,2024-02-18,Rice 5kg,Groceries,6,5854.44,7.9,East,Rep-3
+ORD-000653,2024-07-09,Shirt,Electronics,10,43691.16,14.5,North,Rep-11
+ORD-000174,2024-02-20,Rice 5kg,Electronics,9,30685.32,23.7,north,Rep-11
+ORD-000519,2024-05-31,Phone,Groceries,8,26166.14,19.3,North,Rep-6
+ORD-001240,2024-12-27,Chair,Clothing,4,3867.19,38.8,north,Rep-14
+ORD-001206,2024-12-17,Rice 5kg,Electronics,8,18050.88,36.6,north,Rep-9
+ORD-000913,2024-09-23,Headphones,Groceries,3,21080.92,11.5,North,Rep-8
+ORD-000492,2024-05-23,Shirt, Clothing,10,8752.39,20.6,South,Rep-13
+ORD-000954,2024-10-04,Rice 5kg,Clothing,1,524.19,18.2,West,Rep-13
+ORD-000074,2024-01-22,Shirt,Electronics,1,15264.79,29.9,North,Rep-8
+ORD-001281,2025-01-08,Phone,ELECTRONICS,5,17555.31,36.5,north,Rep-15
+ORD-000588,2024-06-20,Laptop,Electronics,8,36964.39,28.2,South,Rep-1
+ORD-000751,2024-08-06,Phone,Clothing,8,10577.96,30.0,north,Rep-20
+ORD-000658,2024-07-10,Chair, Clothing,1,49502.06,33.6,East,Rep-8
+ORD-000843,2024-09-02,Headphones,ELECTRONICS,9,24470.5,28.1,West,Rep-3
+ORD-000235,2024-03-09,Chair,Clothing,3,46560.37,7.4,East,Rep-13
+ORD-000733,2024-08-01,Shirt,Furniture,6,28239.67,6.2,north,Rep-4
+ORD-000215,2024-03-03,Headphones,ELECTRONICS,10,31276.76,-10.0,north,Rep-13
+ORD-000163,2024-02-17,Headphones,Clothing,6,35567.79,7.2,East,Rep-20
+ORD-000133,2024-02-08,Chair,electronics,10,32265.55,36.4,West,Rep-17
+ORD-001126,2024-11-24,Rice 5kg,electronics,1,53843.35,8.7,North,Rep-15
+ORD-000223,2024-13-45,Chair,Groceries,5,66888.85,37.1,South,Rep-14
+ORD-001254,2024-12-31,Headphones,Electronics,11,29087.27,9.5,East,Rep-4
+ORD-000935,2024-09-29,Phone,Furniture,5,29736.85,34.7,South,Rep-6
+ORD-000186,2024-02-23,Rice 5kg,ELECTRONICS,7,64205.12,16.5,West,Rep-7
+ORD-000042,2024-01-12,Shirt,ELECTRONICS,4,5386.0,1.3,East,Rep-13
+ORD-000693,2024-07-20,Chair,electronics,5,41111.5,15.4,North,Rep-20
+ORD-000109,2024-02-01,Rice 5kg, Clothing,10,10204.69,27.8,West,Rep-5
+ORD-000039,2024-01-12,Shirt, Clothing,11,72553.47,2.4,north,Rep-1
+ORD-000569,2024-06-14,Laptop, Clothing,8,14370.5,7.8,West,Rep-13
+ORD-001025,2024-10-25,Rice 5kg,electronics,2,53886.73,31.1,West,Rep-19
+ORD-001446,2025-02-25,Phone,Clothing,9,70958.28,36.0,East,Rep-16
+ORD-001472,2025-03-05,Chair,ELECTRONICS,4,16852.98,25.7,north,Rep-8
+ORD-000484,2024-05-20,Headphones, Clothing,4,27339.27,30.2,East,Rep-20
+ORD-000469,2024-05-16,Phone,ELECTRONICS,9,68185.55,30.9,north,Rep-19
+ORD-000891,2024-09-16,Chair,Electronics,5,58298.14,-10.0,north,Rep-19
+ORD-000948,2024-10-03,Laptop,Furniture,4,40093.88,33.9,East,Rep-2
+ORD-000025,2024-01-08,Phone,Groceries,8,6181.46,5.7,East,Rep-12
+ORD-001033,2024-10-28,Phone,ELECTRONICS,10,22632.22,17.2,East,Rep-4
+ORD-001218,2024-12-20,Shirt,Furniture,11,47894.4,26.6,West,Rep-2
+ORD-000069,2024-01-20,Laptop,Groceries,6,61697.7,35.5,North,Rep-10
+ORD-000885,2024-09-14,Chair,electronics,4,21073.41,27.0,West,
+ORD-001293,2025-01-11,Laptop,electronics,1,3764.13,18.5,South,Rep-6
+ORD-000851,2024-09-04,Headphones,Furniture,3,50741.06,39.5,North,Rep-20
+ORD-000735,2024-08-02,Laptop,Electronics,5,25721.83,36.3,north,Rep-10
+ORD-000718,2024-07-28,Headphones,Electronics,3,16132.96,16.8,North,Rep-10
+ORD-000455,2024-05-12,Shirt,electronics,11,9391.01,39.3,East,Rep-19
+ORD-000265,2024-03-18,Chair, Clothing,9,2226.97,18.3,North,Rep-6
+ORD-000076,2024-01-22,Rice 5kg,ELECTRONICS,4,61388.63,15.8,West,
+ORD-000445,2024-05-09,Laptop,electronics,10,10124.05,31.4,North,Rep-12
+ORD-000396,2024-04-25,Laptop,Electronics,9,39537.18,5.8,north,Rep-4
+ORD-000177,2024-02-21,Headphones,Groceries,6,46076.1,18.5,North,Rep-14
+ORD-001339,2025-01-25,Phone,Clothing,8,38700.12,9.2,East,Rep-20
+ORD-001313,2025-01-17,Phone,electronics,2,74619.48,19.4,West,Rep-11
+ORD-001056,2024-11-03,Shirt,Electronics,8,40732.24,31.6,South,Rep-1
+ORD-000596,2024-06-22,Shirt,Clothing,10,31496.07,27.4,north,Rep-9
+ORD-000062,2024-01-18,Phone, Clothing,11,26384.31,5.4,South,Rep-18
+ORD-000873,2024-09-11,Headphones,Electronics,11,4663.83,12.2,East,Rep-6
+ORD-001143,2024-11-29,Headphones,Groceries,10,27289.36,17.0,South,Rep-8
+ORD-001436,2025-02-22,Rice 5kg,Electronics,11,72779.23,0.8,North,Rep-10
+ORD-000279,2024-03-22,Headphones, Clothing,0,32542.81,33.3,north,Rep-12
+ORD-000037,2024-01-11,Laptop,Clothing,10,34354.11,15.2,north,Rep-19
+ORD-000663,2024-07-12,Rice 5kg,electronics,9,64959.28,8.2,East,Rep-12
+ORD-001381,2025-02-06,Headphones,ELECTRONICS,9,796.93,18.3,north,Rep-18
+ORD-001107,2024-11-18,Phone,ELECTRONICS,3,32557.43,8.7,West,Rep-17
+ORD-000978,2024-10-11,Phone,Clothing,8,25766.36,20.6,North,Rep-3
+ORD-000739,2024-08-03,Rice 5kg, Clothing,6,30506.71,19.9,West,Rep-12
+ORD-000192,2024-02-25,Headphones,ELECTRONICS,1,898.92,38.5,South,Rep-15
+ORD-000920,2024-13-45,Shirt,ELECTRONICS,6,26227.08,39.4,East,Rep-4
+ORD-000457,2024-05-13,Phone, Clothing,2,52605.01,5.1,South,Rep-16
+ORD-000676,2024-07-15,Laptop,Furniture,11,39186.58,29.0,north,Rep-4
+ORD-000761,2024-08-09,Laptop,Clothing,-2,26738.55,36.3,North,Rep-12
+ORD-001382,2025-02-06,Shirt,electronics,11,17896.24,25.5,West,Rep-5
+ORD-000729,2024-07-31,Headphones, Clothing,10,50544.55,9.7,north,Rep-9
+ORD-000413,2024-04-30,Phone, Clothing,11,12573.17,6.8,north,Rep-3
+ORD-000826,2024-08-28,Rice 5kg,Electronics,4,29915.78,13.6,north,Rep-9
+ORD-000617,2024-06-28,Laptop,electronics,11,46864.31,19.3,East,Rep-17
+ORD-000115,2024-02-03,Headphones,Electronics,10,33630.22,14.4,East,
+ORD-000418,2024-05-01,Rice 5kg,electronics,0,40934.55,28.8,North,Rep-5
+ORD-001458,2025-02-28,Headphones,Groceries,8,14865.87,37.0,West,Rep-10
+ORD-000970,2024-10-09,Headphones,Furniture,5,21566.68,24.0,South,Rep-13
+ORD-000605,2024-06-25,Shirt, Clothing,1,42898.13,22.5,West,Rep-14
+ORD-001464,2025-03-02,Headphones,Electronics,8,38581.74,10.4,North,Rep-18
+ORD-000090,2024-01-26,Rice 5kg, Clothing,6,9496.38,9.1,West,Rep-20
+ORD-000849,2024-09-04,Laptop,Groceries,9,19808.88,38.6,West,Rep-16
+ORD-001169,2024-12-06,Rice 5kg,Clothing,5,28096.69,21.5,West,Rep-18
+ORD-001463,2025-03-02,Laptop,Groceries,7,23116.07,14.6,East,Rep-18
+ORD-000754,2024-08-07,Chair,electronics,9,23625.91,4.7,North,Rep-1
+ORD-000499,2024-05-25,Laptop,Clothing,7,3795.87,8.5,north,Rep-17
+ORD-000012,2024-01-04,Phone,Furniture,11,25193.12,19.6,East,Rep-12
+ORD-000397,2024-04-25,Chair,Clothing,2,25857.14,9.3,West,Rep-16
+ORD-000285,2024-03-23,Laptop,Groceries,3,23398.83,4.1,North,Rep-13
+ORD-001067,2024-11-06,Phone,Furniture,10,27133.59,38.4,East,Rep-15
+ORD-000691,2024-07-20,Chair, Clothing,11,43272.88,10.5,North,
+ORD-001280,2025-01-08,Headphones,ELECTRONICS,6,62280.09,19.3,West,Rep-6
+ORD-001433,2025-02-21,Rice 5kg,Groceries,9,73274.0,26.9,East,Rep-12
+ORD-000690,2024-07-19,Laptop,Electronics,3,995.32,6.0,North,Rep-12
+ORD-000852,2024-09-05,Shirt,Clothing,9,13967.98,4.3,West,Rep-11
+ORD-000160,2024-02-16,Shirt,electronics,3,66113.79,39.7,South,Rep-11
+ORD-000896,2024-09-18,Laptop,Groceries,10,61134.5,0.5,North,Rep-10
+ORD-001215,2024-12-20,Chair,electronics,4,20836.44,33.8,East,Rep-2
+ORD-000258,2024-03-15,Rice 5kg,electronics,4,43553.76,27.9,South,Rep-4
+ORD-000336,2024-04-07,Chair,electronics,8,50132.97,27.2,North,Rep-1
+ORD-001437,2025-02-22,Shirt,Furniture,6,33634.83,17.2,East,Rep-16
+ORD-001040,2024-10-30,Shirt,ELECTRONICS,4,27800.92,16.9,South,Rep-2
+ORD-000516,2024-05-30,Phone,Clothing,10,5196.8,0.7,East,Rep-19
+ORD-001016,2024-10-23,Chair,Clothing,8,6214.06,5.5,North,Rep-20
+ORD-000769,2024-08-12,Headphones,Electronics,3,566.29,17.1,North,Rep-14
+ORD-001345,2025-01-27,Laptop, Clothing,5,74499.44,4.8,West,Rep-17
+ORD-000762,2024-08-09,Phone,Furniture,4,25689.31,23.3,East,Rep-8
+ORD-000016,2024-01-05,Phone, Clothing,8,46439.27,38.3,north,Rep-8
+ORD-000522,2024-05-31,Rice 5kg,Clothing,5,,34.3,north,Rep-13
+ORD-000023,2024-01-07,Shirt,electronics,11,61855.33,14.0,North,Rep-6
+ORD-000357,2024-04-13,Chair,Groceries,8,35961.03,5.4,North,Rep-3
+ORD-001300,2024-13-45,Rice 5kg,Clothing,9,1593.24,15.8,north,Rep-12
+ORD-000341,2024-04-09,Laptop,Electronics,3,53427.96,21.4,north,Rep-8
+ORD-000432,2024-05-05,Laptop,Groceries,2,53162.26,0.6,West,Rep-18
+ORD-000474,2024-05-17,Laptop,ELECTRONICS,5,13687.92,18.5,North,Rep-16
+ORD-000218,2024-03-04,Headphones,Electronics,8,55822.63,12.4,north,Rep-2
+ORD-000912,2024-09-22,Phone,electronics,11,14826.82,0.0,West,Rep-14
+ORD-001231,2024-12-24,Chair, Clothing,6,7743.05,16.7,West,Rep-4
+ORD-001012,2024-10-21,Rice 5kg,Groceries,8,11732.65,35.3,East,Rep-17
+ORD-001489,2025-03-10,Laptop,Electronics,3,67501.32,20.9,West,Rep-7
+ORD-000094,2024-01-28,Rice 5kg,electronics,4,4723.03,36.2,North,Rep-8
+ORD-001009,2024-10-21,Rice 5kg,electronics,11,73473.66,37.7,West,Rep-2
+ORD-001071,2024-11-08,Phone, Clothing,11,28455.86,35.4,South,Rep-17
+ORD-001093,2024-11-14,Chair, Clothing,7,65354.07,32.7,North,Rep-1
+ORD-000697,2024-07-22,Chair,electronics,8,45499.8,33.1,East,Rep-4
+ORD-001371,2025-02-03,Chair,electronics,1,59461.06,28.5,north,Rep-1
+ORD-000997,2024-10-17,Rice 5kg,Groceries,1,45047.95,4.5,South,Rep-8
+ORD-000154,2024-02-14,Chair,Furniture,8,1002.62,38.5,South,Rep-1
+ORD-001100,2024-11-16,Laptop,Groceries,3,6613.03,29.1,West,Rep-6
+ORD-001328,2025-01-22,Headphones,Groceries,9,11046.41,16.4,north,Rep-14
+ORD-000028,2024-01-08,Phone, Clothing,2,8604.52,17.7,West,Rep-5
+ORD-000790,2024-08-18,Phone, Clothing,5,47475.57,22.8,East,
+ORD-000581,2024-06-18,Laptop, Clothing,4,55766.78,28.8,East,Rep-12
+ORD-000704,2024-07-24,Chair,Clothing,11,67086.91,1.6,north,Rep-12
+ORD-001287,2025-01-10,Phone,Furniture,2,764.6,25.1,West,Rep-13
+ORD-000488,2024-05-22,Shirt,ELECTRONICS,0,26431.43,32.3,North,Rep-6
+ORD-000560,2024-06-12,Shirt,Furniture,3,1232.15,22.6,East,Rep-4
+ORD-001120,2024-11-22,Shirt, Clothing,9,691.0,26.1,West,Rep-18
+ORD-000802,2024-08-21,Headphones,Clothing,7,22065.56,7.3,north,Rep-16
+ORD-000513,2024-05-29,Rice 5kg,Groceries,3,74462.49,24.4,West,Rep-17
+ORD-000634,2024-07-03,Rice 5kg,Clothing,7,19494.25,6.5,north,Rep-13
+ORD-001132,2024-11-25,Chair,ELECTRONICS,7,37100.83,10.6,West,Rep-1
+ORD-001367,2025-02-02,Headphones,electronics,1,20199.15,19.8,East,Rep-4
+ORD-000791,2024-08-18,Headphones,Groceries,6,33803.21,33.5,North,Rep-12
+ORD-000117,2024-02-03,Chair,Furniture,7,6269.53,3.6,north,Rep-19
+ORD-000741,2024-08-03,Chair,electronics,9,30031.31,26.5,East,Rep-2
+ORD-001082,2024-11-11,Headphones, Clothing,5,51805.92,25.4,North,Rep-14
+ORD-000831,2024-08-30,Laptop,ELECTRONICS,3,6728.04,31.5,North,Rep-2
+ORD-000120,2024-02-04,Chair, Clothing,3,71490.05,23.1,East,Rep-12
+ORD-000657,2024-07-10,Laptop,Clothing,6,71512.42,9.8,East,Rep-18
+ORD-001455,2025-02-28,Chair,Clothing,7,43437.63,34.0,East,Rep-2
+ORD-000636,2024-07-04,Rice 5kg,Clothing,7,24312.08,26.8,East,
+ORD-000370,2024-04-17,Laptop,Groceries,7,45381.94,27.5,north,Rep-4
+ORD-000269,2024-03-19,Shirt,ELECTRONICS,9,52751.75,1.8,north,Rep-18
+ORD-000656,2024-07-10,Chair,Furniture,7,32258.79,23.2,north,Rep-3
+ORD-000936,2024-09-29,Rice 5kg,Electronics,7,74013.33,11.3,north,Rep-17
+ORD-000823,2024-08-27,Laptop,electronics,5,27716.04,29.0,North,
+ORD-000867,2024-09-09,Rice 5kg,electronics,11,66215.66,15.7,North,Rep-16
+ORD-000047,2024-01-14,Chair,electronics,2,1869.99,30.9,north,Rep-20
+ORD-001319,2025-01-19,Phone,ELECTRONICS,10,895.02,19.0,East,Rep-5
+ORD-000992,2024-10-16,Laptop,Clothing,10,8450.22,39.5,North,Rep-1
+ORD-000877,2024-09-12,Phone,Groceries,1,38994.13,3.5,West,Rep-13
+ORD-000774,2024-08-13,Rice 5kg,Clothing,9,7668.4,39.0,South,Rep-7
+ORD-000030,2024-01-09,Shirt,ELECTRONICS,4,31485.84,38.2,East,Rep-17
+ORD-000005,2024-01-02,Rice 5kg,Furniture,1,41415.99,31.5,North,
+ORD-001004,2024-10-19,Laptop,Electronics,10,670.41,1.0,north,Rep-6
+ORD-001330,2025-01-22,Shirt,Clothing,6,62708.41,31.3,South,Rep-16
+ORD-000264,2024-03-17,Rice 5kg, Clothing,3,32414.36,26.9,East,Rep-13
+ORD-001209,2024-12-18,Chair,Groceries,2,60820.47,7.6,north,Rep-15
+ORD-001399,2025-02-11,Shirt,electronics,1,68744.26,17.0,north,Rep-13
+ORD-000444,2024-05-09,Chair,electronics,1,14354.99,34.5,North,Rep-16
+ORD-001003,2024-10-19,Chair,Clothing,8,22158.18,33.8,East,
+ORD-001078,2024-11-10,Shirt,Clothing,6,69857.07,0.7,North,Rep-18
+ORD-000838,2024-09-01,Shirt,ELECTRONICS,11,30247.43,25.7,north,Rep-8
+ORD-001369,2025-02-03,Chair,Groceries,4,43111.45,17.7,South,Rep-4
+ORD-000305,2024-03-29,Laptop,Clothing,1,36935.72,33.8,South,
+ORD-001199,2024-12-15,Phone,Furniture,10,32536.33,34.8,North,Rep-16
+ORD-000314,2024-04-01,Rice 5kg,Electronics,3,71245.19,0.4,South,Rep-19
+ORD-000150,2024-02-13,Chair,Groceries,11,41484.34,25.7,West,Rep-16
+ORD-001149,2024-11-30,Rice 5kg,Clothing,5,73844.01,28.8,North,Rep-17
+ORD-000575,2024-06-16,Rice 5kg,Furniture,10,67751.33,35.2,West,Rep-3
+ORD-000051,2024-01-15,Laptop,Electronics,2,30443.24,13.8,East,Rep-8
+ORD-001223,2024-12-22,Chair, Clothing,9,22483.34,15.0,West,
+ORD-000727,2024-07-30,Chair,electronics,4,41097.29,29.0,East,Rep-10
+ORD-000834,2024-08-30,Shirt, Clothing,4,8356.17,4.4,South,Rep-19
+ORD-001116,2024-11-21,Laptop,Clothing,7,68797.34,25.8,North,Rep-19
+ORD-001167,2024-12-06,Shirt,Furniture,4,49300.9,7.9,South,Rep-8
+ORD-000471,2024-05-17,Shirt,Clothing,3,40572.85,7.6,North,Rep-7
+ORD-000972,2024-10-10,Shirt,electronics,3,25565.39,15.4,East,Rep-3
+ORD-000654,2024-07-09,Chair,ELECTRONICS,11,15206.72,11.7,East,Rep-20
+ORD-000400,2024-04-26,Headphones,ELECTRONICS,1,9180.73,21.0,North,
+ORD-000512,2024-05-29,Headphones,ELECTRONICS,11,69457.11,19.6,North,Rep-20
+ORD-000321,2024-04-03,Headphones,ELECTRONICS,10,34473.48,36.0,West,Rep-13
+ORD-000020,2024-01-06,Shirt,Clothing,2,11162.28,0.3,West,Rep-8
+ORD-000685,2024-07-18,Headphones,Furniture,8,39286.09,18.0,north,Rep-15
+ORD-000036,2024-01-11,Headphones,Electronics,7,73567.58,15.0,South,Rep-8
+ORD-000903,2024-09-20,Phone,Electronics,6,48803.82,14.6,South,Rep-17
+ORD-000828,2024-08-29,Headphones,electronics,6,27047.71,13.0,North,Rep-12
+ORD-001374,2025-02-04,Chair,Groceries,2,57468.13,28.2,North,Rep-11
+ORD-000408,2024-04-28,Laptop,electronics,8,35969.11,39.6,north,Rep-3
+ORD-000921,2024-09-25,Phone, Clothing,7,73853.84,32.5,South,Rep-20
+ORD-000538,2024-06-05,Shirt,electronics,8,53632.56,18.6,South,Rep-11
+ORD-000759,2024-08-09,Rice 5kg,ELECTRONICS,5,21196.94,3.0,north,
+ORD-001063,2024-11-05,Headphones,Groceries,7,3431.11,32.7,East,Rep-1
+ORD-000246,2024-03-12,Chair,Furniture,10,37844.39,33.3,North,Rep-4
+ORD-001128,2024-11-24,Laptop,Electronics,8,64385.14,18.6,West,Rep-1
+ORD-000785,2024-08-16,Phone,Furniture,9,19714.11,32.2,West,Rep-15
+ORD-000490,2024-05-22,Chair,Electronics,8,55085.87,28.0,West,Rep-2
+ORD-000155,2024-02-14,Headphones,Furniture,5,14677.83,28.0,north,Rep-1
+ORD-000962,2024-10-07,Laptop,Clothing,9,42900.78,38.4,South,
+ORD-000854,2024-09-05,Phone,Furniture,4,72760.2,23.6,north,Rep-1
+ORD-000626,2024-07-01,Headphones,Groceries,8,67502.29,28.7,South,Rep-8
+ORD-000686,2024-07-18,Shirt,Groceries,6,19251.48,24.4,North,Rep-7
+ORD-000570,2024-06-14,Shirt, Clothing,2,13526.74,6.6,West,Rep-4
+ORD-001456,2025-02-28,Shirt,ELECTRONICS,1,51854.39,13.0,North,Rep-3
+ORD-000018,2024-01-05,Shirt,ELECTRONICS,3,27552.15,3.6,East,Rep-13
+ORD-000128,2024-02-07,Laptop,Groceries,5,56566.89,24.1,South,Rep-17
+ORD-000004,2024-01-01,Laptop,Groceries,10,34480.27,36.8,East,Rep-8
+ORD-000928,2024-09-27,Rice 5kg,Electronics,5,44139.6,37.4,East,Rep-11
+ORD-000981,2024-10-12,Laptop,Electronics,7,40175.24,34.0,South,Rep-8
+ORD-001500,2025-03-13,Shirt,Groceries,1,61033.14,35.2,South,Rep-4
+ORD-000191,2024-02-25,Headphones,Groceries,9,56728.95,25.6,South,Rep-6
+ORD-001140,2024-11-28,Phone,Clothing,6,7631.72,14.0,West,Rep-6
+ORD-000993,2024-10-16,Rice 5kg,electronics,10,39060.6,29.1,East,Rep-7
+ORD-001494,2025-03-11,Shirt,electronics,11,37411.6,22.3,South,
+ORD-001279,2025-01-07,Shirt,Clothing,5,22967.72,34.7,South,Rep-19
+ORD-000607,2024-06-25,Chair,electronics,8,71489.53,12.1,north,Rep-11
+ORD-000181,2024-02-22,Phone,electronics,10,56067.84,25.6,West,Rep-1
+ORD-000302,2024-03-28,Rice 5kg, Clothing,1,23051.27,5.9,South,
+ORD-000497,2024-05-24,Laptop,Groceries,3,13009.75,8.9,South,Rep-10
+ORD-001320,2025-01-19,Shirt,Groceries,1,25920.73,35.8,North,Rep-12
+ORD-001284,2025-01-09,Laptop,electronics,8,5991.57,18.5,East,Rep-8
+ORD-001264,2025-01-03,Chair,Clothing,6,41381.61,19.2,North,Rep-5
+ORD-000518,2024-05-30,Rice 5kg, Clothing,8,17954.15,5.2,West,Rep-5
+ORD-001070,2024-11-07,Laptop, Clothing,3,60364.89,22.8,South,Rep-15
+ORD-000477,2024-05-18,Headphones,Clothing,7,23458.96,20.9,East,Rep-3
+ORD-000158,2024-02-15,Rice 5kg, Clothing,9,62015.18,38.9,West,Rep-17
+ORD-001196,2024-12-14,Headphones,Groceries,10,67966.18,16.7,north,Rep-2
+ORD-000017,2024-01-05,Phone,Furniture,3,67681.81,20.4,East,Rep-16
+ORD-001073,2024-11-08,Headphones,Clothing,9,1249.3,37.6,East,Rep-10
+ORD-000007,2024-01-02,Phone,electronics,4,60990.87,24.4,East,Rep-11
+ORD-000547,2024-06-08,Chair,Furniture,1,55754.88,37.6,North,Rep-18
+ORD-000659,2024-07-10,Laptop, Clothing,2,,38.4,north,Rep-18
+ORD-001253,2024-12-31,Headphones,Electronics,6,3117.1,34.8,North,Rep-5
+ORD-001020,2024-10-24,Chair,electronics,3,46032.05,35.5,East,Rep-5
+ORD-001285,2025-01-09,Headphones,electronics,2,23385.71,15.4,South,
+ORD-000960,2024-10-06,Phone,Clothing,9,23284.29,24.6,West,Rep-18
+ORD-001439,2025-02-23,Phone,electronics,1,61021.76,26.3,South,Rep-3
+ORD-000284,2024-03-23,Rice 5kg, Clothing,5,63145.97,30.9,North,Rep-7
+ORD-000798,2024-08-20,Laptop, Clothing,6,28184.14,25.6,north,Rep-8
+ORD-000226,2024-03-06,Shirt,Clothing,10,885.54,29.8,north,Rep-7
+ORD-000027,2024-01-08,Chair,electronics,500,1469.06,32.4,North,Rep-19
+ORD-000438,2024-05-07,Laptop,Groceries,8,56562.06,17.1,East,Rep-12
+ORD-001488,2025-03-09,Chair,electronics,6,11658.95,15.3,North,Rep-11
+ORD-000230,2024-03-07,Headphones,Furniture,9,23529.4,13.6,South,Rep-20
+ORD-000038,2024-01-11,Headphones,Clothing,6,35495.88,28.6,north,Rep-1
+ORD-000750,2024-08-06,Rice 5kg, Clothing,11,3716.98,24.8,East,Rep-11
+ORD-001046,2024-10-31,Chair, Clothing,11,37764.91,7.6,West,Rep-10
+ORD-000470,2024-05-16,Phone,Furniture,7,937.03,11.9,North,Rep-13
+ORD-001359,2025-01-31,Chair,Electronics,10,20777.16,22.6,North,Rep-17
+ORD-000003,2024-13-45,Shirt,Clothing,1,29736.48,2.4,north,Rep-4
+ORD-000688,2024-07-19,Laptop,ELECTRONICS,1,27243.76,32.2,West,Rep-4
+ORD-001408,2025-02-14,Phone,electronics,2,45329.68,20.3,north,Rep-7
+ORD-000640,2024-07-05,Laptop, Clothing,1,9874.0,20.0,East,Rep-12
+ORD-001323,2025-01-20,Chair,Groceries,10,67615.01,8.9,South,Rep-17
+ORD-001219,2024-12-21,Chair,Groceries,8,28197.08,35.9,East,Rep-2
+ORD-001159,2024-12-03,Shirt,Furniture,6,41728.85,20.6,North,Rep-16
+ORD-001278,2025-01-07,Headphones,Furniture,10,70032.12,6.2,West,Rep-2
+ORD-001393,2025-02-10,Laptop, Clothing,4,58157.57,39.9,North,
+ORD-000801,2024-08-21,Shirt,Electronics,9,11363.69,22.7,North,Rep-12
+ORD-000161,2024-02-16,Chair,ELECTRONICS,1,27629.28,20.5,West,Rep-3
+ORD-000957,2024-10-05,Laptop,ELECTRONICS,1,47792.96,25.0,West,Rep-7
+ORD-001187,2024-12-11,Chair,Electronics,9,31354.25,33.6,north,
+ORD-000822,2024-08-27,Shirt,electronics,3,19327.19,19.0,South,
+ORD-001299,2025-01-13,Phone,Clothing,5,37615.78,2.9,north,Rep-17
+ORD-000878,2024-09-12,Chair,Groceries,8,60464.63,23.2,South,Rep-3
+ORD-000914,2024-09-23,Chair, Clothing,7,18077.15,16.2,East,Rep-7
+ORD-000153,2024-02-14,Shirt,Groceries,6,72374.78,21.5,North,Rep-18
+ORD-001403,2025-02-12,Headphones,Furniture,4,9469.54,25.0,East,Rep-1
+ORD-000510,2024-05-28,Phone, Clothing,11,36819.94,29.0,West,Rep-19
+ORD-001136,2024-11-27,Laptop, Clothing,6,27669.85,29.2,West,Rep-9
+ORD-001251,2024-12-30,Chair,Groceries,3,51051.89,11.5,West,Rep-16
+ORD-001286,2025-01-09,Chair,ELECTRONICS,5,42531.65,33.0,South,Rep-3
+ORD-000104,2024-01-31,Shirt,Electronics,2,26542.01,7.9,West,Rep-19
+ORD-000587,2024-06-19,Headphones,electronics,4,41723.11,2.0,South,Rep-6
+ORD-001357,2025-01-30,Rice 5kg, Clothing,9,26546.59,26.1,north,Rep-1
+ORD-001144,2024-11-29,Phone,Furniture,5,55690.14,36.2,East,Rep-5
+ORD-000054,2024-01-16,Laptop,ELECTRONICS,4,56012.35,31.3,North,Rep-13
+ORD-000152,2024-02-14,Rice 5kg,Clothing,5,62379.77,24.3,West,Rep-1
+ORD-000404,2024-04-27,Shirt,Groceries,7,,38.5,North,Rep-14
+ORD-001485,2025-03-08,Shirt,ELECTRONICS,7,54305.07,26.4,north,Rep-9
+ORD-000208,2024-03-01,Phone,Clothing,11,59312.12,39.4,West,Rep-1
+ORD-001447,2025-02-25,Laptop, Clothing,2,36828.71,0.7,north,Rep-19
+ORD-001123,2024-11-23,Chair, Clothing,8,50735.5,27.7,West,Rep-13
+ORD-001347,2025-01-27,Laptop,ELECTRONICS,9,58632.03,27.2,South,Rep-18
+ORD-000009,2024-01-03,Shirt, Clothing,5,69652.16,33.9,East,Rep-5
+ORD-001015,2024-10-22,Chair, Clothing,8,18397.4,22.1,north,Rep-7
+ORD-001373,2025-02-04,Laptop,electronics,2,10971.42,20.2,South,Rep-6
+ORD-001061,2024-11-05,Shirt,ELECTRONICS,10,48978.83,4.8,South,Rep-5
+ORD-000453,2024-05-11,Phone, Clothing,9,58789.48,33.1,East,Rep-9
+ORD-000254,2024-03-14,Headphones,Furniture,9,63237.83,28.0,north,Rep-19
+ORD-000897,2024-09-18,Laptop,Furniture,2,13676.7,2.5,north,Rep-7
+ORD-001337,2025-01-24,Rice 5kg,ELECTRONICS,11,22203.98,7.3,North,Rep-13
+ORD-000881,2024-09-13,Rice 5kg,Electronics,6,35742.07,22.8,north,Rep-19
+ORD-001443,2025-02-24,Shirt,Groceries,8,10105.25,35.8,North,Rep-17
+ORD-000624,2024-06-30,Laptop,Electronics,4,66279.86,33.9,north,Rep-2
+ORD-000346,2024-04-10,Laptop, Clothing,9,,37.5,West,Rep-5
+ORD-001315,2025-01-18,Rice 5kg,Electronics,4,67282.23,11.9,South,Rep-3
+ORD-000263,2024-03-17,Laptop,Furniture,2,6723.16,19.7,South,Rep-16
+ORD-000151,2024-02-13,Shirt,Clothing,3,25645.44,27.4,north,Rep-12
+ORD-000473,2024-05-17,Shirt,Furniture,11,50721.61,4.3,South,Rep-10
+ORD-000641,2024-07-05,Laptop,Groceries,11,61931.74,10.5,north,Rep-5
+ORD-000015,2024-01-05,Shirt, Clothing,9,56684.08,24.3,North,Rep-14
+ORD-001440,2025-02-23,Chair,Groceries,10,11567.4,16.3,South,Rep-1
+ORD-000551,2024-06-09,Laptop,Groceries,9,10896.93,6.3,East,Rep-10
+ORD-000929,2024-09-27,Phone, Clothing,6,54416.25,20.4,West,Rep-19
+ORD-000489,2024-05-22,Chair,Clothing,1,2975.58,11.0,East,Rep-4
+ORD-001386,2025-02-07,Laptop,Groceries,3,66281.41,33.1,West,
+ORD-001172,2024-12-07,Headphones,Groceries,3,25262.94,32.5,North,Rep-1
+ORD-000147,2024-02-12,Laptop, Clothing,2,47249.65,27.0,West,Rep-13
+ORD-000403,2024-04-27,Shirt,ELECTRONICS,9,18920.18,38.3,West,Rep-13
+ORD-000955,2024-10-05,Phone,ELECTRONICS,8,61305.21,32.7,West,Rep-9
+ORD-001435,2025-02-22,Laptop,Clothing,8,45406.8,4.2,North,Rep-2
+ORD-000660,2024-07-11,Shirt,Furniture,10,10372.21,0.7,north,Rep-17
+ORD-000464,2024-05-15,Headphones,electronics,3,31557.7,4.5,South,Rep-19
+ORD-000187,2024-02-24,Rice 5kg,Groceries,5,61189.76,36.8,South,Rep-2
+ORD-001148,2024-11-30,Rice 5kg,Electronics,10,33510.31,1.5,north,Rep-8
+ORD-001225,2024-12-23,Headphones,Groceries,4,59920.29,10.3,North,Rep-11
+ORD-000609,2024-06-26,Rice 5kg,Electronics,6,64016.55,21.1,North,Rep-3
+ORD-000144,2024-02-11,Rice 5kg,Groceries,2,67656.41,39.2,North,Rep-8
+ORD-000752,2024-08-07,Laptop,Furniture,8,1830.01,6.6,North,Rep-15
+ORD-000982,2024-10-13,Laptop,electronics,9,37202.25,37.8,West,Rep-10
+ORD-000198,2024-02-27,Chair,electronics,9,2599.02,29.1,South,Rep-2
+ORD-000884,2024-09-14,Rice 5kg,Electronics,11,20750.32,34.5,South,Rep-20
+ORD-000280,2024-03-22,Laptop,electronics,4,1306.75,33.0,north,Rep-10
+ORD-000294,2024-03-26,Headphones,Electronics,10,58597.83,7.3,West,Rep-5
+ORD-001394,2025-02-10,Rice 5kg,electronics,2,53707.77,10.4,South,Rep-20
+ORD-000401,2024-04-26,Chair,ELECTRONICS,6,27655.53,14.3,West,Rep-6
+ORD-000123,2024-02-05,Shirt,electronics,3,33516.58,14.2,West,Rep-2
+ORD-001208,2024-12-18,Phone,Clothing,2,,14.8,East,Rep-15
+ORD-000203,2024-02-28,Shirt,Electronics,2,40798.37,29.4,South,Rep-5
+ORD-000836,2024-08-31,Laptop,ELECTRONICS,9,3752.96,29.0,East,Rep-9
+ORD-000247,2024-03-12,Phone,Groceries,7,5711.07,36.7,South,Rep-2
+ORD-001466,2025-03-03,Chair,Electronics,1,68200.23,26.7,West,Rep-12
+ORD-000010,2024-01-03,Rice 5kg,Groceries,6,73537.98,16.5,South,Rep-20
+ORD-001154,2024-12-02,Headphones,ELECTRONICS,1,57092.58,35.8,South,
+ORD-000385,2024-13-45,Shirt,ELECTRONICS,8,27493.18,27.5,South,Rep-17
+ORD-001351,2025-01-28,Headphones,Electronics,7,1167.66,37.2,South,Rep-3
+ORD-000855,2024-09-06,Chair,Electronics,3,68610.72,14.7,West,Rep-19
+ORD-000220,2024-03-04,Shirt,Groceries,2,16070.93,38.9,north,Rep-19
+ORD-000642,2024-07-05,Headphones,electronics,5,11141.98,28.2,South,Rep-8
+ORD-000002,2024-01-01,Rice 5kg,Groceries,8,3926.03,24.2,North,Rep-8
+ORD-000113,2024-02-02,Shirt,Electronics,5,7382.25,36.2,West,Rep-9
+ORD-000699,2024-07-22,Headphones, Clothing,4,12696.53,31.5,East,Rep-10
+ORD-001461,2025-03-01,Chair,Groceries,1,55953.3,11.1,north,Rep-1
+ORD-000952,2024-10-04,Phone,Electronics,3,48074.17,37.2,West,Rep-11
+ORD-001346,2025-01-27,Laptop,electronics,10,15003.48,27.4,West,Rep-4
+ORD-001292,2025-01-11,Rice 5kg,Clothing,4,27231.97,4.2,north,Rep-7
+ORD-001383,2025-02-07,Phone,ELECTRONICS,8,69031.25,9.8,North,Rep-7
+ORD-000442,2024-05-08,Laptop,Electronics,8,39320.6,150.0,north,Rep-2
+ORD-001137,2024-11-27,Headphones,ELECTRONICS,10,14640.05,3.8,East,Rep-8
+ORD-001257,2025-01-01,Headphones,Furniture,6,448.36,22.0,West,Rep-19
+ORD-000664,2024-07-12,Rice 5kg,Electronics,8,47437.57,9.3,East,Rep-14
+ORD-001402,2025-02-12,Laptop,Furniture,7,30730.98,22.4,South,Rep-19
+ORD-001258,2025-01-01,Laptop,Clothing,10,52137.51,35.7,West,Rep-2
+ORD-001360,2025-01-31,Phone, Clothing,5,10700.52,29.6,South,Rep-2
+ORD-000318,2024-04-02,Headphones,Furniture,5,33747.81,13.3,North,Rep-18
+ORD-000649,2024-07-08,Laptop,Furniture,4,70727.89,15.9,East,Rep-17
+ORD-000710,2024-07-25,Chair,Groceries,7,4991.48,33.9,South,Rep-7
+ORD-001283,2025-01-08,Headphones,ELECTRONICS,9,21255.76,20.2,West,Rep-5
+ORD-000973,2024-10-10,Phone,Clothing,5,2023.37,30.4,West,Rep-8
+ORD-000628,2024-07-01,Shirt, Clothing,10,50384.11,32.8,north,Rep-11
+ORD-000633,2024-07-03,Chair,electronics,11,39705.43,22.8,North,Rep-4
+ORD-001307,2025-01-15,Shirt, Clothing,2,48594.59,11.6,North,Rep-9
+ORD-001249,2024-12-30,Phone,Electronics,10,853.58,9.1,South,
+ORD-001492,2025-03-10,Phone,Clothing,5,3969.9,11.7,West,Rep-19
+ORD-001255,2024-12-31,Chair,Clothing,9,68934.98,19.2,South,Rep-7
+ORD-001355,2025-01-29,Shirt,electronics,3,71976.1,18.2,West,Rep-10
+ORD-001413,2025-02-15,Headphones,Electronics,5,15235.73,32.3,South,Rep-7
+ORD-000796,2024-08-19,Headphones,electronics,1,63694.06,34.0,East,Rep-16
+ORD-000646,2024-07-07,Phone,Groceries,6,45024.46,11.7,North,Rep-1
+ORD-001013,2024-10-22,Phone,Clothing,9,824.14,30.5,West,Rep-5
+ORD-000557,2024-06-11,Laptop, Clothing,4,16713.4,5.7,South,Rep-9
+ORD-000682,2024-07-17,Headphones,electronics,11,29594.62,39.2,West,Rep-11
+ORD-000578,2024-06-17,Chair,electronics,3,67190.92,18.1,North,Rep-14
+ORD-001110,2024-11-19,Headphones,Groceries,10,45058.4,10.8,West,Rep-7
+ORD-001267,2025-01-04,Phone,ELECTRONICS,10,11992.83,0.8,West,Rep-20
+ORD-001184,2024-12-11,Shirt,Electronics,3,24083.9,1.8,West,Rep-12
+ORD-000525,2024-06-01,Headphones,Furniture,9,36631.73,8.8,South,Rep-18
+ORD-001060,2024-11-04,Shirt,electronics,8,48940.32,5.7,West,Rep-2
+ORD-000541,2024-06-06,Phone,Electronics,2,4470.3,8.7,East,Rep-20
+ORD-001195,2024-12-14,Shirt,Clothing,11,52079.91,1.2,North,Rep-11
+ORD-000749,2024-08-06,Chair, Clothing,1,65612.74,6.8,North,Rep-19
+ORD-001416,2025-02-16,Laptop,electronics,5,22513.83,23.2,South,Rep-7
+ORD-000485,2024-05-21,Headphones,Furniture,7,70987.14,18.3,South,Rep-17
+ORD-000096,2024-01-28,Headphones,ELECTRONICS,5,68787.96,23.2,West,Rep-3
+ORD-001021,2024-10-24,Headphones, Clothing,4,25855.16,23.8,North,
+ORD-000564,2024-06-13,Chair,Electronics,7,48135.96,39.9,South,Rep-5
+ORD-001265,2025-01-03,Headphones,Electronics,1,25629.39,5.4,South,Rep-13
+ORD-000743,2024-08-04,Chair,Electronics,5,28783.34,29.7,East,Rep-20
+ORD-000864,2024-09-08,Rice 5kg,Groceries,11,7411.16,30.2,North,Rep-16
+ORD-000892,2024-09-16,Rice 5kg,ELECTRONICS,6,27991.72,1.5,South,Rep-5
+ORD-001039,2024-10-29,Chair,Furniture,6,27998.52,26.5,West,Rep-15
+ORD-000207,2024-03-01,Chair,Groceries,6,34334.64,33.2,South,Rep-9
+ORD-000393,2024-04-24,Laptop,ELECTRONICS,10,68474.57,1.2,West,Rep-17
+ORD-000795,2024-08-19,Rice 5kg,ELECTRONICS,1,22257.47,12.5,North,Rep-20
+ORD-000871,2024-09-10,Chair, Clothing,0,63442.32,18.7,West,Rep-1
+ORD-000398,2024-04-25,Laptop,ELECTRONICS,6,63420.22,25.2,North,Rep-1
+ORD-000767,2024-08-11,Chair,Electronics,3,71220.9,28.1,South,Rep-12
+ORD-001406,2025-02-13,Chair,electronics,2,65516.4,21.1,East,Rep-19
+ORD-001242,2024-12-27,Chair,electronics,11,15200.66,29.0,North,Rep-18
+ORD-001029,2024-10-26,Phone,electronics,7,58502.9,16.0,East,Rep-12
+ORD-000643,2024-07-06,Headphones,Electronics,7,,10.0,South,Rep-3
+ORD-000613,2024-06-27,Rice 5kg,electronics,1,70111.77,37.4,West,
+ORD-000961,2024-10-07,Headphones,Furniture,5,18760.67,30.4,north,Rep-7
+ORD-000726,2024-07-30,Phone,Groceries,1,46555.82,27.0,North,Rep-20
+ORD-000684,2024-07-18,Rice 5kg,Electronics,5,24554.9,33.3,north,Rep-14
+ORD-000099,2024-01-29,Shirt,ELECTRONICS,6,60882.25,23.8,north,Rep-4
+ORD-000805,2024-08-22,Headphones,Electronics,3,47279.63,25.3,West,Rep-18
+ORD-000407,2024-04-28,Laptop,ELECTRONICS,1,1205.5,36.5,West,
+ORD-000503,2024-05-26,Laptop,Groceries,5,23421.51,16.1,North,Rep-12
+ORD-001072,2024-11-08,Phone,Groceries,2,51999.95,10.6,north,
+ORD-001057,2024-11-04,Chair,ELECTRONICS,9,,24.4,West,Rep-12
+ORD-000930,2024-09-27,Laptop,Furniture,3,52573.19,110.0,north,Rep-14
+ORD-000780,2024-08-15,Laptop,Clothing,-2,6067.52,23.8,North,Rep-19
+ORD-000201,2024-02-28,Headphones,Clothing,11,42056.62,3.0,North,Rep-9
+ORD-000135,2024-02-09,Chair,ELECTRONICS,2,70036.44,25.8,South,Rep-18
+ORD-001052,2024-11-02,Shirt,ELECTRONICS,8,14119.58,5.9,North,Rep-4
+ORD-000041,2024-01-12,Shirt,Clothing,6,63851.55,6.6,north,Rep-17
+ORD-001018,2024-10-23,Headphones,ELECTRONICS,11,13879.64,17.6,north,Rep-2
+ORD-000231,2024-03-08,Phone, Clothing,9,53204.42,6.1,West,Rep-2
+ORD-000379,2024-04-20,Rice 5kg,Furniture,8,62287.05,20.4,North,Rep-8
+ORD-000289,2024-03-25,Shirt,Electronics,8,2999.89,32.6,north,Rep-14
+ORD-000419,2024-05-01,Chair,Electronics,10,34739.77,36.5,East,Rep-11
+ORD-000392,2024-04-24,Headphones,electronics,7,26798.08,37.6,South,Rep-2
+ORD-000593,2024-06-21,Shirt, Clothing,4,8161.66,39.8,north,Rep-10
+ORD-001163,2024-12-04,Shirt,Electronics,5,47639.11,110.0,north,Rep-19
+ORD-001087,2024-11-12,Phone,Clothing,10,61868.25,22.4,north,Rep-7
+ORD-000648,2024-07-07,Rice 5kg, Clothing,11,10502.26,6.4,East,Rep-4
+ORD-001153,2024-12-02,Laptop, Clothing,9,15788.39,16.7,West,Rep-9
+ORD-001368,2025-02-02,Shirt,Electronics,1,43022.33,28.0,South,Rep-18
+ORD-000521,2024-05-31,Shirt,Clothing,2,39460.55,30.8,West,Rep-15
+ORD-000065,2024-01-19,Rice 5kg, Clothing,4,8200.95,3.3,South,Rep-10
+ORD-000015,2024-01-05,Shirt, Clothing,9,56684.08,24.3,North,Rep-14
+ORD-001181,2024-12-10,Rice 5kg,Furniture,4,29959.41,28.4,West,Rep-19
+ORD-001065,2024-11-06,Headphones,electronics,7,50248.09,0.3,West,Rep-8
+ORD-000493,2024-05-23,Headphones,Electronics,8,,7.7,East,Rep-9
+ORD-000380,2024-04-20,Phone,electronics,4,29932.58,6.2,North,Rep-3
+ORD-000188,2024-02-24,Shirt,Groceries,1,50123.45,26.4,north,Rep-4
+ORD-000764,2024-08-10,Laptop,electronics,8,72995.69,21.0,East,Rep-6
+ORD-000217,2024-03-04,Chair,ELECTRONICS,4,29583.95,21.0,East,Rep-7
+ORD-000792,2024-08-18,Headphones,Electronics,6,42343.12,5.9,East,Rep-12
+ORD-001077,2024-11-09,Laptop,ELECTRONICS,9,38891.34,33.6,West,Rep-6
+ORD-000879,2024-09-13,Shirt,Electronics,5,12127.71,3.9,South,Rep-10
+ORD-000338,2024-04-08,Phone,Electronics,11,18177.11,2.9,South,
+ORD-000720,2024-07-28,Laptop,Electronics,10,25734.23,0.6,West,Rep-2
+ORD-000296,2024-03-27,Phone,ELECTRONICS,4,41676.61,15.1,north,Rep-4
+ORD-001017,2024-10-23,Chair,Furniture,1,64625.09,16.0,north,Rep-20
+ORD-001276,2025-01-06,Chair,Furniture,6,26599.34,25.0,West,Rep-2
+ORD-000456,2024-05-12,Shirt, Clothing,7,74162.01,39.3,north,Rep-14
+ORD-000027,2024-01-08,Chair,electronics,500,1469.06,32.4,North,Rep-19
+ORD-000816,2024-08-25,Shirt,Furniture,11,8998.17,34.1,South,Rep-16
+ORD-000270,2024-03-19,Laptop,electronics,7,28085.78,22.6,West,Rep-7
+ORD-000996,2024-10-17,Shirt,electronics,3,53612.46,6.6,north,Rep-12
+ORD-000202,2024-02-28,Shirt,Furniture,8,15323.85,9.6,north,Rep-12
+ORD-000162,2024-02-16,Shirt,Clothing,10,55735.4,36.3,North,Rep-15
+ORD-000730,2024-07-31,Headphones,Electronics,1,35801.13,35.8,West,Rep-8
+ORD-000402,2024-04-26,Rice 5kg, Clothing,11,51580.0,1.4,North,Rep-20
+ORD-000703,2024-07-23,Shirt,Electronics,1,14002.18,1.2,North,Rep-7
+ORD-001130,2024-11-25,Shirt,ELECTRONICS,3,7741.69,1.0,West,Rep-10
+ORD-000566,2024-06-13,Rice 5kg,Furniture,10,40556.83,18.2,West,
+ORD-001414,2025-02-16,Shirt,ELECTRONICS,11,20263.65,16.9,north,Rep-4
+ORD-001022,2024-10-24,Laptop,ELECTRONICS,5,5935.04,27.1,North,Rep-16
+ORD-001026,2024-10-25,Phone,electronics,4,30967.06,29.0,South,Rep-3
+ORD-001412,2025-02-15,Phone,Groceries,9,61090.02,25.3,South,
+ORD-001105,2024-11-18,Headphones,Clothing,8,8758.56,5.3,north,Rep-18
+ORD-000206,2024-02-29,Headphones,Furniture,10,59669.06,27.9,North,Rep-12
+ORD-000035,2024-01-10,Rice 5kg,electronics,6,1061.44,15.1,East,Rep-11
+ORD-000776,2024-08-14,Phone,Furniture,3,39224.29,38.3,north,Rep-4
+ORD-000509,2024-05-28,Shirt,Groceries,3,2655.27,37.6,East,Rep-2
+ORD-001452,2025-02-27,Laptop,Furniture,4,55675.06,13.5,north,Rep-7
+ORD-000006,2024-01-02,Laptop,Groceries,10,3241.54,31.1,North,Rep-1
+ORD-001391,2025-02-09,Chair,Electronics,4,19952.53,40.0,West,Rep-4
+ORD-000092,2024-13-45,Laptop,Clothing,10,33306.03,28.9,East,Rep-17
+ORD-001364,2025-02-01,Shirt, Clothing,8,74259.22,39.4,north,Rep-15
+ORD-000898,2024-09-18,Rice 5kg,Clothing,8,53627.57,23.9,West,Rep-16
+ORD-000565,2024-06-13,Rice 5kg,Furniture,1,22435.43,26.1,West,Rep-2
+ORD-001370,2025-02-03,Shirt,Furniture,4,34955.52,26.5,South,Rep-12
+ORD-000777,2024-08-14,Headphones,Clothing,9,26750.96,6.9,West,Rep-6
+ORD-000242,2024-03-11,Rice 5kg, Clothing,5,41262.23,17.0,North,Rep-16
+ORD-000014,2024-01-04,Chair,Groceries,7,9425.54,18.0,West,Rep-15
+ORD-000316,2024-04-01,Chair,ELECTRONICS,6,70401.44,0.6,West,Rep-10
+ORD-000601,2024-06-24,Phone, Clothing,4,4569.04,11.3,north,Rep-10
+ORD-000388,2024-04-22,Rice 5kg,ELECTRONICS,10,8108.43,25.8,North,Rep-19
+ORD-001298,2025-01-13,Phone,electronics,500,55742.0,28.2,East,Rep-16
+ORD-000167,2024-02-18,Phone,Electronics,500,14292.48,0.6,South,Rep-5
+ORD-000841,2024-09-02,Headphones,Clothing,7,35683.81,6.4,North,Rep-12
+ORD-000021,2024-01-06,Laptop, Clothing,8,71920.47,12.4,North,Rep-18
+ORD-000647,2024-07-07,Laptop,Furniture,1,57725.6,4.1,North,Rep-8
+ORD-001155,2024-12-02,Shirt,electronics,7,25755.31,33.3,South,Rep-10
+ORD-000832,2024-08-30,Laptop,Clothing,10,42569.0,16.5,West,Rep-13
+ORD-001268,2025-01-04,Rice 5kg, Clothing,7,27400.26,15.6,West,Rep-17
+ORD-000563,2024-06-12,Chair,Electronics,6,2329.58,34.3,North,Rep-2
+ORD-001491,2025-03-10,Headphones,Furniture,7,18288.83,39.2,East,Rep-16
+ORD-000687,2024-07-19,Phone,Electronics,2,67424.79,13.6,South,Rep-14
+ORD-000958,2024-10-06,Laptop,Groceries,3,69026.42,26.6,West,Rep-17
+ORD-000190,2024-02-25,Phone,Groceries,5,43339.63,2.4,South,Rep-10
+ORD-000976,2024-10-11,Rice 5kg,ELECTRONICS,11,42080.61,2.5,East,Rep-18
+ORD-000700,2024-07-22,Laptop,Electronics,11,61609.57,8.8,West,Rep-4
+ORD-000511,2024-05-28,Phone,Electronics,8,48765.16,2.1,North,Rep-14
+ORD-001083,2024-11-11,Shirt,electronics,9,21263.37,1.4,North,Rep-12
+ORD-000475,2024-05-18,Headphones,Furniture,4,64435.94,5.0,South,Rep-2
+ORD-000857,2024-09-06,Chair,ELECTRONICS,2,64736.18,21.6,East,Rep-3
+ORD-000748,2024-08-05,Phone,Electronics,2,66010.62,23.3,North,Rep-8
+ORD-000253,2024-03-14,Phone, Clothing,11,14322.59,29.9,South,Rep-18
+ORD-000022,2024-01-07,Headphones, Clothing,6,70805.43,19.0,North,Rep-11
+ORD-001338,2025-01-24,Headphones,Clothing,3,44074.47,19.0,South,Rep-3
+ORD-000460,2024-05-13,Laptop,Electronics,4,50215.62,18.0,South,Rep-15
+ORD-001185,2024-12-11,Phone,electronics,6,49143.63,33.4,north,Rep-10
+ORD-000277,2024-03-21,Shirt,ELECTRONICS,8,9717.86,19.9,East,Rep-19
+ORD-000956,2024-10-05,Chair, Clothing,9,55492.13,6.6,South,Rep-1
+ORD-001216,2024-13-45,Phone,Groceries,1,37172.23,19.6,West,Rep-9
+ORD-000386,2024-04-22,Headphones,ELECTRONICS,10,6762.79,37.7,East,Rep-11
+ORD-000806,2024-08-22,Chair, Clothing,9,73058.67,11.7,north,Rep-16
+ORD-001438,2025-02-23,Chair,ELECTRONICS,6,31986.71,24.3,West,Rep-1
+ORD-000344,2024-04-10,Shirt,Electronics,11,37080.2,4.1,North,Rep-6
+ORD-000770,2024-08-12,Chair,ELECTRONICS,6,43921.28,30.1,north,Rep-3
+ORD-001333,2025-01-23,Phone,ELECTRONICS,7,45958.56,37.9,East,Rep-6
+ORD-000131,2024-02-07,Headphones,Groceries,10,17410.06,13.7,South,Rep-6
+ORD-000872,2024-09-11,Phone,Electronics,4,70878.5,23.3,South,Rep-20
+ORD-001124,2024-11-23,Rice 5kg, Clothing,3,57656.17,8.5,north,Rep-12
+ORD-001397,2025-02-11,Phone,Clothing,2,10688.32,11.3,north,Rep-12
+ORD-000088,2024-01-26,Laptop,Electronics,3,12022.31,38.3,East,Rep-3
+ORD-001483,2025-03-08,Phone, Clothing,11,18275.35,20.4,East,Rep-17
+ORD-000331,2024-04-06,Phone,electronics,5,15808.02,18.3,West,Rep-7
+ORD-001239,2024-12-27,Chair,electronics,10,26322.61,10.1,north,Rep-12
+ORD-000467,2024-05-15,Shirt,Clothing,6,63550.12,20.8,East,Rep-10
+ORD-000122,2024-02-05,Headphones,Furniture,2,37468.55,3.2,South,Rep-4
+ORD-001045,2024-10-31,Headphones,electronics,10,6537.06,4.0,North,Rep-6
+ORD-001096,2024-11-15,Rice 5kg,Clothing,4,39603.44,7.6,East,Rep-14
+ORD-001131,2024-11-25,Phone,ELECTRONICS,0,68325.51,10.9,East,Rep-9
+ORD-001295,2025-01-12,Chair,Furniture,2,41947.91,26.1,South,
+ORD-000861,2024-09-07,Chair,Groceries,9,8789.37,21.7,North,Rep-16
+ORD-001460,2025-03-01,Chair,electronics,4,21846.24,32.4,West,Rep-14
+ORD-001127,2024-11-24,Phone,Electronics,10,27559.93,4.1,East,Rep-10
