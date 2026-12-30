@@ -43,57 +43,172 @@ XGBoost) — fewer fragile dependencies, and every method is explainable.
 
 ```mermaid
 flowchart TD
-    A[app.py - navigation only] --> B[frontend/ - Streamlit pages]
-    B --> C[core/ - profiler, quality, scoring, recommendations,<br/>anomaly orchestration, cleaning, drift, reports]
-    B --> D[ml/ - preprocessing, Isolation Forest / LOF, explainability]
-    C --> E[utils/ - constants, helpers, validators, sample data]
-    D --> E
-    C --> F[core/audit.py - one pipeline:<br/>profile → issues → score → recommendations]
+    U([User]) --> UI[Interactive Dashboard]
+    UI --> ING[Data Ingestion<br/>upload · validation · sample datasets]
+    ING --> PROF[Profiling Engine<br/>column classification · statistics]
+    PROF --> QE[Quality Engine<br/>rule-based issue detection · severity]
+    QE --> SCORE[Quality Scoring<br/>5 dimensions · 0–100]
+    QE --> REC[Recommendation Engine<br/>corrections with reasons & risks]
+    PROF --> AD[Anomaly Detection<br/>Isolation Forest · Local Outlier Factor]
+    AD --> EXP[Explainability<br/>feature-deviation reasons]
+    REC --> CLEAN[Cleaning Studio<br/>preview · confirm · undo]
+    CLEAN --> SCORE
+    ING --> DRIFT[Drift Monitoring<br/>KS test · PSI · chi-square]
+    SCORE --> REP[Audit Reports<br/>Excel · CSV · PDF]
+    AD --> REP
+    DRIFT --> REP
+    REP --> U
+
+    style UI fill:#6366F1,color:#fff,stroke:none
+    style ING fill:#172033,color:#E5E7EB,stroke:#38BDF8
+    style PROF fill:#172033,color:#E5E7EB,stroke:#38BDF8
+    style QE fill:#172033,color:#E5E7EB,stroke:#F59E0B
+    style SCORE fill:#172033,color:#E5E7EB,stroke:#22C55E
+    style REC fill:#172033,color:#E5E7EB,stroke:#F59E0B
+    style AD fill:#172033,color:#E5E7EB,stroke:#EF4444
+    style EXP fill:#172033,color:#E5E7EB,stroke:#EF4444
+    style CLEAN fill:#172033,color:#E5E7EB,stroke:#22C55E
+    style DRIFT fill:#172033,color:#E5E7EB,stroke:#38BDF8
+    style REP fill:#6366F1,color:#fff,stroke:none
 ```
 
-Business logic (`core/`, `ml/`) has **no Streamlit imports** and is kept
-separate from presentation (`frontend/`), so every engine is unit-tested
-without launching the app. The dataset and all derived results live in
-Streamlit session state; loading a new dataset invalidates derived results.
+The system follows a layered design. The presentation layer (dashboard)
+is fully separated from the analytical engines, so every engine can be
+tested independently of the interface. A single audit pipeline —
+profile → detect issues → score → recommend — feeds the dashboard, the
+cleaning workflow and all generated reports, which guarantees that every
+number shown anywhere in the system comes from the same computation.
+Session state holds the active dataset and its derived results; loading a
+new dataset invalidates previous results so stale numbers are never shown.
 
 ## Methodology
 
-**Profiling.** Columns are classified by documented heuristics (dtype,
-name patterns, parse rates, uniqueness). Numerical columns get mean/median/
-mode/std/variance/quartiles/IQR/skewness/kurtosis; categorical columns get
-cardinality, frequencies and rare categories; datetime columns get range,
-invalid count and largest gap.
+The audit follows one pipeline end to end: **ingest → profile → detect →
+score → recommend → clean → re-score → monitor drift → report.** Every
+stage consumes the previous stage's output, and no stage invents numbers:
+each metric is computed from the data actually loaded.
 
-**Quality engine.** Transparent rules detect: missing values including
-tokens (`N/A`, `NULL`, `UNKNOWN`, empty/whitespace), duplicate rows and
-duplicate identifiers, statistical outliers (IQR, z-score, modified
-z-score — labelled unusual, never automatically errors), numeric-as-text,
-mixed types, constant columns, whitespace and category-spelling variants
-(case/whitespace/synonym normalisation), invalid emails, invalid dates, and
-impossible values from name-based range rules (age 0–120, percentages
-0–100, ratings 0–5, non-negative quantities/prices...). Each issue carries
-severity (Critical/High/Medium/Low), affected count and %, description,
-suggested correction and sample records.
+### 1. Ingestion and validation
 
-**Quality score (0–100).** Weighted average of completeness (30%),
-uniqueness (20%), validity (25%), consistency (15%) and schema conformity
-(10%); weights are configurable. This measures *internal* quality only —
-accuracy against the real world cannot be verified without trusted
-reference data, and the app says so.
+CSV, Excel, JSON and Parquet files are parsed by format with encoding
+fallback (UTF-8 → latin-1 for CSV). Empty files, corrupted content,
+unsupported formats, missing headers and oversize uploads are rejected with
+explicit error messages instead of partial or silent loads. Column names
+are normalised to strings so downstream stages have a stable contract.
 
-**Anomaly detection.** Features are prepared with an sklearn
-`ColumnTransformer`: identifiers/datetimes/constants/high-cardinality
-categoricals excluded (with reasons shown), median imputation + scaling for
-numerics, mode imputation + one-hot for low-cardinality categoricals.
-Isolation Forest and LOF rank records by unusualness; `contamination` is
-the assumed anomaly fraction and is reported with results. Explanations use
-robust (MAD-based) feature deviations — honest for unsupervised models,
-unlike SHAP attributions that would imply ground truth.
+### 2. Automated profiling
 
-**Drift.** KS two-sample test + PSI for numerical columns, chi-square + PSI
-for categorical (PSI < 0.1 no shift, 0.1–0.25 moderate, > 0.25 major),
-plus missing-value and schema drift. This is *data* drift; *concept* drift
-needs labelled outcomes and is out of scope by design.
+Each column is classified as numerical, categorical, boolean, datetime or
+identifier-like by an ordered heuristic chain — boolean values first, then
+datetime parse rate, identifier name patterns, numeric dtype, uniqueness
+ratio, and finally categorical. Order matters: numeric-as-text is detected
+before identifier classification so a column of numbers stored as strings is
+reported as a type problem, not mistaken for an ID. Numerical columns are
+summarised with mean, median, mode, standard deviation, variance,
+quartiles, IQR, skewness and kurtosis; categorical columns with cardinality,
+frequencies and rare categories; datetime columns with range, invalid-entry
+count and largest temporal gap. Missingness counts both true nulls and
+missing tokens (`N/A`, `NULL`, `UNKNOWN`, empty or whitespace-only strings),
+because real-world exports rarely use a single convention.
+
+### 3. Rule-based quality detection
+
+Transparent, inspectable rules — not a black box — detect: missing values,
+fully duplicated rows, duplicated identifiers, numeric-as-text and mixed
+types, constant columns, leading/trailing whitespace, inconsistent category
+representations (case, whitespace and synonym variants normalised to a
+canonical form), invalid emails, invalid dates, and impossible values from
+name-based plausible-range rules (age 0–120, percentages 0–100, ratings
+0–5, non-negative quantities, prices and salaries). Statistical outliers are
+flagged three ways and cross-checked:
+
+- **IQR fences:** values outside `[Q1 − 1.5·IQR, Q3 + 1.5·IQR]`
+- **Z-score:** `|x − μ| / σ > 3`
+- **Modified z-score:** `0.6745 · (x − median) / MAD > 3.5`, robust when
+  extreme values would inflate the mean and standard deviation themselves
+
+Outliers are labelled *unusual*, never automatically *wrong* — a genuine
+high-income customer is not a data error. Every issue is reported with
+severity (Critical / High / Medium / Low, driven by affected share and
+issue type), affected record count and percentage, a plain-language
+description, a suggested correction and sample affected records, so a human
+can verify each finding before acting on it.
+
+### 4. Quality scoring
+
+The overall score (0–100) is a configurable weighted average of five
+dimensions: **completeness** (30%), **validity** (25%), **uniqueness**
+(20%), **consistency** (15%) and **schema conformity** (10%). Deductions
+within a dimension take the largest issue per column rather than summing
+overlapping checks, so one root cause is never counted twice. Scores map
+to bands (Excellent / Good / Fair / Poor) and are also computed per column
+to localise problems. The score measures *internal* quality only: accuracy
+against the real world cannot be verified without trusted reference data,
+and the interface states this explicitly.
+
+### 5. Recommendations
+
+Each detected issue generates a rule-based recommendation stating the
+problem, why it matters, the suggested correction, the reasoning behind it
+(for example, median over mean imputation when a distribution is skewed),
+expected impact, confidence and the risk of applying it (for example,
+imputation bias when values are not missing at random). Recommendations
+are clearly labelled rule-based and can be approved or rejected; nothing is
+applied without user confirmation.
+
+### 6. ML anomaly detection
+
+Two unsupervised algorithms with complementary inductive biases are run and
+compared. **Isolation Forest** isolates records by random partitioning —
+anomalies need fewer splits to separate, so short average path length means
+unusual. **Local Outlier Factor** compares each record's local density with
+its neighbours' — records in sparse regions relative to their neighbourhood
+are flagged. Features are prepared through a scikit-learn pipeline:
+identifiers, datetimes, constant and high-cardinality columns are excluded
+(with the reason shown to the user), numerical features are median-imputed
+and scaled, and low-cardinality categoricals are mode-imputed and one-hot
+encoded. The `contamination` parameter — the assumed anomaly fraction — is
+user-configurable and always reported alongside results, because in
+unsupervised detection it is an assumption, not a learned quantity.
+Agreement between the two models is quantified with the Jaccard index.
+Flagged records are explained by robust feature deviations (MAD-based
+scores showing which attributes are most unusual for that record) rather
+than attribution methods that would imply labelled ground truth.
+
+### 7. Guided cleaning
+
+Cleaning operations — imputation (mean / median / mode / constant /
+forward-fill / backward-fill / drop), deduplication, outlier removal,
+IQR capping, winsorization, flagging, whitespace and capitalisation
+standardisation, category normalisation, date-format standardisation and
+type conversion — are implemented as pure functions that return a new
+dataset plus the affected-record count. The workflow is preview →
+confirm → apply, with an undo stack and a full operation history. The
+original dataset is never mutated, and the quality score is recomputed
+after cleaning so improvement is measured, not assumed.
+
+### 8. Drift monitoring
+
+A reference dataset is compared with a current dataset column by column.
+Numerical drift uses the two-sample **Kolmogorov–Smirnov test** (maximum
+distance between empirical distributions) together with the **Population
+Stability Index**, `PSI = Σ (actual% − expected%) · ln(actual% / expected%)`,
+interpreted as < 0.1 no significant shift, 0.1–0.25 moderate, > 0.25 major.
+Categorical drift uses a **chi-square test** with PSI. Missing-value drift
+and schema drift (added, removed or type-changed columns) are reported
+separately. A column is declared drifted on effect size (PSI), not on
+p-value alone, because with large samples trivial differences become
+statistically significant. This is *data* drift; *concept* drift requires
+labelled outcomes and is out of scope by design.
+
+### 9. Validation
+
+The analytical engines are covered by 39 automated tests, including edge
+cases chosen to break naive implementations: entirely-missing columns,
+constant columns, mixed types, high-cardinality categoricals, invalid
+dates and zero-IQR distributions. The three built-in synthetic datasets
+contain deliberately planted issues with known counts, which makes
+detection behaviour measurable end to end (see Example outputs).
 
 ## Example outputs (measured on the built-in synthetic samples)
 
@@ -164,7 +279,6 @@ DataSentinel-AI/
 ├── utils/                  # constants, helpers, validators, sample data
 ├── data/sample/            # 3 synthetic datasets
 ├── tests/                  # 39 pytest tests
-├── STUDY_GUIDE.md          # interview study guide
 ├── requirements.txt
 └── README.md
 ```
