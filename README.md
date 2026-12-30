@@ -2,6 +2,8 @@
 
 **Intelligent Data Quality Auditor & Automated Anomaly Detection Platform**
 
+🚀 **Live demo:** https://datasentinel-ai-b7jeuqjwytrqfgulbjds9p.streamlit.app/
+
 DataSentinel AI automatically analyses uploaded datasets, identifies data
 quality issues, detects anomalies with machine learning, recommends corrective
 actions, performs guided data cleaning, monitors data drift, and generates
@@ -236,7 +238,10 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-The app opens in your browser at http://localhost:8501
+**Live demo:** https://datasentinel-ai-b7jeuqjwytrqfgulbjds9p.streamlit.app/
+
+Running locally, the app opens in your browser at the address Streamlit
+prints in the terminal.
 
 If PowerShell blocks the activation script, run once per terminal:
 
